@@ -1,0 +1,110 @@
+#!/usr/bin/env bash
+# oss-audit - unified OSS pre-publish audit scanner.
+#
+# Usage:
+#   oss-audit <repo-path> [--json-out <path>] [--quiet]
+#
+# Runs four sub-scanners (secrets, hardcoded paths/IPs, env hygiene, OSS readiness)
+# against the given repo and prints a structured JSON report plus a human summary.
+set -uo pipefail
+
+OSS_AUDIT_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+# shellcheck source=../lib/secrets-scan.sh
+source "$OSS_AUDIT_ROOT/lib/secrets-scan.sh"
+# shellcheck source=../lib/hardcoded-scan.sh
+source "$OSS_AUDIT_ROOT/lib/hardcoded-scan.sh"
+# shellcheck source=../lib/env-hygiene.sh
+source "$OSS_AUDIT_ROOT/lib/env-hygiene.sh"
+# shellcheck source=../lib/oss-readiness.sh
+source "$OSS_AUDIT_ROOT/lib/oss-readiness.sh"
+# shellcheck source=../lib/report-json.sh
+source "$OSS_AUDIT_ROOT/lib/report-json.sh"
+
+usage() {
+  cat <<'EOF'
+Usage: oss-audit <repo-path> [--json-out <path>] [--quiet]
+
+Scans <repo-path> across four dimensions and reports GO/NO-GO for OSS publication:
+  1. secrets       - gitleaks over full git history, test-fixtures filtered out
+  2. hardcoded     - local paths / internal hostnames / internal IPs
+  3. env_hygiene   - committed .env/.credentials/.pem vs .env.example present
+  4. readiness     - LICENSE, non-empty README, no leaked non-public references
+
+Options:
+  --json-out <path>   Write the JSON report to <path> (default: stdout, after the summary)
+  --quiet             Suppress the human-readable summary; only emit JSON
+  -h, --help          Show this help
+EOF
+}
+
+main() {
+  local repo_path="" json_out="" quiet="false"
+
+  while [[ $# -gt 0 ]]; do
+    case "$1" in
+      --json-out)
+        json_out="${2:?--json-out requires a path}"
+        shift 2
+        ;;
+      --quiet)
+        quiet="true"
+        shift
+        ;;
+      -h|--help)
+        usage
+        exit 0
+        ;;
+      *)
+        if [[ -n "$repo_path" ]]; then
+          echo "error: unexpected argument '$1'" >&2
+          usage >&2
+          exit 2
+        fi
+        repo_path="$1"
+        shift
+        ;;
+    esac
+  done
+
+  if [[ -z "$repo_path" ]]; then
+    echo "error: repo-path is required" >&2
+    usage >&2
+    exit 2
+  fi
+  if [[ ! -d "$repo_path" ]]; then
+    echo "error: '$repo_path' is not a directory" >&2
+    exit 2
+  fi
+  if [[ ! -d "$repo_path/.git" ]]; then
+    echo "error: '$repo_path' is not a git repository (no .git dir)" >&2
+    exit 2
+  fi
+
+  repo_path="$(cd -- "$repo_path" && pwd)"
+  local scanned_at
+  scanned_at="$(TZ=UTC date "+%Y-%m-%dT%H:%M:%SZ")"
+
+  local secrets_json hardcoded_json env_json readiness_json report_json
+  secrets_json="$(run_secrets_scan "$repo_path")"
+  hardcoded_json="$(run_hardcoded_scan "$repo_path")"
+  env_json="$(run_env_hygiene "$repo_path")"
+  readiness_json="$(run_oss_readiness "$repo_path")"
+
+  report_json="$(build_report "$repo_path" "$secrets_json" "$hardcoded_json" "$env_json" "$readiness_json" "$scanned_at")"
+
+  if [[ "$quiet" != "true" ]]; then
+    print_summary "$report_json" >&2
+  fi
+
+  if [[ -n "$json_out" ]]; then
+    echo "$report_json" > "$json_out"
+  else
+    echo "$report_json"
+  fi
+
+  local go_no_go
+  go_no_go="$(echo "$report_json" | jq -r '.go_no_go')"
+  [[ "$go_no_go" == "GO" ]]
+}
+
+main "$@"
