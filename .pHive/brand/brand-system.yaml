@@ -1,0 +1,119 @@
+# oss-audit brand system (hive brand-system schema, extended with themes/semantic/assumptions).
+# Produced non-interactively on 2026-12-18 from the README, the scanner's four dimensions and the repo's existing
+# look (there was none: a CLI with a README, no Pages site, no logo).
+product:
+  name: "oss-audit"
+  one_liner: "A GO / NO-GO audit for any repo, before you make it public."
+  audience: "Maintainers about to open-source a repo: solo developers, small teams, platform and security engineers who gate releases in CI."
+  category: "developer tool / security hygiene CLI (bash, jq, ripgrep, gitleaks)"
+colors:
+  primary:
+    name: "Signal Amber"
+    hex: "#F5A524"
+    rgb: "rgb(245, 165, 36)"
+    cmyk: "cmyk(0, 33, 85, 4)"
+    pms: "PMS 1235 C"
+    usage: "Brand accent, primary buttons and focus rings on the dark theme; the mark. On the light theme the accent text colour is Amber Ink (#7A4A00) because amber itself fails contrast on paper."
+  secondary:
+    name: "Clear Green"
+    hex: "#2FBF71"
+    rgb: "rgb(47, 191, 113)"
+    cmyk: "cmyk(75, 0, 41, 25)"
+    pms: "PMS 7480 C"
+    usage: "GO verdict, passed checks. Always paired with a tick icon and the word GO, never colour alone. Light theme text uses #0B6A3B."
+  neutral:
+    name: "Ink"
+    hex: "#0E1514"
+    rgb: "rgb(14, 21, 20)"
+    cmyk: "cmyk(33, 0, 5, 92)"
+    pms: "PMS Black 7 C"
+    usage: "Dark theme surface and light theme text. A teal-black that keeps terminal output warm instead of blue-grey."
+  surface:
+    name: "Paper"
+    hex: "#F6F5F0"
+    rgb: "rgb(246, 245, 240)"
+    cmyk: "cmyk(0, 0, 3, 4)"
+    pms: "PMS 9224 C"
+    usage: "Light theme page background and dark theme body text. Warm off-white, like a checklist printed on paper."
+  danger:
+    name: "Stop Red"
+    hex: "#FF6B5B"
+    rgb: "rgb(255, 107, 91)"
+    cmyk: "cmyk(0, 58, 64, 0)"
+    pms: "PMS 171 C"
+    usage: "NO-GO verdict, blockers. Always paired with a cross icon and the word NO-GO. Light theme text uses #A8231A."
+themes:
+  dark:
+    bg: "#0E1514"
+    bg_raised: "#151E1D"
+    bg_sunken: "#0A100F"
+    border: "#52695F"
+    border_strong: "#6B847E"   # interactive control edges, 3:1 or better on every surface
+    text: "#F6F5F0"
+    text_muted: "#BCC8C4"
+    accent: "#F5A524"
+    accent_text_on: "#0E1514"
+    go: "#2FBF71"
+    nogo: "#FF6B5B"
+  light:
+    bg: "#F6F5F0"
+    bg_raised: "#FFFFFF"
+    bg_sunken: "#ECEAE2"
+    border: "#908C7C"
+    border_strong: "#6B6757"
+    text: "#0E1514"
+    text_muted: "#3A4542"
+    accent: "#7A4A00"
+    accent_text_on: "#F6F5F0"
+    go: "#0B6A3B"
+    nogo: "#A8231A"
+typography:
+  heading_font: "Geist"
+  body_font: "Geist"
+  mono_font: "Geist Mono"
+  scale: [12, 14, 16, 20, 24, 32, 48]
+  weights:
+    - weight: 400
+      name: "Regular"
+      usage: "Body text, captions"
+    - weight: 500
+      name: "Medium"
+      usage: "Labels, navigation, buttons"
+    - weight: 600
+      name: "SemiBold"
+      usage: "Subheadings, verdicts"
+    - weight: 700
+      name: "Bold"
+      usage: "Display headings (tight tracking, -0.02em)"
+  usage_guidance: "Geist for all prose and headings, Geist Mono for anything the tool prints (commands, JSON keys, verdict lines). Tabular figures for counts. Fonts are self-hosted (SIL OFL) so the site makes no third-party requests."
+spacing:
+  base: 4
+  scale: [4, 8, 12, 16, 24, 32, 48, 64]
+radius:
+  small: 4
+  medium: 8
+  large: 16
+  full: 9999
+motion:
+  duration_fast_ms: 120
+  duration_base_ms: 220
+  duration_slow_ms: 420
+  easing: "cubic-bezier(.2,.8,.2,1)"
+  principle: "Motion explains state: a verdict flips, a check draws, a section settles in. One hero effect per view; everything else is still. All motion is off under prefers-reduced-motion."
+personality:
+  statement: "The calm second pair of eyes that says no before the internet does."
+  tone: "precise, calm, plainspoken, lightly dry"
+  voice_principles:
+    - "Say what was found and where, never a vague warning. Name the file, the line, the rule."
+    - "Verdicts are binary and visible: GO or NO-GO, with the reason one line below."
+    - "Never alarmist. A blocker is a task, not a scandal."
+concept_directions:
+  - "checkpoint seal: a rounded square divided into four cells (the four audit dimensions) with one cell carrying a bold check, flat two-colour amber on ink"
+  - "open gate: a simple geometric arch gateway whose opening forms a check mark in negative space, amber on ink"
+  - "loupe over a branch graph: a magnifying loupe whose lens holds a tiny git branch graph with one highlighted node, bold geometric strokes"
+assumptions:
+  - "No logo existed (repo had no favicon or Pages site), so a mark is shipped, not only offered."
+  - "Dark theme is the brand default (terminal context); light theme follows prefers-color-scheme and has a manual toggle."
+  - "Amber is the single accent. GO and NO-GO colours are semantic only and always carry an icon and a word, for colour-blind readers."
+  - "Geist and Geist Mono (SIL OFL 1.1) chosen for a precise, engineered feel that reads well at terminal sizes; self-hosted, latin subset only."
+  - "Sample data on every public surface is fictional (the paperlane throwaway repo); nothing is drawn from real audits."
