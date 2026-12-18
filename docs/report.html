@@ -115,7 +115,7 @@
           <tr><th scope="row"><code>env_hygiene.has_env_example</code></th><td>An <code>.env.example</code>, <code>.sample</code> or <code>.template</code> is tracked</td><td>Never</td></tr>
           <tr><th scope="row"><code>readiness.license_present</code></th><td>A <code>LICENSE*</code> file in the root</td><td>It is <code>false</code></td></tr>
           <tr><th scope="row"><code>readiness.readme_non_empty</code></th><td>The README has real content, not just a title</td><td>It is <code>false</code></td></tr>
-          <tr><th scope="row"><code>readiness.proprietary_refs[]</code></th><td><code>file</code>, <code>line</code>, <code>match</code>, <code>is_fixture_path</code></td><td>It is not under a fixture directory</td></tr> <!-- oss-audit:ignore -->
+          <!-- oss-audit:ignore --> <tr><th scope="row"><code>readiness.proprietary_refs[]</code></th><td><code>file</code>, <code>line</code>, <code>match</code>, <code>is_fixture_path</code></td><td>It is not under a fixture directory</td></tr>
           <tr><th scope="row"><code>go_no_go</code></th><td><code>"GO"</code> or <code>"NO-GO"</code></td><td>NO-GO when any dimension blocks</td></tr>
         </tbody>
       </table>
@@ -147,9 +147,9 @@
       <table>
         <thead><tr><th scope="col">Category</th><th scope="col">Matches</th></tr></thead>
         <tbody>
-          <tr><th scope="row"><code>local-path</code></th><td><code>/Users/&lt;name&gt;/…</code> and <code>/home/&lt;name&gt;/…</code></td></tr> <!-- oss-audit:ignore -->
-          <tr><th scope="row"><code>internal-ip</code></th><td>IPv4 in <code>10.0.0.0/8</code>, <code>172.16.0.0/12</code>, <code>192.168.0.0/16</code> and the carrier-grade NAT range <code>100.64.0.0/10</code></td></tr> <!-- oss-audit:ignore -->
-          <tr><th scope="row"><code>internal-host</code></th><td>Tailscale names: <code>tail</code> plus six hex characters, and <code>*.*.ts.net</code></td></tr> <!-- oss-audit:ignore -->
+          <!-- oss-audit:ignore --> <tr><th scope="row"><code>local-path</code></th><td><code>/Users/&lt;name&gt;/…</code> and <code>/home/&lt;name&gt;/…</code></td></tr>
+          <!-- oss-audit:ignore --> <tr><th scope="row"><code>internal-ip</code></th><td>IPv4 in <code>10.0.0.0/8</code>, <code>172.16.0.0/12</code>, <code>192.168.0.0/16</code> and the carrier-grade NAT range <code>100.64.0.0/10</code></td></tr>
+          <!-- oss-audit:ignore --> <tr><th scope="row"><code>internal-host</code></th><td>Tailscale names: <code>tail</code> plus six hex characters, and <code>*.*.ts.net</code></td></tr>
         </tbody>
       </table>
     </div>
@@ -164,7 +164,7 @@
       <li><strong>README:</strong> a <code>README*</code> in the root with more than 40 characters of real content once whitespace, <code>#</code>, <code>=</code> and <code>-</code> are removed.</li>
       <li><strong>Proprietary references:</strong> a case-insensitive search for <code>client_secret</code> (or <code>client-secret</code>), <code>confidential</code>, <code>proprietary</code> and <code>internal only</code>, plus your own markers. Matches under fixture directories or on <code>oss-audit:ignore</code> lines do not block.</li>
     </ul>
-    <p>Any one of a missing licence, a missing or near-empty README, or a blocking proprietary reference sets <code>blocker</code>.</p> <!-- oss-audit:ignore -->
+    <!-- oss-audit:ignore --> <p>Any one of a missing licence, a missing or near-empty README, or a blocking proprietary reference sets <code>blocker</code>.</p>
 
     <h2 id="config">Configuration</h2>
     <p>There is no config file. Behaviour is extended with two environment variables and one line marker.</p>
@@ -186,7 +186,7 @@
 
     <h2 id="limits">What it does not catch</h2>
     <ul>
-      <li><strong>History beyond secrets.</strong> Hardcoded paths, hosts and proprietary references are searched in the current working tree only. Only gitleaks reads history.</li> <!-- oss-audit:ignore -->
+      <!-- oss-audit:ignore --> <li><strong>History beyond secrets.</strong> Hardcoded paths, hosts and proprietary references are searched in the current working tree only. Only gitleaks reads history.</li>
       <li><strong>Secrets gitleaks has no rule for.</strong> oss-audit adds classification on top of gitleaks; it does not add detection rules of its own.</li>
       <li><strong>A key that has already left.</strong> Making a repo public after a key was committed means rotating the key and publishing a fresh-history copy. A NO-GO is the end of the audit, not the fix.</li>
       <li><strong>Misclassified fixtures.</strong> A real key under a <code>tests/</code> directory is reported as <code>test-fixture</code> and does not block. Read those findings.</li>
@@ -195,7 +195,7 @@
     <h2 id="terms">Terms</h2>
     <dl class="gloss">
       <dt>gitleaks</dt><dd>An open-source scanner for secrets in code. oss-audit runs it over the whole git history.</dd>
-      <dt>ripgrep (<code>rg</code>)</dt><dd>A fast text search tool. oss-audit uses it for the paths, hosts and proprietary-reference checks.</dd> <!-- oss-audit:ignore -->
+      <!-- oss-audit:ignore --> <dt>ripgrep (<code>rg</code>)</dt><dd>A fast text search tool. oss-audit uses it for the paths, hosts and proprietary-reference checks.</dd>
       <dt>blocker</dt><dd>A result that forces NO-GO. Each of the four checks has its own <code>blocker</code> flag.</dd>
       <dt>fixture</dt><dd>Sample or test data that looks like a secret but is not meant to be one. It is reported, not blocking.</dd>
       <dt>exit code</dt><dd>The number a command hands back to whatever ran it: <code>0</code> for GO, <code>1</code> for NO-GO, <code>2</code> for a usage error.</dd>

@@ -131,9 +131,9 @@ Verdict: <span class="bad">NO-GO</span>   <span class="k">(exit code 1)</span></
         <div class="dim">
           <h4>Hardcoded paths and hosts <span class="chip nogo">3 findings</span></h4>
           <ul>
-            <li><code>scripts/deploy.sh:2</code> <span class="chip">local-path</span><span class="why">cd /Users/sam/code/paperlane &amp;&amp; npm ci</span></li> <!-- oss-audit:ignore -->
-            <li><code>scripts/deploy.sh:3</code> <span class="chip">internal-ip</span><span class="why">rsync -a ./ deploy@10.0.4.17:/srv/paperlane/</span></li> <!-- oss-audit:ignore -->
-            <li><code>scripts/deploy.sh:4</code> <span class="chip">internal-host</span><span class="why">ssh deploy@buildbox.tail4f2a1.ts.net systemctl restart paperlane</span></li> <!-- oss-audit:ignore -->
+            <!-- oss-audit:ignore --> <li><code>scripts/deploy.sh:2</code> <span class="chip">local-path</span><span class="why">cd /Users/sam/code/paperlane &amp;&amp; npm ci</span></li>
+            <!-- oss-audit:ignore --> <li><code>scripts/deploy.sh:3</code> <span class="chip">internal-ip</span><span class="why">rsync -a ./ deploy@10.0.4.17:/srv/paperlane/</span></li>
+            <!-- oss-audit:ignore --> <li><code>scripts/deploy.sh:4</code> <span class="chip">internal-host</span><span class="why">ssh deploy@buildbox.tail4f2a1.ts.net systemctl restart paperlane</span></li>
           </ul>
         </div>
         <div class="dim">
@@ -147,7 +147,7 @@ Verdict: <span class="bad">NO-GO</span>   <span class="k">(exit code 1)</span></
           <ul>
             <li><code>LICENSE</code> <span class="chip nogo">missing</span></li>
             <li><code>README.md</code> <span class="chip nogo">near-empty</span></li>
-            <li><code>docs/pricing-notes.md:1</code> <span class="chip">proprietary reference</span><span class="why">Confidential: pricing tiers for the Initech deal, do not share.</span></li> <!-- oss-audit:ignore -->
+            <!-- oss-audit:ignore --> <li><code>docs/pricing-notes.md:1</code> <span class="chip">proprietary reference</span><span class="why">Confidential: pricing tiers for the Initech deal, do not share.</span></li>
           </ul>
         </div>
       </article>
@@ -181,7 +181,7 @@ Verdict: <span class="ok">GO</span>   <span class="k">(exit code 0)</span></pre>
         </div>
         <div class="dim">
           <h4>OSS readiness <span class="chip go">ready</span></h4>
-          <p class="none"><code>LICENSE</code> and a real <code>README.md</code> are present, with no proprietary references.</p> <!-- oss-audit:ignore -->
+          <!-- oss-audit:ignore --> <p class="none"><code>LICENSE</code> and a real <code>README.md</code> are present, with no proprietary references.</p>
         </div>
         <p class="sample-note">The fix for a key in history is a fresh-history copy, not a new commit on top. Rotating the key is still on you.</p>
       </article>
@@ -225,7 +225,7 @@ Verdict: <span class="ok">GO</span>   <span class="k">(exit code 0)</span></pre>
       <li class="card">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5z"/><path d="M8.5 14l2.5 2.5L16 11"/></svg>
         <h3>OSS readiness</h3>
-        <p>A <code>LICENSE</code>, a README with real content, and none of your own "confidential" or client markers left in the text.</p> <!-- oss-audit:ignore -->
+        <!-- oss-audit:ignore --> <p>A <code>LICENSE</code>, a README with real content, and none of your own "confidential" or client markers left in the text.</p>
       </li>
       <li class="card">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>
