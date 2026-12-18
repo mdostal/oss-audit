@@ -1,7 +1,31 @@
 # oss-audit
 
-Unified scanner for auditing a repo's readiness to go open source. Checks four
-dimensions and gives a single GO / NO-GO verdict:
+**A GO / NO-GO audit for any git repo, before you make it public.** One command reads the full history and working tree for leaked secrets, hardcoded paths and hosts, committed env files and OSS-readiness gaps, then exits `0` (GO) or `1` (NO-GO) so CI can gate on it.
+
+![oss-audit scanning a fictional repo called paperlane: three real secrets, three hardcoded findings, a committed .env, verdict NO-GO](docs/assets/screenshot-nogo.png)
+
+<sub>Demo on `paperlane`, a fictional repo built by [`tests/demo-repo.sh`](tests/demo-repo.sh). Every key, path and host in it is made up.</sub>
+
+**Site:** <https://mdostal.github.io/oss-audit/> · **More tools:** <https://tools.mdostal.com/> · **License:** MIT
+
+## Quickstart
+
+Needs `bash`, `git`, `jq`, `ripgrep` (`rg`) and [`gitleaks`](https://github.com/gitleaks/gitleaks). There is no build step.
+
+```sh
+git clone https://github.com/mdostal/oss-audit.git && cd oss-audit
+
+# Try it on a throwaway repo first (made-up secrets, nothing real):
+d="$(mktemp -d)/paperlane" && tests/demo-repo.sh dirty "$d"
+bin/oss-audit "$d"                       # NO-GO, exit code 1
+
+# Then audit your own repo:
+bin/oss-audit ~/code/my-repo --json-out audit.json
+```
+
+## What it checks
+
+Four dimensions give a single GO / NO-GO verdict:
 
 1. **Secrets** — [gitleaks](https://github.com/gitleaks/gitleaks) over the full git
    history (not just the working tree), with test-fixture findings (`FAKE_`, `TEST_`,
@@ -23,7 +47,8 @@ Requires `bash`, `jq`, `ripgrep` (`rg`), and `git`. Secrets scanning additionall
 requires [`gitleaks`](https://github.com/gitleaks/gitleaks) on `PATH` — install it
 however you prefer (e.g. `mise use -g gitleaks`, `brew install gitleaks`, or download
 a release binary). If `gitleaks` isn't found, the secrets dimension is skipped with
-`tool_available: false` and does not block the other three checks.
+`tool_available: false` and does not block the other three checks, so a GO without
+gitleaks is not a full GO.
 
 No build step — `bin/oss-audit` sources the `lib/*.sh` scanners directly.
 
@@ -35,12 +60,14 @@ bin/oss-audit <repo-path> [--json-out <path>] [--quiet]
 
 - Prints a human-readable summary to stderr (suppress with `--quiet`).
 - Prints the full JSON report to stdout, or writes it to `--json-out <path>`.
-- Exits `0` when the verdict is `GO`, non-zero when it's `NO-GO` — safe to use as a CI gate.
+- Exits `0` when the verdict is `GO`, `1` when it's `NO-GO`, and `2` on a usage error — safe to use as a CI gate.
+- `<repo-path>` must be a git repository with a `.git` directory (a linked worktree has a `.git` file instead).
+- In CI, fetch the full history (no shallow clone), or gitleaks cannot see old commits.
 
 Example:
 
 ```sh
-bin/oss-audit ~/code/some-repo --json-out /tmp/some-repo-audit.json
+bin/oss-audit ~/code/some-repo --json-out audit.json
 ```
 
 ## Report shape
@@ -79,19 +106,28 @@ bin/oss-audit ~/code/some-repo --json-out /tmp/some-repo-audit.json
 
 Secret values are never emitted verbatim — `secret_masked` keeps only the first/last
 4 characters. The raw gitleaks report is written to a temp file that's deleted before
-the scan returns.
+the scan returns. Full field-by-field notes are in the
+[report reference](https://mdostal.github.io/oss-audit/report.html).
+
+Real, complete reports for the fictional demo repo are in
+[`tests/fixtures/`](tests/fixtures): `sample-nogo.json` and `sample-go.json`.
 
 ## Testing
 
 ```sh
 tests/run-tests.sh
+tests/check-docs.sh
 ```
 
-Builds a synthetic "dirty" repo (hardcoded paths, a committed `.env`, a real-looking
+`run-tests.sh` builds a synthetic "dirty" repo (hardcoded paths, a committed `.env`, a real-looking
 AWS key, a fixture-marked secret, proprietary references, no LICENSE/README) and a <!-- oss-audit:ignore -->
 synthetic "clean" repo entirely in a temp directory — nothing is committed to this
 repo's own history — runs the scanner against both, and asserts the expected verdict
 and findings.
+
+`check-docs.sh` checks the Pages site in `docs/`: local links and anchors resolve, the sample
+reports are what the scanner prints for the demo repo today, and the CSS tokens match
+`.pHive/brand/tokens.json`.
 
 ## Layout
 
@@ -103,6 +139,10 @@ lib/env-hygiene.sh      committed-secrets-file / .env.example check
 lib/oss-readiness.sh    LICENSE / README / disallowed-reference check
 lib/report-json.sh      aggregates the four dimensions into one JSON report + summary
 tests/run-tests.sh      scanner test harness (synthetic fixtures, no committed secrets)
+tests/demo-repo.sh      builds the fictional "paperlane" repo used by the demos and docs
+tests/check-docs.sh     checks the Pages site against the scanner and the design tokens
+docs/                   GitHub Pages site (static; no build step)
+.pHive/brand/           brand system, design tokens and logo exploration
 ```
 
 ## Extending
@@ -111,3 +151,7 @@ Each `lib/*.sh` file exposes one `run_*` function that takes a repo path and ret
 a JSON object with its own `blocker` boolean — add a new dimension by adding a new
 `lib/*-scan.sh` with the same shape, sourcing it from `bin/oss-audit`, and folding its
 `blocker` into `build_report` in `lib/report-json.sh`.
+
+## License
+
+[MIT](LICENSE). The Geist fonts bundled with the site are under the SIL Open Font License; see `docs/assets/fonts/`.

@@ -1,0 +1,94 @@
+{
+  "repo": "~/code/paperlane",
+  "scanned_at": "2026-12-18T15:50:27Z",
+  "secrets": {
+    "tool_available": true,
+    "findings": [
+      {
+        "file": "src/billing.js",
+        "line": 1,
+        "rule": "stripe-access-token",
+        "commit": "cff215ca8131722afd18c14d072a815e22cee753",
+        "secret_masked": "sk_l************************XcA9",
+        "category": "real"
+      },
+      {
+        "file": "tests/fixtures/sample.env",
+        "line": 1,
+        "rule": "generic-api-key",
+        "commit": "cff215ca8131722afd18c14d072a815e22cee753",
+        "secret_masked": "AKIA************VKTC",
+        "category": "test-fixture"
+      },
+      {
+        "file": "config/aws.js",
+        "line": 1,
+        "rule": "generic-api-key",
+        "commit": "7d27a3f704ec1f5bcc601e6377fdaea3c482adcc",
+        "secret_masked": "AKIA************9TRB",
+        "category": "real"
+      },
+      {
+        "file": ".env",
+        "line": 1,
+        "rule": "stripe-access-token",
+        "commit": "cff215ca8131722afd18c14d072a815e22cee753",
+        "secret_masked": "sk_l************************XcA9",
+        "category": "real"
+      }
+    ],
+    "real_count": 3,
+    "filtered_count": 1,
+    "blocker": true
+  },
+  "hardcoded": {
+    "findings": [
+      {
+        "file": "scripts/deploy.sh",
+        "line": 2,
+        "category": "local-path",
+        "match": "cd /Users/sam/code/paperlane && npm ci",
+        "is_fixture_path": false
+      },
+      {
+        "file": "scripts/deploy.sh",
+        "line": 3,
+        "category": "internal-ip",
+        "match": "rsync -a ./ deploy@10.0.4.17:/srv/paperlane/",
+        "is_fixture_path": false
+      },
+      {
+        "file": "scripts/deploy.sh",
+        "line": 4,
+        "category": "internal-host",
+        "match": "ssh deploy@buildbox.tail4f2a1.ts.net systemctl restart paperlane",
+        "is_fixture_path": false
+      }
+    ],
+    "count": 3,
+    "blocker": true
+  },
+  "env_hygiene": {
+    "committed_secret_files": [
+      ".env"
+    ],
+    "has_env_example": false,
+    "has_committed_env": true,
+    "blocker": true
+  },
+  "readiness": {
+    "license_present": false,
+    "readme_present": true,
+    "readme_non_empty": false,
+    "proprietary_refs": [
+      {
+        "file": "docs/pricing-notes.md",
+        "line": 1,
+        "match": "Confidential: pricing tiers for the Initech deal, do not share.",
+        "is_fixture_path": false
+      }
+    ],
+    "blocker": true
+  },
+  "go_no_go": "NO-GO"
+}

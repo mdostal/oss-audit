@@ -1,0 +1,30 @@
+{
+  "repo": "~/code/paperlane",
+  "scanned_at": "2026-12-18T15:50:27Z",
+  "secrets": {
+    "tool_available": true,
+    "findings": [],
+    "real_count": 0,
+    "filtered_count": 0,
+    "blocker": false
+  },
+  "hardcoded": {
+    "findings": [],
+    "count": 0,
+    "blocker": false
+  },
+  "env_hygiene": {
+    "committed_secret_files": [],
+    "has_env_example": true,
+    "has_committed_env": false,
+    "blocker": false
+  },
+  "readiness": {
+    "license_present": true,
+    "readme_present": true,
+    "readme_non_empty": true,
+    "proprietary_refs": [],
+    "blocker": false
+  },
+  "go_no_go": "GO"
+}

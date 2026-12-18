@@ -1,0 +1,50 @@
+/* oss-audit Pages site: motion. Loaded after site.css.
+   Rule: the base styles in site.css are always the final, still state. Everything here animates *from* a
+   hidden or displaced state back to it (keyframes have only `from`), so with animations off nothing is ever
+   left hidden. Timing comes from the tokens (--dur-*, --ease). Under prefers-reduced-motion nothing moves. */
+
+/* press and hover feedback */
+.btn, .seg button, .copy, .replay, .icon-btn, .nav a, .toc a { transition: transform var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease), filter var(--dur-fast) var(--ease); }
+.btn:active, .seg button:active, .copy:active, .replay:active, .icon-btn:active { transform: scale(0.96); }
+@media (hover: hover) and (pointer: fine) {
+  .card { transition: transform var(--dur-base) var(--ease), border-color var(--dur-base) var(--ease); }
+  .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+}
+
+/* theme wipe (View Transitions): the new theme spreads from the toggle */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-new(root) { z-index: 9999; }
+
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes pop { from { opacity: 0; transform: scale(0.6); } 60% { transform: scale(1.06); } }
+
+/* sample preview: lines stream in, the verdict stamps on, panels glide open */
+.term .ln { display: inline; }
+.term.play .ln { animation: ln-in var(--dur-base) var(--ease) both; animation-delay: calc(var(--i) * 85ms); }
+@keyframes ln-in { from { opacity: 0; transform: translateY(4px); } }
+.verdict.stamp { animation: stamp var(--dur-slow) var(--ease) both; }
+.verdict.stamp.go svg path { stroke-dasharray: 1; animation: draw 360ms var(--ease) 220ms both; }
+@keyframes stamp { from { opacity: 0; transform: scale(1.7) rotate(-7deg); } 60% { opacity: 1; transform: scale(0.95) rotate(1deg); } }
+.js .preview .sample.enter { animation: sample-in var(--dur-base) var(--ease) both; }
+@keyframes sample-in { from { opacity: 0; transform: translateY(8px); } }
+.dim-body { transition: grid-template-rows var(--dur-base) var(--ease); }
+.dim-toggle .chev { transition: transform var(--dur-base) var(--ease); }
+
+/* scroll reveal: only elements that start below the fold are hidden until they arrive */
+.js [data-reveal].pre { opacity: 0; transform: translateY(14px); }
+.js [data-reveal] { transition: opacity var(--dur-slow) var(--ease), transform var(--dur-slow) var(--ease); transition-delay: calc(var(--i, 0) * 70ms); }
+
+/* how it works: the flow builds left to right when it scrolls into view */
+.flow > * { animation: flow-in var(--dur-slow) var(--ease) both paused; animation-delay: calc(var(--i, 0) * 140ms); }
+.flow.is-in > * { animation-play-state: running; }
+.flow .flow-arrow svg path { stroke-dasharray: 1; }
+.flow.is-in .flow-arrow svg path { animation: draw var(--dur-slow) var(--ease) both; animation-delay: calc(var(--i, 0) * 140ms + 160ms); }
+@keyframes flow-in { from { opacity: 0; transform: translateX(-10px); } }
+@media (max-width: 860px) { @keyframes flow-in { from { opacity: 0; transform: translateY(-8px); } } }
+
+/* mobile menu */
+@media (max-width: 720px) { .js .nav.open { animation: menu-in var(--dur-base) var(--ease) both; } @keyframes menu-in { from { opacity: 0; transform: translateY(-6px); } } }
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal].pre { opacity: 1; transform: none; }
+}

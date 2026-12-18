@@ -1,0 +1,12 @@
+direction: 1
+candidate: 0
+notes: >-
+  oss-audit had no logo (no favicon, no Pages site), so a mark is shipped, not only offered.
+  Picked direction 1 / candidate 0 (Nano Banana 3): four equal cells are the four audit dimensions
+  (secrets, hardcoded paths, env hygiene, readiness) and one ticked cell is the GO verdict. It is the
+  simplest candidate, survives 16px, and needs no text. The other Nano Banana candidates were either
+  off-brief (a literal "M"/"A" monogram) or too detailed to shrink (d1-2 carries four tiny icons);
+  the Grok Imagine candidates all drifted into honeycomb/bee art with baked-in text.
+  The shipped mark is NOT the raster: it is redrawn by hand as a 625-byte SVG (docs/assets/mark.svg)
+  on a 64-unit grid with 4-unit strokes, with the ticked cell filled so the focal point holds at 16px.
+  Also shipped from it: favicon.svg, icon-32/192/512.png, apple-touch-icon.png and the Pages hero mark.

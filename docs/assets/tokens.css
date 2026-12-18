@@ -1,0 +1,76 @@
+/* GENERATED from .pHive/brand/tokens.json (source: .pHive/brand/brand-system.yaml). Do not edit by hand. */
+:root {
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+  --text-3xl: 48px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --radius-small: 4px;
+  --radius-medium: 8px;
+  --radius-large: 16px;
+  --radius-full: 9999px;
+  --dur-fast: 120ms;
+  --dur-base: 220ms;
+  --dur-slow: 420ms;
+  --ease: cubic-bezier(.2,.8,.2,1);
+  --brand-amber: #F5A524;
+}
+
+:root, :root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0E1514;
+  --bg-raised: #151E1D;
+  --bg-sunken: #0A100F;
+  --border: #52695F;
+  --border-strong: #6B847E;
+  --text: #F6F5F0;
+  --text-muted: #BCC8C4;
+  --accent: #F5A524;
+  --accent-text-on: #0E1514;
+  --go: #2FBF71;
+  --nogo: #FF6B5B;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #F6F5F0;
+  --bg-raised: #FFFFFF;
+  --bg-sunken: #ECEAE2;
+  --border: #908C7C;
+  --border-strong: #6B6757;
+  --text: #0E1514;
+  --text-muted: #3A4542;
+  --accent: #7A4A00;
+  --accent-text-on: #F6F5F0;
+  --go: #0B6A3B;
+  --nogo: #A8231A;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    color-scheme: light;
+    --bg: #F6F5F0;
+    --bg-raised: #FFFFFF;
+    --bg-sunken: #ECEAE2;
+    --border: #908C7C;
+    --border-strong: #6B6757;
+    --text: #0E1514;
+    --text-muted: #3A4542;
+    --accent: #7A4A00;
+    --accent-text-on: #F6F5F0;
+    --go: #0B6A3B;
+    --nogo: #A8231A;
+  }
+}
