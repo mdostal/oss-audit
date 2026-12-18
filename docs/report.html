@@ -162,7 +162,7 @@
     <ul>
       <li><strong>License:</strong> a file named <code>LICENSE*</code> in the repo root.</li>
       <li><strong>README:</strong> a <code>README*</code> in the root with more than 40 characters of real content once whitespace, <code>#</code>, <code>=</code> and <code>-</code> are removed.</li>
-      <li><strong>Proprietary references:</strong> a case-insensitive search for <code>client_secret</code> (or <code>client-secret</code>), <code>confidential</code>, <code>proprietary</code> and <code>internal only</code>, plus your own markers. Matches under fixture directories or on <code>oss-audit:ignore</code> lines do not block.</li>
+      <!-- oss-audit:ignore --> <li><strong>Proprietary references:</strong> a case-insensitive search for <code>client_secret</code> (or <code>client-secret</code>), <code>confidential</code>, <code>proprietary</code> and <code>internal only</code>, plus your own markers. Matches under fixture directories or on <code>oss-audit:ignore</code> lines do not block.</li>
     </ul>
     <!-- oss-audit:ignore --> <p>Any one of a missing licence, a missing or near-empty README, or a blocking proprietary reference sets <code>blocker</code>.</p>
 
