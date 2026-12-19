@@ -32,7 +32,7 @@
     toggle.addEventListener('click', (ev) => {
       const next = theme() === 'dark' ? 'light' : 'dark';
       const run = () => applyTheme(next);
-      if (window.ossMotion && window.ossMotion.themeWipe) window.ossMotion.themeWipe(run, ev); else run();
+      if (window.ossThemeWipe) window.ossThemeWipe(run, ev); else run();
     });
     lightMQ.addEventListener('change', paintToggle);
   }
