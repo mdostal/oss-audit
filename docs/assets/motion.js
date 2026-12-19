@@ -1,6 +1,6 @@
 /* oss-audit Pages site: motion. Loaded after site.js. Nothing here carries content: with this file removed, or
    with prefers-reduced-motion on, the page is complete and still. Each effect has one job:
-   - theme wipe   the new theme spreads from the toggle (one control, one effect)
+   - theme wipe   lives in theme-wipe.js (the dostal-tools motion kit), on the one theme toggle
    - terminal     the sample run prints line by line, then the verdict stamps on (explains what happened)
    - replay       run that again, on request
    - reveal       sections below the fold ease in as they arrive
@@ -13,24 +13,7 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
-  const motionOK = () => !reduce.matches;
-
-  /* ---------- theme wipe (View Transitions) ---------- */
-  window.ossMotion = {
-    themeWipe(apply, ev) {
-      if (!motionOK() || !document.startViewTransition) return apply();
-      const r = ev && ev.currentTarget ? ev.currentTarget.getBoundingClientRect() : null;
-      const keyboard = !ev || ev.detail === 0;
-      const x = keyboard || !r ? (r ? r.left + r.width / 2 : innerWidth - 40) : ev.clientX;
-      const y = keyboard || !r ? (r ? r.top + r.height / 2 : 30) : ev.clientY;
-      const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
-      const vt = document.startViewTransition(apply);
-      vt.ready.then(() => {
-        root.animate({ clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
-          { duration: 520, easing: 'cubic-bezier(.2,.8,.2,1)', pseudoElement: '::view-transition-new(root)' });
-      }).catch(() => {});
-    },
-  };
+  const motionOK = () => !reduce.matches && root.dataset.motion !== 'reduce';
 
   /* ---------- sample terminal: stream lines, stamp the verdict ---------- */
   const preview = $('#preview');
@@ -100,7 +83,7 @@
     $$('.card, .steps > li, .section-head, .foot-grid > div, .callout').forEach((t) => {
       const idx = [...t.parentElement.children].indexOf(t);
       t.setAttribute('data-reveal', ''); t.style.setProperty('--i', String(Math.min(idx, 5)));
-      if (t.getBoundingClientRect().top > vh) { t.classList.add('pre'); rev.observe(t); }
+      if (motionOK() && t.getBoundingClientRect().top > vh) { t.classList.add('pre'); rev.observe(t); }
     });
     const flow = $('.flow');
     if (flow) {

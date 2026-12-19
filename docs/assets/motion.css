@@ -11,10 +11,6 @@
   .card:hover { transform: translateY(-3px); border-color: var(--accent); }
 }
 
-/* theme wipe (View Transitions): the new theme spreads from the toggle */
-::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
-::view-transition-new(root) { z-index: 9999; }
-
 @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes pop { from { opacity: 0; transform: scale(0.6); } 60% { transform: scale(1.06); } }
 
@@ -48,3 +44,4 @@
 @media (prefers-reduced-motion: reduce) {
   .js [data-reveal].pre { opacity: 1; transform: none; }
 }
+html[data-motion="reduce"].js [data-reveal].pre { opacity: 1; transform: none; }
