@@ -1,0 +1,6 @@
+{
+  "repo": "oss-audit",
+  "sites": [
+    { "name": "site", "static": "docs", "mount": "/oss-audit/", "themeKey": "oss-audit-theme" }
+  ]
+}
