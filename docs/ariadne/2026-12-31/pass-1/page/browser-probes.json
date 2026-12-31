@@ -1,0 +1,2147 @@
+{
+  "kind": "supplementary-browser-probes",
+  "notAnAriadneScore": true,
+  "source": "heimdall PR #196; adapted",
+  "rows": [
+    {
+      "width": 390,
+      "colorScheme": "light",
+      "reducedMotion": "no-preference",
+      "status": 200,
+      "url": "http://127.0.0.1:43905/",
+      "before": [
+        {
+          "name": "stamp",
+          "state": "running",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "running",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        }
+      ],
+      "samples": [
+        {
+          "afterWaitMs": 0,
+          "animations": [
+            {
+              "name": "background-color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "stamp",
+              "state": "running",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        },
+        {
+          "afterWaitMs": 80,
+          "animations": [
+            {
+              "name": "background-color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "stamp",
+              "state": "running",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        },
+        {
+          "afterWaitMs": 350,
+          "animations": [
+            {
+              "name": "stamp",
+              "state": "finished",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        }
+      ],
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "background": "rgb(246, 245, 240)",
+      "htmlTheme": "light",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "headings": [
+        "Know what you're about to make public."
+      ],
+      "smallControls": [],
+      "overflow": [],
+      "focusVisible": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "colorScheme": "light",
+      "reducedMotion": "reduce",
+      "status": 200,
+      "url": "http://127.0.0.1:43905/",
+      "before": [],
+      "samples": [
+        {
+          "afterWaitMs": 0,
+          "animations": []
+        },
+        {
+          "afterWaitMs": 80,
+          "animations": []
+        },
+        {
+          "afterWaitMs": 350,
+          "animations": []
+        }
+      ],
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "background": "rgb(246, 245, 240)",
+      "htmlTheme": "light",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "headings": [
+        "Know what you're about to make public."
+      ],
+      "smallControls": [],
+      "overflow": [],
+      "focusVisible": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "colorScheme": "dark",
+      "reducedMotion": "no-preference",
+      "status": 200,
+      "url": "http://127.0.0.1:43905/",
+      "before": [
+        {
+          "name": "stamp",
+          "state": "running",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "running",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        }
+      ],
+      "samples": [
+        {
+          "afterWaitMs": 0,
+          "animations": [
+            {
+              "name": "background-color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "stamp",
+              "state": "running",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        },
+        {
+          "afterWaitMs": 80,
+          "animations": [
+            {
+              "name": "background-color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "stamp",
+              "state": "running",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        },
+        {
+          "afterWaitMs": 350,
+          "animations": [
+            {
+              "name": "stamp",
+              "state": "finished",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        }
+      ],
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "background": "rgb(14, 21, 20)",
+      "htmlTheme": "dark",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "headings": [
+        "Know what you're about to make public."
+      ],
+      "smallControls": [],
+      "overflow": [],
+      "focusVisible": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "colorScheme": "dark",
+      "reducedMotion": "reduce",
+      "status": 200,
+      "url": "http://127.0.0.1:43905/",
+      "before": [],
+      "samples": [
+        {
+          "afterWaitMs": 0,
+          "animations": []
+        },
+        {
+          "afterWaitMs": 80,
+          "animations": []
+        },
+        {
+          "afterWaitMs": 350,
+          "animations": []
+        }
+      ],
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "background": "rgb(14, 21, 20)",
+      "htmlTheme": "dark",
+      "scrollWidth": 390,
+      "viewport": 390,
+      "headings": [
+        "Know what you're about to make public."
+      ],
+      "smallControls": [],
+      "overflow": [],
+      "focusVisible": true,
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "colorScheme": "light",
+      "reducedMotion": "no-preference",
+      "status": 200,
+      "url": "http://127.0.0.1:43905/",
+      "before": [
+        {
+          "name": "stamp",
+          "state": "running",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        }
+      ],
+      "samples": [
+        {
+          "afterWaitMs": 0,
+          "animations": [
+            {
+              "name": "background-color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "stamp",
+              "state": "finished",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        },
+        {
+          "afterWaitMs": 80,
+          "animations": [
+            {
+              "name": "background-color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "stamp",
+              "state": "finished",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        },
+        {
+          "afterWaitMs": 350,
+          "animations": [
+            {
+              "name": "stamp",
+              "state": "finished",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        }
+      ],
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "background": "rgb(246, 245, 240)",
+      "htmlTheme": "light",
+      "scrollWidth": 1280,
+      "viewport": 1280,
+      "headings": [
+        "Know what you're about to make public."
+      ],
+      "smallControls": [
+        {
+          "tag": "A",
+          "text": "Copy-paste GitHub Actions workflow",
+          "width": 236,
+          "height": 18
+        }
+      ],
+      "overflow": [],
+      "focusVisible": true,
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "colorScheme": "light",
+      "reducedMotion": "reduce",
+      "status": 200,
+      "url": "http://127.0.0.1:43905/",
+      "before": [],
+      "samples": [
+        {
+          "afterWaitMs": 0,
+          "animations": []
+        },
+        {
+          "afterWaitMs": 80,
+          "animations": []
+        },
+        {
+          "afterWaitMs": 350,
+          "animations": []
+        }
+      ],
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "background": "rgb(246, 245, 240)",
+      "htmlTheme": "light",
+      "scrollWidth": 1280,
+      "viewport": 1280,
+      "headings": [
+        "Know what you're about to make public."
+      ],
+      "smallControls": [
+        {
+          "tag": "A",
+          "text": "Copy-paste GitHub Actions workflow",
+          "width": 236,
+          "height": 18
+        }
+      ],
+      "overflow": [],
+      "focusVisible": true,
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "colorScheme": "dark",
+      "reducedMotion": "no-preference",
+      "status": 200,
+      "url": "http://127.0.0.1:43905/",
+      "before": [
+        {
+          "name": "stamp",
+          "state": "running",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "ln-in",
+          "state": "finished",
+          "duration": 220,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        },
+        {
+          "name": "flow-in",
+          "state": "paused",
+          "duration": 420,
+          "iterations": 1
+        }
+      ],
+      "samples": [
+        {
+          "afterWaitMs": 0,
+          "animations": [
+            {
+              "name": "background-color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "stamp",
+              "state": "running",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        },
+        {
+          "afterWaitMs": 80,
+          "animations": [
+            {
+              "name": "background-color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "color",
+              "state": "running",
+              "duration": 120,
+              "iterations": 1
+            },
+            {
+              "name": "stamp",
+              "state": "running",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        },
+        {
+          "afterWaitMs": 350,
+          "animations": [
+            {
+              "name": "stamp",
+              "state": "finished",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "ln-in",
+              "state": "finished",
+              "duration": 220,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            },
+            {
+              "name": "flow-in",
+              "state": "paused",
+              "duration": 420,
+              "iterations": 1
+            }
+          ]
+        }
+      ],
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "background": "rgb(14, 21, 20)",
+      "htmlTheme": "dark",
+      "scrollWidth": 1280,
+      "viewport": 1280,
+      "headings": [
+        "Know what you're about to make public."
+      ],
+      "smallControls": [
+        {
+          "tag": "A",
+          "text": "Copy-paste GitHub Actions workflow",
+          "width": 236,
+          "height": 18
+        }
+      ],
+      "overflow": [],
+      "focusVisible": true,
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "colorScheme": "dark",
+      "reducedMotion": "reduce",
+      "status": 200,
+      "url": "http://127.0.0.1:43905/",
+      "before": [],
+      "samples": [
+        {
+          "afterWaitMs": 0,
+          "animations": []
+        },
+        {
+          "afterWaitMs": 80,
+          "animations": []
+        },
+        {
+          "afterWaitMs": 350,
+          "animations": []
+        }
+      ],
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "background": "rgb(14, 21, 20)",
+      "htmlTheme": "dark",
+      "scrollWidth": 1280,
+      "viewport": 1280,
+      "headings": [
+        "Know what you're about to make public."
+      ],
+      "smallControls": [
+        {
+          "tag": "A",
+          "text": "Copy-paste GitHub Actions workflow",
+          "width": 236,
+          "height": 18
+        }
+      ],
+      "overflow": [],
+      "focusVisible": true,
+      "errors": []
+    }
+  ]
+}

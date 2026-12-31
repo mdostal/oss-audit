@@ -1,0 +1,71 @@
+{
+  "passes": {
+    "1": [
+      {
+        "surface": "page",
+        "rows": 8,
+        "httpFailures": [],
+        "overflowPixels": 0,
+        "pageErrors": []
+      }
+    ],
+    "2": [
+      {
+        "surface": "page",
+        "rows": 8,
+        "httpFailures": [],
+        "overflowPixels": 0,
+        "pageErrors": []
+      }
+    ],
+    "3": [
+      {
+        "surface": "page",
+        "rows": 8,
+        "httpFailures": [],
+        "overflowPixels": 0,
+        "pageErrors": []
+      }
+    ]
+  },
+  "interactions": {
+    "page": {
+      "rows": 8,
+      "pageErrors": [],
+      "overflowPixels": 0,
+      "reducedMotionRunningSamples": 0,
+      "maxReducedDurationMs": 0
+    }
+  },
+  "logoAssetsChanged": false,
+  "finalContrast": [
+    {
+      "run": "oss-audit-page-isolated-local-390x844-20261231T031023Z",
+      "theme": "light",
+      "status": "ok",
+      "failures": 0,
+      "needsReview": 0
+    },
+    {
+      "run": "oss-audit-page-isolated-local-390x844-20261231T031023Z",
+      "theme": "dark",
+      "status": "ok",
+      "failures": 0,
+      "needsReview": 0
+    },
+    {
+      "run": "oss-audit-page-isolated-local-1280x900-20261231T031027Z",
+      "theme": "light",
+      "status": "ok",
+      "failures": 0,
+      "needsReview": 0
+    },
+    {
+      "run": "oss-audit-page-isolated-local-1280x900-20261231T031027Z",
+      "theme": "dark",
+      "status": "ok",
+      "failures": 0,
+      "needsReview": 0
+    }
+  ]
+}
