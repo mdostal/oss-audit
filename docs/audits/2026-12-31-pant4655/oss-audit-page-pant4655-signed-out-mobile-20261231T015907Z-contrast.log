@@ -1,0 +1,12 @@
+theme light: 3 states
+robots http://127.0.0.1:43872: robots.txt answered 404: allow all
+  light 01b1d88bfdaae8e5 /: ok 0 failing, 0 to review
+  light 1e21215e1d950b8a /quickstart.html: ok 0 failing, 0 to review
+  light 2408b51fff593b6d /: skipped (no entry URL: a click reached this state, and clicks are never replayed)
+theme dark: 3 states
+robots http://127.0.0.1:43872: robots.txt answered 404: allow all
+  dark 01b1d88bfdaae8e5 /: ok 0 failing, 0 to review
+  dark 1e21215e1d950b8a /quickstart.html: ok 0 failing, 0 to review
+  dark 2408b51fff593b6d /: skipped (no entry URL: a click reached this state, and clicks are never replayed)
+contrast: <workdir>/evidence/oss-audit/runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/contrast.json (complete; states skipped: 1 no-entry-url; requests blocked: 0)
+contrast: light: 0 failing elements on 2 of 3 states (1 not audited); dark: 0 failing elements on 2 of 3 states (1 not audited)

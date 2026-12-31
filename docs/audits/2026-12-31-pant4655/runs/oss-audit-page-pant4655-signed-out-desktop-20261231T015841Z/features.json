@@ -1,0 +1,57 @@
+{
+  "featuresVersion": 1,
+  "snapshotId": "oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z",
+  "graphHash": "b98d9f82024b24383d6de03acfcb0023877a577c814ade4af62fa30a071c3f32",
+  "derivedAt": "2026-12-31T01:59:05.062Z",
+  "features": [
+    {
+      "id": "/|how it works",
+      "name": "How it works",
+      "routePrefix": "/",
+      "navLabel": "How it works",
+      "states": [
+        "824968b32fd503a2"
+      ],
+      "flows": [],
+      "coverage": {
+        "complete": 0,
+        "partial": 1,
+        "unexplored": 0,
+        "ratio": 0
+      }
+    },
+    {
+      "id": "/quickstart.html|quickstart",
+      "name": "Quickstart",
+      "routePrefix": "/quickstart.html",
+      "navLabel": "Quickstart",
+      "states": [
+        "430112bc55c0c20d"
+      ],
+      "flows": [],
+      "coverage": {
+        "complete": 0,
+        "partial": 1,
+        "unexplored": 0,
+        "ratio": 0
+      }
+    },
+    {
+      "id": "/report.html|report reference",
+      "name": "Report reference",
+      "routePrefix": "/report.html",
+      "navLabel": "Report reference",
+      "states": [
+        "7e9680efbbaa5ab6"
+      ],
+      "flows": [],
+      "coverage": {
+        "complete": 0,
+        "partial": 1,
+        "unexplored": 0,
+        "ratio": 0
+      }
+    }
+  ],
+  "unassigned": []
+}

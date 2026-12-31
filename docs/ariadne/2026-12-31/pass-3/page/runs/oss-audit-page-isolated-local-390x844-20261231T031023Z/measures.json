@@ -1,0 +1,264 @@
+{
+  "measuresVersion": 1,
+  "snapshotId": "oss-audit-page-isolated-local-390x844-20261231T031023Z",
+  "target": "oss-audit-page",
+  "role": "isolated-local",
+  "viewport": "390x844",
+  "contrastThemes": [
+    "light",
+    "dark"
+  ],
+  "config": {
+    "weights": {
+      "controls": 3,
+      "controlsAboveFold": 1,
+      "words": 2,
+      "sections": 1,
+      "fields": 2,
+      "requiredFields": 1,
+      "depth": 1,
+      "modals": 1,
+      "linksOut": 0.5,
+      "contrastFailures": 2
+    },
+    "scales": {
+      "controls": 60,
+      "controlsAboveFold": 25,
+      "words": 600,
+      "sections": 8,
+      "fields": 6,
+      "requiredFields": 4,
+      "depth": 3,
+      "modals": 2,
+      "linksOut": 10,
+      "contrastFailures": 5
+    },
+    "thresholds": {
+      "screen": {
+        "score": 55,
+        "controls": 100,
+        "controlsAboveFold": 40,
+        "words": 1500,
+        "fields": 12,
+        "contrastFailures": 10
+      },
+      "flow": {
+        "steps": 10,
+        "clicks": 10,
+        "typingFields": 8,
+        "screens": 6,
+        "resultMs": 3000
+      }
+    },
+    "flows": [],
+    "laws": {
+      "primaryActionsTarget": 1,
+      "primaryMinRatio": 3,
+      "accentMinChroma": 0.06,
+      "accentMaxShare": 0.15,
+      "progressMinSteps": 3
+    }
+  },
+  "screens": [
+    {
+      "stateId": "01b1d88bfdaae8e5",
+      "route": "/",
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "dialogs": [],
+      "controls": 34,
+      "controlsAboveFold": 6,
+      "controlsHidden": 10,
+      "words": 998,
+      "wordsEstimated": false,
+      "sections": 23,
+      "fields": 0,
+      "requiredFields": 0,
+      "optionalFields": 0,
+      "depth": 0,
+      "modals": 0,
+      "modalsOpen": 0,
+      "modalsReachable": 0,
+      "linksOut": 7,
+      "contrast": {
+        "light": 0,
+        "dark": 0
+      },
+      "contrastFailures": 0,
+      "score": 24,
+      "terms": [
+        {
+          "measure": "words",
+          "value": 998,
+          "weight": 2,
+          "scale": 600,
+          "normalized": 0.6245306633291614,
+          "points": 8.614216045919466
+        },
+        {
+          "measure": "controls",
+          "value": 34,
+          "weight": 3,
+          "scale": 60,
+          "normalized": 0.3617021276595745,
+          "points": 7.4834922964049895
+        },
+        {
+          "measure": "sections",
+          "value": 23,
+          "weight": 1,
+          "scale": 8,
+          "normalized": 0.7419354838709677,
+          "points": 5.116796440489432
+        },
+        {
+          "measure": "linksOut",
+          "value": 7,
+          "weight": 0.5,
+          "scale": 10,
+          "normalized": 0.4117647058823529,
+          "points": 1.4198782961460445
+        },
+        {
+          "measure": "controlsAboveFold",
+          "value": 6,
+          "weight": 1,
+          "scale": 25,
+          "normalized": 0.1935483870967742,
+          "points": 1.3348164627363739
+        },
+        {
+          "measure": "fields",
+          "value": 0,
+          "weight": 2,
+          "scale": 6,
+          "normalized": 0,
+          "points": 0
+        },
+        {
+          "measure": "requiredFields",
+          "value": 0,
+          "weight": 1,
+          "scale": 4,
+          "normalized": 0,
+          "points": 0
+        },
+        {
+          "measure": "depth",
+          "value": 0,
+          "weight": 1,
+          "scale": 3,
+          "normalized": 0,
+          "points": 0
+        },
+        {
+          "measure": "modals",
+          "value": 0,
+          "weight": 1,
+          "scale": 2,
+          "normalized": 0,
+          "points": 0
+        },
+        {
+          "measure": "contrastFailures",
+          "value": 0,
+          "weight": 2,
+          "scale": 5,
+          "normalized": 0,
+          "points": 0
+        }
+      ],
+      "heavy": false,
+      "heavyReasons": [],
+      "deadEnd": false,
+      "edgesNotRecorded": null,
+      "uiLaws": {
+        "primaryActions": {
+          "light": {
+            "count": 1,
+            "actions": [
+              {
+                "name": "Quickstart",
+                "fill": "#7a4a00",
+                "surround": "#f6f5f0",
+                "ratio": 6.85,
+                "apca": 79.6
+              }
+            ],
+            "standout": {
+              "ratio": 6.85,
+              "nextRatio": 1
+            }
+          },
+          "dark": {
+            "count": 1,
+            "actions": [
+              {
+                "name": "Quickstart",
+                "fill": "#f5a524",
+                "surround": "#0e1514",
+                "ratio": 9.06,
+                "apca": -62.2
+              }
+            ],
+            "standout": {
+              "ratio": 9.06,
+              "nextRatio": 1
+            }
+          }
+        },
+        "colourShare": {
+          "light": {
+            "top": [
+              {
+                "hex": "#f6f5f0",
+                "share": 0.8516,
+                "chroma": 0.007
+              },
+              {
+                "hex": "#7a4a00",
+                "share": 0.0551,
+                "chroma": 0.1
+              },
+              {
+                "hex": "#0e1514",
+                "share": 0.0242,
+                "chroma": 0.011
+              }
+            ],
+            "dominant": 0.8516,
+            "secondary": 0.0551,
+            "accent": 0,
+            "accentColours": []
+          },
+          "dark": {
+            "top": [
+              {
+                "hex": "#0e1514",
+                "share": 0.8515,
+                "chroma": 0.011
+              },
+              {
+                "hex": "#f5a524",
+                "share": 0.0554,
+                "chroma": 0.158
+              },
+              {
+                "hex": "#f6f5f0",
+                "share": 0.0233,
+                "chroma": 0.007
+              }
+            ],
+            "dominant": 0.8515,
+            "secondary": 0.0554,
+            "accent": 0,
+            "accentColours": []
+          }
+        },
+        "flags": []
+      }
+    }
+  ],
+  "flows": [],
+  "deadEnds": [],
+  "edgesNotRecorded": []
+}

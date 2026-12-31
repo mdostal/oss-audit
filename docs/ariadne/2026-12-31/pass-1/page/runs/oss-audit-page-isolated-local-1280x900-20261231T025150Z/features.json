@@ -1,0 +1,53 @@
+{
+  "featuresVersion": 1,
+  "snapshotId": "oss-audit-page-isolated-local-1280x900-20261231T025150Z",
+  "graphHash": "bbc94d21db1269ed4605a5c6b1bc26925b7f3c4ab772577a42e309692589c0dd",
+  "derivedAt": "2026-12-31T02:51:53.772Z",
+  "features": [
+    {
+      "id": "/|how it works",
+      "name": "How it works",
+      "routePrefix": "/",
+      "navLabel": "How it works",
+      "states": [
+        "824968b32fd503a2"
+      ],
+      "flows": [],
+      "coverage": {
+        "complete": 0,
+        "partial": 1,
+        "unexplored": 0,
+        "ratio": 0
+      }
+    },
+    {
+      "id": "/quickstart.html|quickstart",
+      "name": "Quickstart",
+      "routePrefix": "/quickstart.html",
+      "navLabel": "Quickstart",
+      "states": [],
+      "flows": [],
+      "coverage": {
+        "complete": 0,
+        "partial": 0,
+        "unexplored": 0,
+        "ratio": 0
+      }
+    },
+    {
+      "id": "/report.html|report reference",
+      "name": "Report reference",
+      "routePrefix": "/report.html",
+      "navLabel": "Report reference",
+      "states": [],
+      "flows": [],
+      "coverage": {
+        "complete": 0,
+        "partial": 0,
+        "unexplored": 0,
+        "ratio": 0
+      }
+    }
+  ],
+  "unassigned": []
+}

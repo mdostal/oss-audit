@@ -1,0 +1,42 @@
+{
+  "setVersion": 1,
+  "id": "oss-audit-page-isolated-local-set-20261231T031023Z",
+  "target": "oss-audit-page",
+  "role": "isolated-local",
+  "mode": "bounded",
+  "configPath": "docs/ariadne/2026-12-31/pass-3/page/config.json",
+  "configHash": "0d3043131142eec84167a074bffaeee6229d2484d5cd2da39c82347e214f1c92",
+  "createdAt": "2026-12-31T03:10:23.577Z",
+  "viewports": [
+    {
+      "name": "390x844",
+      "width": 390,
+      "height": 844,
+      "class": "custom",
+      "source": "custom"
+    },
+    {
+      "name": "1280x900",
+      "width": 1280,
+      "height": 900,
+      "class": "custom",
+      "source": "custom"
+    }
+  ],
+  "members": [
+    {
+      "viewportName": "390x844",
+      "snapshotId": "oss-audit-page-isolated-local-390x844-20261231T031023Z",
+      "runDir": "docs/ariadne/2026-12-31/pass-3/page/runs/oss-audit-page-isolated-local-390x844-20261231T031023Z",
+      "status": "complete"
+    },
+    {
+      "viewportName": "1280x900",
+      "snapshotId": "oss-audit-page-isolated-local-1280x900-20261231T031027Z",
+      "runDir": "docs/ariadne/2026-12-31/pass-3/page/runs/oss-audit-page-isolated-local-1280x900-20261231T031027Z",
+      "status": "complete"
+    }
+  ],
+  "status": "complete",
+  "breakpoints": null
+}

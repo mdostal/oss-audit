@@ -1,0 +1,1263 @@
+{
+  "scoresVersion": 1,
+  "snapshotId": "oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z",
+  "crawlSet": "oss-audit-page-pant4655-signed-out-set-20261231T015841Z",
+  "viewportClass": "mobile",
+  "graphHash": "be2e1ad3b356bea4ecf8e4ddf3f9167aa535ef827d14fa356e9105fafd637d6a",
+  "measureConfigHash": "909f917530290af2f72c8f0243988a85c5ad9a26058046f65bac31c933e84b25",
+  "measureConfig": {
+    "measureConfigVersion": 1,
+    "target": "oss-audit-page-pant4655",
+    "sourcePath": null,
+    "flows": [],
+    "presets": {},
+    "presetFor": {
+      "desktop": "none",
+      "tablet": "none",
+      "mobile": "none",
+      "custom": "none"
+    },
+    "levelsK": 3
+  },
+  "measureVersion": "measure@2",
+  "registryVersion": 5,
+  "measuredAt": "2026-12-31T01:59:57.854Z",
+  "states": {
+    "01b1d88bfdaae8e5": {
+      "route": "/",
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "coverage": "partial",
+      "leaves": {
+        "items.controls": {
+          "fold": {
+            "value": 6,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 34,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.actions": {
+          "fold": {
+            "value": 2,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 14,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.inputs": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.links": {
+          "fold": {
+            "value": 4,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 20,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.navigation": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.requiredInputs": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.riskyActions": {
+          "fold": {
+            "value": 1,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 7,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.hiddenControls": {
+          "page": {
+            "value": 10,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.headings": {
+          "page": {
+            "value": 9,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.textLength": {
+          "page": {
+            "value": 6773,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.textDensity": {
+          "page": {
+            "value": 17.71024542796927,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.openDialogs": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.choiceCostSec": {
+          "fold": {
+            "value": 0.46458839376460837,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0.6503426413555973,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.landmarks": {
+          "fold": {
+            "value": 3,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 9,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.clusters": {
+          "fold": {
+            "value": 4,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 24,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.headingsPerSection": {
+          "page": {
+            "value": 1,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.listTableGroups": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 6,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.maxGroupSize": {
+          "fold": {
+            "value": 2,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 5,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "levels.minSteps": {
+          "whole": {
+            "value": 0,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "levels.discoveryDepth": {
+          "whole": {
+            "value": 0,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.outDegree": {
+          "whole": {
+            "value": 2,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.inDegree": {
+          "whole": {
+            "value": 0,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.deadEnd": {
+          "whole": {
+            "value": null,
+            "status": "n/a",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.betweenness": {
+          "whole": {
+            "value": 0,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        }
+      }
+    },
+    "1e21215e1d950b8a": {
+      "route": "/quickstart.html",
+      "title": "Quickstart · oss-audit",
+      "coverage": "partial",
+      "leaves": {
+        "items.controls": {
+          "fold": {
+            "value": 10,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 29,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.actions": {
+          "fold": {
+            "value": 2,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 10,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.inputs": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.links": {
+          "fold": {
+            "value": 8,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 19,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.navigation": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.requiredInputs": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.riskyActions": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 5,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.hiddenControls": {
+          "page": {
+            "value": 4,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.headings": {
+          "page": {
+            "value": 10,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.textLength": {
+          "page": {
+            "value": 5227,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.textDensity": {
+          "page": {
+            "value": 20.072733417049726,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.openDialogs": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.choiceCostSec": {
+          "fold": {
+            "value": 0.5167545294909838,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0.6325512476486814,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.landmarks": {
+          "fold": {
+            "value": 2,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 3,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.clusters": {
+          "fold": {
+            "value": 4,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 19,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.headingsPerSection": {
+          "page": {
+            "value": 3.3333333333333335,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.listTableGroups": {
+          "fold": {
+            "value": 1,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 6,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.maxGroupSize": {
+          "fold": {
+            "value": 6,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 6,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "levels.minSteps": {
+          "whole": {
+            "value": 1,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "levels.discoveryDepth": {
+          "whole": {
+            "value": 1,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.outDegree": {
+          "whole": {
+            "value": 0,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.inDegree": {
+          "whole": {
+            "value": 1,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.deadEnd": {
+          "whole": {
+            "value": null,
+            "status": "n/a",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.betweenness": {
+          "whole": {
+            "value": 0,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        }
+      }
+    },
+    "2408b51fff593b6d": {
+      "route": "/",
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "coverage": "partial",
+      "leaves": {
+        "items.controls": {
+          "fold": {
+            "value": 3,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 34,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.actions": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 14,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.inputs": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.links": {
+          "fold": {
+            "value": 3,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 20,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.navigation": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.requiredInputs": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.riskyActions": {
+          "fold": {
+            "value": 1,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 7,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.hiddenControls": {
+          "page": {
+            "value": 10,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.headings": {
+          "page": {
+            "value": 9,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.textLength": {
+          "page": {
+            "value": 6259,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.textDensity": {
+          "page": {
+            "value": 16.90940675241592,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.openDialogs": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "items.choiceCostSec": {
+          "fold": {
+            "value": 0.4,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 0.6503426413555973,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.landmarks": {
+          "fold": {
+            "value": 2,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 9,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.clusters": {
+          "fold": {
+            "value": 2,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 24,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.headingsPerSection": {
+          "page": {
+            "value": 1,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.listTableGroups": {
+          "fold": {
+            "value": 0,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 6,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "groupings.maxGroupSize": {
+          "fold": {
+            "value": 2,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          },
+          "page": {
+            "value": 5,
+            "status": "ok",
+            "coverage": null,
+            "error": null
+          }
+        },
+        "levels.minSteps": {
+          "whole": {
+            "value": 1,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "levels.discoveryDepth": {
+          "whole": {
+            "value": 1,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.outDegree": {
+          "whole": {
+            "value": 0,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.inDegree": {
+          "whole": {
+            "value": 1,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.deadEnd": {
+          "whole": {
+            "value": null,
+            "status": "n/a",
+            "coverage": "partial",
+            "error": null
+          }
+        },
+        "connectivity.betweenness": {
+          "whole": {
+            "value": 0,
+            "status": "ok",
+            "coverage": "partial",
+            "error": null
+          }
+        }
+      }
+    }
+  },
+  "flows": {
+    "auto:1e21215e1d950b8a": {
+      "id": "auto:1e21215e1d950b8a",
+      "name": "Reach Quickstart · oss-audit",
+      "kind": "auto",
+      "status": "resolved",
+      "path": {
+        "flowId": "auto:1e21215e1d950b8a",
+        "steps": [
+          {
+            "from": "01b1d88bfdaae8e5",
+            "to": "1e21215e1d950b8a",
+            "action": {
+              "type": "click",
+              "controlKey": "link|Quickstart|1",
+              "value": "http://127.0.0.1:43872/quickstart.html"
+            },
+            "control": {
+              "key": "link|Quickstart|1",
+              "role": "link",
+              "name": "Quickstart",
+              "tag": "a",
+              "selector": {
+                "role": "link",
+                "name": "Quickstart",
+                "nth": 1,
+                "testId": null,
+                "css": "#main > section:nth-of-type(1) > div > div > div:nth-of-type(1) > a:nth-of-type(1)"
+              },
+              "box": {
+                "x": 16,
+                "y": 580,
+                "width": 358,
+                "height": 48
+              },
+              "visibility": "visible",
+              "disabled": false,
+              "inDialog": false,
+              "href": "http://127.0.0.1:43872/quickstart.html",
+              "risk": null,
+              "riskReason": null,
+              "required": null,
+              "groupId": null,
+              "landmark": 2,
+              "navLandmark": null
+            },
+            "blocked": false,
+            "segment": 0
+          }
+        ],
+        "seams": [],
+        "viewport": {
+          "name": "mobile",
+          "width": 390,
+          "height": 844,
+          "class": "mobile",
+          "isMobile": true,
+          "hasTouch": true
+        }
+      },
+      "fewestHops": 1,
+      "leaves": {
+        "path.steps": {
+          "value": 1,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.clicks": {
+          "value": 1,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.typing": {
+          "value": 0,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.selects": {
+          "value": 0,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.scrolls": {
+          "value": 0,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.screens": {
+          "value": 2,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.branches": {
+          "value": 1,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.seconds": {
+          "value": 2.410994284987294,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.fewestHops": {
+          "value": 1,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        }
+      },
+      "timings": {
+        "A": {
+          "seconds": 2.410994284987294,
+          "operators": [
+            {
+              "op": "M",
+              "seconds": 1.35,
+              "step": 0,
+              "note": null
+            },
+            {
+              "op": "CHOICE",
+              "seconds": 0.6503426413555973,
+              "step": 0,
+              "note": null
+            },
+            {
+              "op": "TAP",
+              "seconds": 0.4106516436316967,
+              "step": 0,
+              "note": null
+            },
+            {
+              "op": "R",
+              "seconds": 0,
+              "step": 0,
+              "note": null
+            }
+          ],
+          "engine": "A",
+          "version": "klm@1"
+        },
+        "B": {
+          "seconds": 1.69,
+          "operators": [
+            {
+              "op": "M",
+              "seconds": 0.55,
+              "step": 0,
+              "note": "Look"
+            },
+            {
+              "op": "CHOICE",
+              "seconds": 0.65,
+              "step": 0,
+              "note": "Think; choice time"
+            },
+            {
+              "op": "TAP",
+              "seconds": 0.49,
+              "step": 0,
+              "note": "Touch"
+            },
+            {
+              "op": "R",
+              "seconds": 0,
+              "step": 0,
+              "note": "Wait; system response"
+            }
+          ],
+          "engine": "B",
+          "version": "cogulator@e1fd3ff"
+        }
+      }
+    },
+    "auto:2408b51fff593b6d": {
+      "id": "auto:2408b51fff593b6d",
+      "name": "Reach oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "kind": "auto",
+      "status": "resolved",
+      "path": {
+        "flowId": "auto:2408b51fff593b6d",
+        "steps": [
+          {
+            "from": "01b1d88bfdaae8e5",
+            "to": "2408b51fff593b6d",
+            "action": {
+              "type": "click",
+              "controlKey": "tab|Fresh history GO|0",
+              "value": null
+            },
+            "control": {
+              "key": "tab|Fresh history GO|0",
+              "role": "tab",
+              "name": "Fresh history GO",
+              "tag": "button",
+              "selector": {
+                "role": "tab",
+                "name": "Fresh history GO",
+                "nth": 0,
+                "testId": null,
+                "css": "#tab-sample-go"
+              },
+              "box": {
+                "x": 191,
+                "y": 2161,
+                "width": 168,
+                "height": 44
+              },
+              "visibility": "folded",
+              "disabled": false,
+              "inDialog": false,
+              "href": null,
+              "risk": null,
+              "riskReason": null,
+              "required": null,
+              "groupId": null,
+              "landmark": 4,
+              "navLandmark": null
+            },
+            "blocked": false,
+            "segment": 0
+          }
+        ],
+        "seams": [],
+        "viewport": {
+          "name": "mobile",
+          "width": 390,
+          "height": 844,
+          "class": "mobile",
+          "isMobile": true,
+          "hasTouch": true
+        }
+      },
+      "fewestHops": 1,
+      "leaves": {
+        "path.steps": {
+          "value": 1,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.clicks": {
+          "value": 1,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.typing": {
+          "value": 0,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.selects": {
+          "value": 0,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.scrolls": {
+          "value": 1,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.screens": {
+          "value": 2,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.branches": {
+          "value": 1,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.seconds": {
+          "value": 4.370868311203275,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        },
+        "path.fewestHops": {
+          "value": 1,
+          "status": "ok",
+          "coverage": "partial",
+          "error": null
+        }
+      },
+      "timings": {
+        "A": {
+          "seconds": 4.370868311203275,
+          "operators": [
+            {
+              "op": "M",
+              "seconds": 1.35,
+              "step": 0,
+              "note": null
+            },
+            {
+              "op": "CHOICE",
+              "seconds": 0.6503426413555973,
+              "step": 0,
+              "note": null
+            },
+            {
+              "op": "SCROLL",
+              "seconds": 2,
+              "step": 0,
+              "note": "scroll 2 viewports"
+            },
+            {
+              "op": "TAP",
+              "seconds": 0.3705256698476779,
+              "step": 0,
+              "note": null
+            },
+            {
+              "op": "R",
+              "seconds": 0,
+              "step": 0,
+              "note": null
+            }
+          ],
+          "engine": "A",
+          "version": "klm@1"
+        },
+        "B": {
+          "seconds": 2.03,
+          "operators": [
+            {
+              "op": "M",
+              "seconds": 0.55,
+              "step": 0,
+              "note": "Look"
+            },
+            {
+              "op": "CHOICE",
+              "seconds": 0.65,
+              "step": 0,
+              "note": "Think; choice time"
+            },
+            {
+              "op": "SCROLL",
+              "seconds": 0.17,
+              "step": 0,
+              "note": "Swipe; scroll 1 of 2 viewports"
+            },
+            {
+              "op": "SCROLL",
+              "seconds": 0.17,
+              "step": 0,
+              "note": "Swipe; scroll 2 of 2 viewports"
+            },
+            {
+              "op": "TAP",
+              "seconds": 0.49,
+              "step": 0,
+              "note": "Touch"
+            },
+            {
+              "op": "R",
+              "seconds": 0,
+              "step": 0,
+              "note": "Wait; system response"
+            }
+          ],
+          "engine": "B",
+          "version": "cogulator@e1fd3ff"
+        }
+      }
+    }
+  },
+  "app": {
+    "leaves": {
+      "levels.shareAtLevelK": {
+        "value": 0,
+        "status": "ok",
+        "coverage": "partial",
+        "error": null
+      },
+      "connectivity.compactness": {
+        "value": 0.3333333333333333,
+        "status": "ok",
+        "coverage": "partial",
+        "error": null
+      },
+      "connectivity.stratum": {
+        "value": 0.6666666666666666,
+        "status": "ok",
+        "coverage": "partial",
+        "error": null
+      }
+    },
+    "completenessByFeature": {}
+  }
+}

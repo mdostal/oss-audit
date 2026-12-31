@@ -1,0 +1,3952 @@
+{
+  "snapshot": {
+    "id": "oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z",
+    "schemaVersion": 2,
+    "target": "oss-audit-page-pant4655",
+    "startUrl": "http://127.0.0.1:43872/",
+    "appVersion": null,
+    "role": "signed-out",
+    "usedStorageState": false,
+    "viewport": {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "class": "desktop"
+    },
+    "crawlSet": "oss-audit-page-pant4655-signed-out-set-20261231T015841Z",
+    "mode": "bounded",
+    "theme": "default",
+    "configHash": "0893d2e843961b61f2949ed818aa98408554fa70c3b95628b7c4e455cf284927",
+    "measureConfigHash": null,
+    "exemplar": null,
+    "robots": {
+      "fetched": true,
+      "status": 404,
+      "optOut": false,
+      "optOutReason": null,
+      "crawlDelaySec": null,
+      "disallowedHits": 0
+    },
+    "startedAt": "2026-12-31T01:58:41.977Z",
+    "finishedAt": "2026-12-31T01:59:04.849Z",
+    "status": "budget-exhausted",
+    "stopReason": "caps hit: 0 new states skipped, 16 actions capped",
+    "ariadneVersion": "0.3.1",
+    "budget": {
+      "maxStates": 4,
+      "maxDepth": 1,
+      "timeLimitSec": 90,
+      "perRouteCap": 8,
+      "maxActionsPerState": 6,
+      "maxSelectOptions": 3,
+      "replayChainLimit": 10,
+      "hardMaxStates": 5000
+    },
+    "stats": {
+      "actionsPerformed": 5,
+      "actionsFailed": 0,
+      "replays": 0,
+      "unreachableStates": 0,
+      "blockedRequests": 0,
+      "nearDuplicateMerges": 0,
+      "budgetSkips": 0,
+      "elapsedSec": 23,
+      "screenshotSec": 1.361679,
+      "auditSec": 0.4842,
+      "styleSec": 0.0308,
+      "checkpointSec": 0.008564
+    }
+  },
+  "states": [
+    {
+      "id": "824968b32fd503a2",
+      "url": "http://127.0.0.1:43872/",
+      "route": "/",
+      "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+      "headings": [
+        "Know what you're about to make public.",
+        "A real run, on a fictional repo",
+        "Real output, fictional repo.",
+        "Four dimensions, one verdict.",
+        "Plain bash, four scanners, one report.",
+        "Sixty seconds, on a throwaway repo first.",
+        "Docs",
+        "Project",
+        "More tools"
+      ],
+      "dialogs": [],
+      "selectedTabs": [
+        "As found NO-GO"
+      ],
+      "depth": 0,
+      "entryUrl": "http://127.0.0.1:43872/",
+      "parent": null,
+      "via": null,
+      "textLength": 6887,
+      "wordCount": 1017,
+      "sectionCount": 23,
+      "pageHeight": 5363,
+      "controls": [
+        {
+          "key": "link|Skip to content|0",
+          "role": "link",
+          "name": "Skip to content",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Skip to content",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > a"
+          },
+          "box": {
+            "x": 16,
+            "y": -100,
+            "width": 150,
+            "height": 50
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/#main",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": null,
+          "navLandmark": null
+        },
+        {
+          "key": "link|oss-audit, home|0",
+          "role": "link",
+          "name": "oss-audit, home",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "oss-audit, home",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > header > div > a"
+          },
+          "box": {
+            "x": 184,
+            "y": 12,
+            "width": 147,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 0,
+          "navLandmark": null
+        },
+        {
+          "key": "link|How it works|0",
+          "role": "link",
+          "name": "How it works",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "How it works",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(1)"
+          },
+          "box": {
+            "x": 780,
+            "y": 12,
+            "width": 109,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/#how",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "link|Quickstart|0",
+          "role": "link",
+          "name": "Quickstart",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Quickstart",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(2)"
+          },
+          "box": {
+            "x": 892,
+            "y": 12,
+            "width": 93,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "link|Report reference|0",
+          "role": "link",
+          "name": "Report reference",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Report reference",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(3)"
+          },
+          "box": {
+            "x": 989,
+            "y": 12,
+            "width": 134,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "link|GitHub|0",
+          "role": "link",
+          "name": "GitHub",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "GitHub",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(4)"
+          },
+          "box": {
+            "x": 1127,
+            "y": 12,
+            "width": 69,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "button|Switch to dark theme|0",
+          "role": "button",
+          "name": "Switch to dark theme",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Switch to dark theme",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > header > div > div > button:nth-of-type(1)"
+          },
+          "box": {
+            "x": 1212,
+            "y": 12,
+            "width": 44,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 0,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Menu|0",
+          "role": "button",
+          "name": "Menu",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Menu",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > header > div > div > button:nth-of-type(2)"
+          },
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "visibility": "hidden",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 0,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Quickstart|1",
+          "role": "link",
+          "name": "Quickstart",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Quickstart",
+            "nth": 1,
+            "testId": null,
+            "css": "#main > section:nth-of-type(1) > div > div > div:nth-of-type(1) > a:nth-of-type(1)"
+          },
+          "box": {
+            "x": 184,
+            "y": 509,
+            "width": 131,
+            "height": 48
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|View on GitHub|0",
+          "role": "link",
+          "name": "View on GitHub",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "View on GitHub",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > section:nth-of-type(1) > div > div > div:nth-of-type(1) > a:nth-of-type(2)"
+          },
+          "box": {
+            "x": 327,
+            "y": 509,
+            "width": 193,
+            "height": 48
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": null,
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|0",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > section:nth-of-type(1) > div > div > div:nth-of-type(2) > button"
+          },
+          "box": {
+            "x": 686,
+            "y": 596,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|See every finding, and the fix|0",
+          "role": "link",
+          "name": "See every finding, and the fix",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "See every finding, and the fix",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > section:nth-of-type(1) > div > aside > a"
+          },
+          "box": {
+            "x": 846,
+            "y": 643,
+            "width": 222,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/#try",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 4,
+          "navLandmark": null
+        },
+        {
+          "key": "tab|As found NO-GO|0",
+          "role": "tab",
+          "name": "As found NO-GO",
+          "tag": "button",
+          "selector": {
+            "role": "tab",
+            "name": "As found NO-GO",
+            "nth": 0,
+            "testId": null,
+            "css": "#tab-sample-nogo"
+          },
+          "box": {
+            "x": 189,
+            "y": 1254,
+            "width": 166,
+            "height": 44
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "tab|Fresh history GO|0",
+          "role": "tab",
+          "name": "Fresh history GO",
+          "tag": "button",
+          "selector": {
+            "role": "tab",
+            "name": "Fresh history GO",
+            "nth": 0,
+            "testId": null,
+            "css": "#tab-sample-go"
+          },
+          "box": {
+            "x": 359,
+            "y": 1254,
+            "width": 168,
+            "height": 44
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Replay run|0",
+          "role": "button",
+          "name": "Replay run",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Replay run",
+            "nth": 0,
+            "testId": null,
+            "css": "#sample-nogo > div:nth-of-type(1) > div:nth-of-type(2) > button"
+          },
+          "box": {
+            "x": 1006,
+            "y": 1350,
+            "width": 116,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Expand all|0",
+          "role": "button",
+          "name": "Expand all",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Expand all",
+            "nth": 0,
+            "testId": null,
+            "css": "#sample-nogo > div:nth-of-type(2) > button"
+          },
+          "box": {
+            "x": 1127,
+            "y": 1407,
+            "width": 104,
+            "height": 44
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Secrets, full history 3 real · 1 filtered|0",
+          "role": "button",
+          "name": "Secrets, full history 3 real · 1 filtered",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Secrets, full history 3 real · 1 filtered",
+            "nth": 0,
+            "testId": null,
+            "css": "#sample-nogo > div:nth-of-type(2) > div:nth-of-type(1) > h4 > button"
+          },
+          "box": {
+            "x": 691,
+            "y": 1476,
+            "width": 540,
+            "height": 44
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Hardcoded paths and hosts 3 findings|0",
+          "role": "button",
+          "name": "Hardcoded paths and hosts 3 findings",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Hardcoded paths and hosts 3 findings",
+            "nth": 0,
+            "testId": null,
+            "css": "#sample-nogo > div:nth-of-type(2) > div:nth-of-type(2) > h4 > button"
+          },
+          "box": {
+            "x": 691,
+            "y": 1808,
+            "width": 540,
+            "height": 44
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Env hygiene blocker|0",
+          "role": "button",
+          "name": "Env hygiene blocker",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Env hygiene blocker",
+            "nth": 0,
+            "testId": null,
+            "css": "#sample-nogo > div:nth-of-type(2) > div:nth-of-type(3) > h4 > button"
+          },
+          "box": {
+            "x": 691,
+            "y": 1885,
+            "width": 540,
+            "height": 44
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|OSS readiness blocker|0",
+          "role": "button",
+          "name": "OSS readiness blocker",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "OSS readiness blocker",
+            "nth": 0,
+            "testId": null,
+            "css": "#sample-nogo > div:nth-of-type(2) > div:nth-of-type(4) > h4 > button"
+          },
+          "box": {
+            "x": 691,
+            "y": 1962,
+            "width": 540,
+            "height": 44
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Replay run|1",
+          "role": "button",
+          "name": "Replay run",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Replay run",
+            "nth": 1,
+            "testId": null,
+            "css": "#sample-go > div:nth-of-type(1) > div:nth-of-type(2) > button"
+          },
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "visibility": "hidden",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Expand all|1",
+          "role": "button",
+          "name": "Expand all",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Expand all",
+            "nth": 1,
+            "testId": null,
+            "css": "#sample-go > div:nth-of-type(2) > button"
+          },
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "visibility": "hidden",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Secrets, full history 0 real|0",
+          "role": "button",
+          "name": "Secrets, full history 0 real",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Secrets, full history 0 real",
+            "nth": 0,
+            "testId": null,
+            "css": "#sample-go > div:nth-of-type(2) > div:nth-of-type(1) > h4 > button"
+          },
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "visibility": "hidden",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Hardcoded paths and hosts 0 findings|0",
+          "role": "button",
+          "name": "Hardcoded paths and hosts 0 findings",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Hardcoded paths and hosts 0 findings",
+            "nth": 0,
+            "testId": null,
+            "css": "#sample-go > div:nth-of-type(2) > div:nth-of-type(2) > h4 > button"
+          },
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "visibility": "hidden",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Env hygiene clean|0",
+          "role": "button",
+          "name": "Env hygiene clean",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Env hygiene clean",
+            "nth": 0,
+            "testId": null,
+            "css": "#sample-go > div:nth-of-type(2) > div:nth-of-type(3) > h4 > button"
+          },
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "visibility": "hidden",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "button|OSS readiness ready|0",
+          "role": "button",
+          "name": "OSS readiness ready",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "OSS readiness ready",
+            "nth": 0,
+            "testId": null,
+            "css": "#sample-go > div:nth-of-type(2) > div:nth-of-type(4) > h4 > button"
+          },
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "visibility": "hidden",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "link|NO-GO report (JSON)|0",
+          "role": "link",
+          "name": "NO-GO report (JSON)",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "NO-GO report (JSON)",
+            "nth": 0,
+            "testId": null,
+            "css": "#try > div > ul > li:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 184,
+            "y": 2106,
+            "width": 214,
+            "height": 48
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit/blob/dev/tests/fixtures/sample-nogo.json",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "list:5",
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "link|GO report (JSON)|0",
+          "role": "link",
+          "name": "GO report (JSON)",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "GO report (JSON)",
+            "nth": 0,
+            "testId": null,
+            "css": "#try > div > ul > li:nth-of-type(2) > a"
+          },
+          "box": {
+            "x": 410,
+            "y": 2106,
+            "width": 183,
+            "height": 48
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit/blob/dev/tests/fixtures/sample-go.json",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "list:5",
+          "landmark": 5,
+          "navLandmark": null
+        },
+        {
+          "key": "link|glossary|0",
+          "role": "link",
+          "name": "glossary",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "glossary",
+            "nth": 0,
+            "testId": null,
+            "css": "#capabilities > div > div > p:nth-of-type(2) > a"
+          },
+          "box": {
+            "x": 712,
+            "y": 2411,
+            "width": 78,
+            "height": 26
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#terms",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 6,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Copy-paste GitHub Actions workflow|0",
+          "role": "link",
+          "name": "Copy-paste GitHub Actions workflow",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Copy-paste GitHub Actions workflow",
+            "nth": 0,
+            "testId": null,
+            "css": "#capabilities > div > ul > li:nth-of-type(6) > p > a"
+          },
+          "box": {
+            "x": 934,
+            "y": 2886,
+            "width": 236,
+            "height": 18
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html#ci",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:6",
+          "landmark": 6,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|1",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 1,
+            "testId": null,
+            "css": "#quickstart > div > ol > li:nth-of-type(1) > div > button"
+          },
+          "box": {
+            "x": 1169,
+            "y": 4416,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:10",
+          "landmark": 8,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|2",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 2,
+            "testId": null,
+            "css": "#quickstart > div > ol > li:nth-of-type(2) > div > button"
+          },
+          "box": {
+            "x": 1169,
+            "y": 4571,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:10",
+          "landmark": 8,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|3",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 3,
+            "testId": null,
+            "css": "#quickstart > div > ol > li:nth-of-type(3) > div > button"
+          },
+          "box": {
+            "x": 1169,
+            "y": 4750,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:10",
+          "landmark": 8,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Full quickstart: dependencies, CI, options|0",
+          "role": "link",
+          "name": "Full quickstart: dependencies, CI, options",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Full quickstart: dependencies, CI, options",
+            "nth": 0,
+            "testId": null,
+            "css": "#quickstart > div > p > a"
+          },
+          "box": {
+            "x": 184,
+            "y": 4840,
+            "width": 365,
+            "height": 48
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 8,
+          "navLandmark": null
+        },
+        {
+          "key": "link|oss-audit, home|1",
+          "role": "link",
+          "name": "oss-audit, home",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "oss-audit, home",
+            "nth": 1,
+            "testId": null,
+            "css": "html > body > footer > div > div > div:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 184,
+            "y": 5031,
+            "width": 147,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 9,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Quickstart|2",
+          "role": "link",
+          "name": "Quickstart",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Quickstart",
+            "nth": 2,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 527,
+            "y": 5063,
+            "width": 66,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:11",
+          "landmark": 9,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Report reference|1",
+          "role": "link",
+          "name": "Report reference",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Report reference",
+            "nth": 1,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+          },
+          "box": {
+            "x": 527,
+            "y": 5101,
+            "width": 107,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:11",
+          "landmark": 9,
+          "navLandmark": null
+        },
+        {
+          "key": "link|How it works|1",
+          "role": "link",
+          "name": "How it works",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "How it works",
+            "nth": 1,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+          },
+          "box": {
+            "x": 527,
+            "y": 5139,
+            "width": 83,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/#how",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:11",
+          "landmark": 9,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Glossary|0",
+          "role": "link",
+          "name": "Glossary",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Glossary",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+          },
+          "box": {
+            "x": 527,
+            "y": 5177,
+            "width": 56,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#terms",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:11",
+          "landmark": 9,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Back to top|0",
+          "role": "link",
+          "name": "Back to top",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Back to top",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(2) > ul > li:nth-of-type(5) > a"
+          },
+          "box": {
+            "x": 527,
+            "y": 5215,
+            "width": 75,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/#main",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:11",
+          "landmark": 9,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Source on GitHub|0",
+          "role": "link",
+          "name": "Source on GitHub",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Source on GitHub",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(3) > ul > li:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 780,
+            "y": 5063,
+            "width": 112,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "list:12",
+          "landmark": 9,
+          "navLandmark": null
+        },
+        {
+          "key": "link|README|0",
+          "role": "link",
+          "name": "README",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "README",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(3) > ul > li:nth-of-type(2) > a"
+          },
+          "box": {
+            "x": 780,
+            "y": 5101,
+            "width": 57,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit#readme",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "list:12",
+          "landmark": 9,
+          "navLandmark": null
+        },
+        {
+          "key": "link|MIT licence|0",
+          "role": "link",
+          "name": "MIT licence",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "MIT licence",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(3) > ul > li:nth-of-type(3) > a"
+          },
+          "box": {
+            "x": 780,
+            "y": 5139,
+            "width": 72,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit/blob/dev/LICENSE",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "list:12",
+          "landmark": 9,
+          "navLandmark": null
+        },
+        {
+          "key": "link|tools.mdostal.com|0",
+          "role": "link",
+          "name": "tools.mdostal.com",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "tools.mdostal.com",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(4) > ul > li > a"
+          },
+          "box": {
+            "x": 1034,
+            "y": 5063,
+            "width": 117,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://tools.mdostal.com/",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://tools.mdostal.com)",
+          "required": null,
+          "groupId": "list:13",
+          "landmark": 9,
+          "navLandmark": null
+        }
+      ],
+      "discoveredAt": "2026-12-31T01:58:44.490Z",
+      "explored": true,
+      "actionsCapped": 16,
+      "depthCapped": false,
+      "screenshot": {
+        "path": "screens/824968b32fd503a2.webp",
+        "kind": "full-page",
+        "format": "webp",
+        "width": 1440,
+        "height": 5363,
+        "scrollX": 0,
+        "scrollY": 0
+      },
+      "landmarks": [
+        {
+          "role": "banner",
+          "name": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 69
+          }
+        },
+        {
+          "role": "navigation",
+          "name": "Main",
+          "box": {
+            "x": 780,
+            "y": 12,
+            "width": 416,
+            "height": 44
+          }
+        },
+        {
+          "role": "main",
+          "name": null,
+          "box": {
+            "x": 0,
+            "y": 69,
+            "width": 1440,
+            "height": 4899
+          }
+        },
+        {
+          "role": "region",
+          "name": "Know what you're about to make public .",
+          "box": {
+            "x": 0,
+            "y": 69,
+            "width": 1440,
+            "height": 824
+          }
+        },
+        {
+          "role": "complementary",
+          "name": "A real run, on a fictional repo",
+          "box": {
+            "x": 821,
+            "y": 266,
+            "width": 435,
+            "height": 447
+          }
+        },
+        {
+          "role": "region",
+          "name": "Real output, fictional repo.",
+          "box": {
+            "x": 0,
+            "y": 893,
+            "width": 1440,
+            "height": 1324
+          }
+        },
+        {
+          "role": "region",
+          "name": "Four dimensions, one verdict.",
+          "box": {
+            "x": 0,
+            "y": 2218,
+            "width": 1440,
+            "height": 764
+          }
+        },
+        {
+          "role": "region",
+          "name": "Plain bash, four scanners, one report.",
+          "box": {
+            "x": 0,
+            "y": 2982,
+            "width": 1440,
+            "height": 1136
+          }
+        },
+        {
+          "role": "region",
+          "name": "Sixty seconds, on a throwaway repo first.",
+          "box": {
+            "x": 0,
+            "y": 4118,
+            "width": 1440,
+            "height": 851
+          }
+        },
+        {
+          "role": "contentinfo",
+          "name": null,
+          "box": {
+            "x": 0,
+            "y": 4968,
+            "width": 1440,
+            "height": 394
+          }
+        }
+      ],
+      "stepMarkers": {
+        "ariaCurrentStep": false,
+        "text": null,
+        "current": null,
+        "total": null,
+        "progressbar": false,
+        "stepList": false
+      },
+      "styles": {
+        "sampled": 399,
+        "fontSizes": {
+          "16px": 17,
+          "20px": 25,
+          "14px": 153,
+          "60px": 2,
+          "12.48px": 14,
+          "32px": 4
+        },
+        "fontFamilies": {
+          "\"Geist Variable\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif": 100,
+          "\"Geist Mono Variable\", ui-monospace, \"SF Mono\", Menlo, Consolas, monospace": 115
+        },
+        "textColors": {
+          "rgb(246, 245, 240)": 4,
+          "rgb(14, 21, 20)": 90,
+          "rgb(58, 69, 66)": 95,
+          "rgb(122, 74, 0)": 9,
+          "rgb(168, 35, 26)": 17
+        },
+        "spacing": {
+          "12px": 124,
+          "16px": 77,
+          "160px": 14,
+          "24px": 61,
+          "432.984px": 1,
+          "4px": 18,
+          "8px": 70,
+          "64px": 9,
+          "48px": 4,
+          "32px": 14,
+          "-16px": 1,
+          "104px": 4,
+          "6px": 46,
+          "14px": 2,
+          "10px": 26,
+          "2px": 40,
+          "436.438px": 1,
+          "56px": 3
+        }
+      },
+      "contrastSamples": [],
+      "audits": {
+        "engines": {
+          "axe": {
+            "engine": "axe",
+            "version": "4.14.1",
+            "sec": 0.145333,
+            "violations": [],
+            "rawPath": null,
+            "error": null
+          },
+          "ibm": null
+        },
+        "contrast": {
+          "wcag2Failures": 0,
+          "apcaFailures": 0,
+          "failing": []
+        }
+      }
+    },
+    {
+      "id": "430112bc55c0c20d",
+      "url": "http://127.0.0.1:43872/quickstart.html",
+      "route": "/quickstart.html",
+      "title": "Quickstart · oss-audit",
+      "headings": [
+        "From clone to verdict in a minute.",
+        "1. Dependencies",
+        "2. Try it on a throwaway repo",
+        "3. Audit your own repo",
+        "4. Use it as a gate",
+        "5. Many repos at once",
+        "Troubleshooting",
+        "Docs",
+        "Project",
+        "More tools"
+      ],
+      "dialogs": [],
+      "selectedTabs": [],
+      "depth": 1,
+      "entryUrl": "http://127.0.0.1:43872/quickstart.html",
+      "parent": "824968b32fd503a2",
+      "via": {
+        "type": "click",
+        "controlKey": "link|Quickstart|0",
+        "value": "http://127.0.0.1:43872/quickstart.html"
+      },
+      "textLength": 5275,
+      "wordCount": 769,
+      "sectionCount": 10,
+      "pageHeight": 3962,
+      "controls": [
+        {
+          "key": "link|Skip to content|0",
+          "role": "link",
+          "name": "Skip to content",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Skip to content",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > a"
+          },
+          "box": {
+            "x": 16,
+            "y": -100,
+            "width": 150,
+            "height": 50
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html#main",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": null,
+          "navLandmark": null
+        },
+        {
+          "key": "link|oss-audit, home|0",
+          "role": "link",
+          "name": "oss-audit, home",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "oss-audit, home",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > header > div > a"
+          },
+          "box": {
+            "x": 184,
+            "y": 12,
+            "width": 147,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 0,
+          "navLandmark": null
+        },
+        {
+          "key": "link|How it works|0",
+          "role": "link",
+          "name": "How it works",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "How it works",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(1)"
+          },
+          "box": {
+            "x": 780,
+            "y": 12,
+            "width": 109,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/#how",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "link|Quickstart|0",
+          "role": "link",
+          "name": "Quickstart",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Quickstart",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(2)"
+          },
+          "box": {
+            "x": 892,
+            "y": 12,
+            "width": 93,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "link|Report reference|0",
+          "role": "link",
+          "name": "Report reference",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Report reference",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(3)"
+          },
+          "box": {
+            "x": 989,
+            "y": 12,
+            "width": 134,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "link|GitHub|0",
+          "role": "link",
+          "name": "GitHub",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "GitHub",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(4)"
+          },
+          "box": {
+            "x": 1127,
+            "y": 12,
+            "width": 69,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "button|Switch to dark theme|0",
+          "role": "button",
+          "name": "Switch to dark theme",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Switch to dark theme",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > header > div > div > button:nth-of-type(1)"
+          },
+          "box": {
+            "x": 1212,
+            "y": 12,
+            "width": 44,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 0,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Menu|0",
+          "role": "button",
+          "name": "Menu",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Menu",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > header > div > div > button:nth-of-type(2)"
+          },
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "visibility": "hidden",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 0,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Dependencies|0",
+          "role": "link",
+          "name": "Dependencies",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Dependencies",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 184,
+            "y": 272,
+            "width": 127,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html#deps",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Try it safely|0",
+          "role": "link",
+          "name": "Try it safely",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Try it safely",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(2) > a"
+          },
+          "box": {
+            "x": 319,
+            "y": 272,
+            "width": 110,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html#try",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Your own repo|0",
+          "role": "link",
+          "name": "Your own repo",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Your own repo",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(3) > a"
+          },
+          "box": {
+            "x": 437,
+            "y": 272,
+            "width": 127,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html#own",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Use it as a gate|0",
+          "role": "link",
+          "name": "Use it as a gate",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Use it as a gate",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(4) > a"
+          },
+          "box": {
+            "x": 572,
+            "y": 272,
+            "width": 134,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html#ci",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Many repos|0",
+          "role": "link",
+          "name": "Many repos",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Many repos",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(5) > a"
+          },
+          "box": {
+            "x": 714,
+            "y": 272,
+            "width": 110,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html#batch",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Troubleshooting|0",
+          "role": "link",
+          "name": "Troubleshooting",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Troubleshooting",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(6) > a"
+          },
+          "box": {
+            "x": 832,
+            "y": 272,
+            "width": 140,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html#trouble",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|gitleaks release binary|0",
+          "role": "link",
+          "name": "gitleaks release binary",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "gitleaks release binary",
+            "nth": 0,
+            "testId": null,
+            "css": "div > div > div:nth-of-type(1) > table > tbody > tr:nth-of-type(3) > td > a"
+          },
+          "box": {
+            "x": 706,
+            "y": 626,
+            "width": 144,
+            "height": 18
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/gitleaks/gitleaks/releases",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "table:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|0",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > div > div:nth-of-type(2) > button"
+          },
+          "box": {
+            "x": 903,
+            "y": 781,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|1",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 1,
+            "testId": null,
+            "css": "#main > div > div > div:nth-of-type(3) > button"
+          },
+          "box": {
+            "x": 903,
+            "y": 1073,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|2",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 2,
+            "testId": null,
+            "css": "#main > div > div > div:nth-of-type(4) > button"
+          },
+          "box": {
+            "x": 903,
+            "y": 1276,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|3",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 3,
+            "testId": null,
+            "css": "#main > div > div > div:nth-of-type(5) > button"
+          },
+          "box": {
+            "x": 903,
+            "y": 1477,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|report reference|0",
+          "role": "link",
+          "name": "report reference",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "report reference",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > div > p:nth-of-type(7) > a"
+          },
+          "box": {
+            "x": 322,
+            "y": 1560,
+            "width": 117,
+            "height": 21
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|4",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 4,
+            "testId": null,
+            "css": "#main > div > div > div:nth-of-type(7) > button"
+          },
+          "box": {
+            "x": 903,
+            "y": 2000,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|5",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 5,
+            "testId": null,
+            "css": "#main > div > div > div:nth-of-type(9) > button"
+          },
+          "box": {
+            "x": 903,
+            "y": 2295,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|6",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 6,
+            "testId": null,
+            "css": "#main > div > div > div:nth-of-type(10) > button"
+          },
+          "box": {
+            "x": 903,
+            "y": 2990,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|7",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 7,
+            "testId": null,
+            "css": "#main > div > div > div:nth-of-type(11) > button"
+          },
+          "box": {
+            "x": 903,
+            "y": 3241,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|configuration section|0",
+          "role": "link",
+          "name": "configuration section",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "configuration section",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > div > ul > li:nth-of-type(3) > a"
+          },
+          "box": {
+            "x": 781,
+            "y": 3567,
+            "width": 153,
+            "height": 21
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#config",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:1",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|oss-audit, home|1",
+          "role": "link",
+          "name": "oss-audit, home",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "oss-audit, home",
+            "nth": 1,
+            "testId": null,
+            "css": "html > body > footer > div > div > div:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 184,
+            "y": 3729,
+            "width": 147,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Quickstart|1",
+          "role": "link",
+          "name": "Quickstart",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Quickstart",
+            "nth": 1,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 527,
+            "y": 3760,
+            "width": 66,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:2",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Report reference|1",
+          "role": "link",
+          "name": "Report reference",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Report reference",
+            "nth": 1,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+          },
+          "box": {
+            "x": 527,
+            "y": 3798,
+            "width": 107,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:2",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|How it works|1",
+          "role": "link",
+          "name": "How it works",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "How it works",
+            "nth": 1,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+          },
+          "box": {
+            "x": 527,
+            "y": 3836,
+            "width": 83,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/#how",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:2",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Source on GitHub|0",
+          "role": "link",
+          "name": "Source on GitHub",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Source on GitHub",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(3) > ul > li:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 780,
+            "y": 3760,
+            "width": 112,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "list:3",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|README|0",
+          "role": "link",
+          "name": "README",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "README",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(3) > ul > li:nth-of-type(2) > a"
+          },
+          "box": {
+            "x": 780,
+            "y": 3798,
+            "width": 57,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit#readme",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "list:3",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|MIT licence|0",
+          "role": "link",
+          "name": "MIT licence",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "MIT licence",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(3) > ul > li:nth-of-type(3) > a"
+          },
+          "box": {
+            "x": 780,
+            "y": 3836,
+            "width": 72,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit/blob/dev/LICENSE",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "list:3",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|tools.mdostal.com|0",
+          "role": "link",
+          "name": "tools.mdostal.com",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "tools.mdostal.com",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(4) > ul > li > a"
+          },
+          "box": {
+            "x": 1034,
+            "y": 3760,
+            "width": 117,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://tools.mdostal.com/",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://tools.mdostal.com)",
+          "required": null,
+          "groupId": "list:4",
+          "landmark": 3,
+          "navLandmark": null
+        }
+      ],
+      "discoveredAt": "2026-12-31T01:58:48.024Z",
+      "explored": true,
+      "actionsCapped": 0,
+      "depthCapped": true,
+      "screenshot": {
+        "path": "screens/430112bc55c0c20d.webp",
+        "kind": "full-page",
+        "format": "webp",
+        "width": 1440,
+        "height": 3962,
+        "scrollX": 0,
+        "scrollY": 0
+      },
+      "landmarks": [
+        {
+          "role": "banner",
+          "name": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 69
+          }
+        },
+        {
+          "role": "navigation",
+          "name": "Main",
+          "box": {
+            "x": 780,
+            "y": 12,
+            "width": 416,
+            "height": 44
+          }
+        },
+        {
+          "role": "main",
+          "name": null,
+          "box": {
+            "x": 0,
+            "y": 69,
+            "width": 1440,
+            "height": 3581
+          }
+        },
+        {
+          "role": "contentinfo",
+          "name": null,
+          "box": {
+            "x": 0,
+            "y": 3666,
+            "width": 1440,
+            "height": 296
+          }
+        }
+      ],
+      "stepMarkers": {
+        "ariaCurrentStep": false,
+        "text": null,
+        "current": null,
+        "total": null,
+        "progressbar": false,
+        "stepList": false
+      },
+      "styles": {
+        "sampled": 246,
+        "fontSizes": {
+          "16px": 29,
+          "20px": 4,
+          "14px": 70,
+          "48px": 1,
+          "24px": 6,
+          "14.4px": 22,
+          "12.6px": 10
+        },
+        "fontFamilies": {
+          "\"Geist Variable\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif": 80,
+          "\"Geist Mono Variable\", ui-monospace, \"SF Mono\", Menlo, Consolas, monospace": 62
+        },
+        "textColors": {
+          "rgb(246, 245, 240)": 1,
+          "rgb(14, 21, 20)": 87,
+          "rgb(58, 69, 66)": 50,
+          "rgb(122, 74, 0)": 4
+        },
+        "spacing": {
+          "12px": 106,
+          "16px": 79,
+          "160px": 6,
+          "24px": 15,
+          "432.984px": 1,
+          "4px": 4,
+          "8px": 15,
+          "48px": 8,
+          "1px": 64,
+          "6px": 80,
+          "104px": 8,
+          "32px": 4,
+          "2px": 6
+        }
+      },
+      "contrastSamples": [],
+      "audits": {
+        "engines": {
+          "axe": {
+            "engine": "axe",
+            "version": "4.14.1",
+            "sec": 0.153146,
+            "violations": [],
+            "rawPath": null,
+            "error": null
+          },
+          "ibm": null
+        },
+        "contrast": {
+          "wcag2Failures": 0,
+          "apcaFailures": 0,
+          "failing": []
+        }
+      }
+    },
+    {
+      "id": "7e9680efbbaa5ab6",
+      "url": "http://127.0.0.1:43872/report.html",
+      "route": "/report.html",
+      "title": "Report reference · oss-audit",
+      "headings": [
+        "What oss-audit checks, and what blocks.",
+        "Report shape",
+        "Secrets",
+        "Hardcoded paths and hosts",
+        "Env hygiene",
+        "OSS readiness",
+        "Configuration",
+        "What it does not catch",
+        "Terms",
+        "Docs"
+      ],
+      "dialogs": [],
+      "selectedTabs": [],
+      "depth": 1,
+      "entryUrl": "http://127.0.0.1:43872/report.html",
+      "parent": "824968b32fd503a2",
+      "via": {
+        "type": "click",
+        "controlKey": "link|Report reference|0",
+        "value": "http://127.0.0.1:43872/report.html"
+      },
+      "textLength": 7298,
+      "wordCount": 1030,
+      "sectionCount": 14,
+      "pageHeight": 5441,
+      "controls": [
+        {
+          "key": "link|Skip to content|0",
+          "role": "link",
+          "name": "Skip to content",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Skip to content",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > a"
+          },
+          "box": {
+            "x": 16,
+            "y": -100,
+            "width": 150,
+            "height": 50
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#main",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": null,
+          "navLandmark": null
+        },
+        {
+          "key": "link|oss-audit, home|0",
+          "role": "link",
+          "name": "oss-audit, home",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "oss-audit, home",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > header > div > a"
+          },
+          "box": {
+            "x": 184,
+            "y": 12,
+            "width": 147,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 0,
+          "navLandmark": null
+        },
+        {
+          "key": "link|How it works|0",
+          "role": "link",
+          "name": "How it works",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "How it works",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(1)"
+          },
+          "box": {
+            "x": 780,
+            "y": 12,
+            "width": 109,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/#how",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "link|Quickstart|0",
+          "role": "link",
+          "name": "Quickstart",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Quickstart",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(2)"
+          },
+          "box": {
+            "x": 892,
+            "y": 12,
+            "width": 93,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "link|Report reference|0",
+          "role": "link",
+          "name": "Report reference",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Report reference",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(3)"
+          },
+          "box": {
+            "x": 989,
+            "y": 12,
+            "width": 134,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "link|GitHub|0",
+          "role": "link",
+          "name": "GitHub",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "GitHub",
+            "nth": 0,
+            "testId": null,
+            "css": "#site-nav > a:nth-of-type(4)"
+          },
+          "box": {
+            "x": 1127,
+            "y": 12,
+            "width": 69,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": null,
+          "landmark": 1,
+          "navLandmark": 1
+        },
+        {
+          "key": "button|Switch to dark theme|0",
+          "role": "button",
+          "name": "Switch to dark theme",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Switch to dark theme",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > header > div > div > button:nth-of-type(1)"
+          },
+          "box": {
+            "x": 1212,
+            "y": 12,
+            "width": 44,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 0,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Menu|0",
+          "role": "button",
+          "name": "Menu",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Menu",
+            "nth": 0,
+            "testId": null,
+            "css": "html > body > header > div > div > button:nth-of-type(2)"
+          },
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "visibility": "hidden",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 0,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Report shape|0",
+          "role": "link",
+          "name": "Report shape",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Report shape",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 184,
+            "y": 304,
+            "width": 122,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#shape",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Secrets|0",
+          "role": "link",
+          "name": "Secrets",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Secrets",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(2) > a"
+          },
+          "box": {
+            "x": 314,
+            "y": 304,
+            "width": 85,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#secrets",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Hardcoded|0",
+          "role": "link",
+          "name": "Hardcoded",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Hardcoded",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(3) > a"
+          },
+          "box": {
+            "x": 406,
+            "y": 304,
+            "width": 106,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#hardcoded",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Env hygiene|0",
+          "role": "link",
+          "name": "Env hygiene",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Env hygiene",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(4) > a"
+          },
+          "box": {
+            "x": 520,
+            "y": 304,
+            "width": 113,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#env",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Readiness|0",
+          "role": "link",
+          "name": "Readiness",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Readiness",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(5) > a"
+          },
+          "box": {
+            "x": 641,
+            "y": 304,
+            "width": 102,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#readiness",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Configuration|0",
+          "role": "link",
+          "name": "Configuration",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Configuration",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(6) > a"
+          },
+          "box": {
+            "x": 751,
+            "y": 304,
+            "width": 123,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#config",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Limits|0",
+          "role": "link",
+          "name": "Limits",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Limits",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(7) > a"
+          },
+          "box": {
+            "x": 881,
+            "y": 304,
+            "width": 74,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#limits",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Terms|0",
+          "role": "link",
+          "name": "Terms",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Terms",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > header > ul > li:nth-of-type(8) > a"
+          },
+          "box": {
+            "x": 963,
+            "y": 304,
+            "width": 74,
+            "height": 44
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#terms",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:0",
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|0",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > div > div:nth-of-type(1) > button"
+          },
+          "box": {
+            "x": 903,
+            "y": 534,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "visible",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|sample-nogo.json|0",
+          "role": "link",
+          "name": "sample-nogo.json",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "sample-nogo.json",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > div > p:nth-of-type(2) > a"
+          },
+          "box": {
+            "x": 502,
+            "y": 1302,
+            "width": 131,
+            "height": 21
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit/blob/dev/tests/fixtures/sample-nogo.json",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|fixture rules|0",
+          "role": "link",
+          "name": "fixture rules",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "fixture rules",
+            "nth": 0,
+            "testId": null,
+            "css": "#main > div > div > p:nth-of-type(6) > a"
+          },
+          "box": {
+            "x": 681,
+            "y": 3155,
+            "width": 87,
+            "height": 21
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html#fixtures",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "button|Copy command|1",
+          "role": "button",
+          "name": "Copy command",
+          "tag": "button",
+          "selector": {
+            "role": "button",
+            "name": "Copy command",
+            "nth": 1,
+            "testId": null,
+            "css": "#main > div > div > div:nth-of-type(6) > button"
+          },
+          "box": {
+            "x": 903,
+            "y": 4134,
+            "width": 80,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": null,
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 2,
+          "navLandmark": null
+        },
+        {
+          "key": "link|oss-audit, home|1",
+          "role": "link",
+          "name": "oss-audit, home",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "oss-audit, home",
+            "nth": 1,
+            "testId": null,
+            "css": "html > body > footer > div > div > div:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 184,
+            "y": 5208,
+            "width": 147,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": null,
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Quickstart|1",
+          "role": "link",
+          "name": "Quickstart",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Quickstart",
+            "nth": 1,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 527,
+            "y": 5239,
+            "width": 66,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/quickstart.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:4",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Report reference|1",
+          "role": "link",
+          "name": "Report reference",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Report reference",
+            "nth": 1,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+          },
+          "box": {
+            "x": 527,
+            "y": 5277,
+            "width": 107,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/report.html",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:4",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|How it works|1",
+          "role": "link",
+          "name": "How it works",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "How it works",
+            "nth": 1,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+          },
+          "box": {
+            "x": 527,
+            "y": 5315,
+            "width": 83,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "http://127.0.0.1:43872/#how",
+          "risk": null,
+          "riskReason": null,
+          "required": null,
+          "groupId": "list:4",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|Source on GitHub|0",
+          "role": "link",
+          "name": "Source on GitHub",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "Source on GitHub",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(3) > ul > li:nth-of-type(1) > a"
+          },
+          "box": {
+            "x": 780,
+            "y": 5239,
+            "width": 112,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "list:5",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|README|0",
+          "role": "link",
+          "name": "README",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "README",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(3) > ul > li:nth-of-type(2) > a"
+          },
+          "box": {
+            "x": 780,
+            "y": 5277,
+            "width": 57,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit#readme",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "list:5",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|MIT licence|0",
+          "role": "link",
+          "name": "MIT licence",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "MIT licence",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(3) > ul > li:nth-of-type(3) > a"
+          },
+          "box": {
+            "x": 780,
+            "y": 5315,
+            "width": 72,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://github.com/mdostal/oss-audit/blob/dev/LICENSE",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://github.com)",
+          "required": null,
+          "groupId": "list:5",
+          "landmark": 3,
+          "navLandmark": null
+        },
+        {
+          "key": "link|tools.mdostal.com|0",
+          "role": "link",
+          "name": "tools.mdostal.com",
+          "tag": "a",
+          "selector": {
+            "role": "link",
+            "name": "tools.mdostal.com",
+            "nth": 0,
+            "testId": null,
+            "css": "body > footer > div > div > div:nth-of-type(4) > ul > li > a"
+          },
+          "box": {
+            "x": 1034,
+            "y": 5239,
+            "width": 117,
+            "height": 36
+          },
+          "visibility": "folded",
+          "disabled": false,
+          "inDialog": false,
+          "href": "https://tools.mdostal.com/",
+          "risk": "outbound",
+          "riskReason": "link leaves the app (https://tools.mdostal.com)",
+          "required": null,
+          "groupId": "list:6",
+          "landmark": 3,
+          "navLandmark": null
+        }
+      ],
+      "discoveredAt": "2026-12-31T01:58:51.852Z",
+      "explored": true,
+      "actionsCapped": 0,
+      "depthCapped": true,
+      "screenshot": {
+        "path": "screens/7e9680efbbaa5ab6.webp",
+        "kind": "full-page",
+        "format": "webp",
+        "width": 1440,
+        "height": 5441,
+        "scrollX": 0,
+        "scrollY": 0
+      },
+      "landmarks": [
+        {
+          "role": "banner",
+          "name": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 69
+          }
+        },
+        {
+          "role": "navigation",
+          "name": "Main",
+          "box": {
+            "x": 780,
+            "y": 12,
+            "width": 416,
+            "height": 44
+          }
+        },
+        {
+          "role": "main",
+          "name": null,
+          "box": {
+            "x": 0,
+            "y": 69,
+            "width": 1440,
+            "height": 5076
+          }
+        },
+        {
+          "role": "contentinfo",
+          "name": null,
+          "box": {
+            "x": 0,
+            "y": 5145,
+            "width": 1440,
+            "height": 296
+          }
+        }
+      ],
+      "stepMarkers": {
+        "ariaCurrentStep": false,
+        "text": null,
+        "current": null,
+        "total": null,
+        "progressbar": false,
+        "stepList": false
+      },
+      "styles": {
+        "sampled": 401,
+        "fontSizes": {
+          "16px": 50,
+          "20px": 8,
+          "14px": 75,
+          "48px": 1,
+          "24px": 8,
+          "14.4px": 67,
+          "12.6px": 78
+        },
+        "fontFamilies": {
+          "\"Geist Variable\", ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif": 131,
+          "\"Geist Mono Variable\", ui-monospace, \"SF Mono\", Menlo, Consolas, monospace": 156
+        },
+        "textColors": {
+          "rgb(246, 245, 240)": 1,
+          "rgb(14, 21, 20)": 205,
+          "rgb(58, 69, 66)": 78,
+          "rgb(122, 74, 0)": 3
+        },
+        "spacing": {
+          "12px": 167,
+          "16px": 165,
+          "160px": 6,
+          "24px": 19,
+          "432.984px": 1,
+          "4px": 4,
+          "8px": 23,
+          "48px": 10,
+          "1px": 290,
+          "6px": 294,
+          "104px": 2,
+          "32px": 4,
+          "2px": 6
+        }
+      },
+      "contrastSamples": [],
+      "audits": {
+        "engines": {
+          "axe": {
+            "engine": "axe",
+            "version": "4.14.1",
+            "sec": 0.185721,
+            "violations": [],
+            "rawPath": null,
+            "error": null
+          },
+          "ibm": null
+        },
+        "contrast": {
+          "wcag2Failures": 0,
+          "apcaFailures": 0,
+          "failing": []
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "824968b32fd503a2",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|GitHub|0",
+        "value": "https://github.com/mdostal/oss-audit"
+      },
+      "label": "click link \"GitHub\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "824968b32fd503a2",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|View on GitHub|0",
+        "value": "https://github.com/mdostal/oss-audit"
+      },
+      "label": "click link \"View on GitHub\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "824968b32fd503a2",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|NO-GO report (JSON)|0",
+        "value": "https://github.com/mdostal/oss-audit/blob/dev/tests/fixtures/sample-nogo.json"
+      },
+      "label": "click link \"NO-GO report (JSON)\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit/blob/dev/tests/fixtures/sample-nogo.json",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "824968b32fd503a2",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|GO report (JSON)|0",
+        "value": "https://github.com/mdostal/oss-audit/blob/dev/tests/fixtures/sample-go.json"
+      },
+      "label": "click link \"GO report (JSON)\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit/blob/dev/tests/fixtures/sample-go.json",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "824968b32fd503a2",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|Source on GitHub|0",
+        "value": "https://github.com/mdostal/oss-audit"
+      },
+      "label": "click link \"Source on GitHub\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "824968b32fd503a2",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|README|0",
+        "value": "https://github.com/mdostal/oss-audit#readme"
+      },
+      "label": "click link \"README\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit#readme",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "824968b32fd503a2",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|MIT licence|0",
+        "value": "https://github.com/mdostal/oss-audit/blob/dev/LICENSE"
+      },
+      "label": "click link \"MIT licence\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit/blob/dev/LICENSE",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "824968b32fd503a2",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|tools.mdostal.com|0",
+        "value": "https://tools.mdostal.com/"
+      },
+      "label": "click link \"tools.mdostal.com\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://tools.mdostal.com/",
+      "note": "link leaves the app (https://tools.mdostal.com)"
+    },
+    {
+      "from": "824968b32fd503a2",
+      "to": "430112bc55c0c20d",
+      "action": {
+        "type": "click",
+        "controlKey": "link|Quickstart|0",
+        "value": "http://127.0.0.1:43872/quickstart.html"
+      },
+      "label": "click link \"Quickstart\"",
+      "activated": true,
+      "risk": null,
+      "targetUrl": null,
+      "note": null
+    },
+    {
+      "from": "824968b32fd503a2",
+      "to": "7e9680efbbaa5ab6",
+      "action": {
+        "type": "click",
+        "controlKey": "link|Report reference|0",
+        "value": "http://127.0.0.1:43872/report.html"
+      },
+      "label": "click link \"Report reference\"",
+      "activated": true,
+      "risk": null,
+      "targetUrl": null,
+      "note": null
+    },
+    {
+      "from": "824968b32fd503a2",
+      "to": "430112bc55c0c20d",
+      "action": {
+        "type": "click",
+        "controlKey": "link|Quickstart|1",
+        "value": "http://127.0.0.1:43872/quickstart.html"
+      },
+      "label": "click link \"Quickstart\"",
+      "activated": false,
+      "risk": null,
+      "targetUrl": "http://127.0.0.1:43872/quickstart.html",
+      "note": "inferred-from-href"
+    },
+    {
+      "from": "430112bc55c0c20d",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|GitHub|0",
+        "value": "https://github.com/mdostal/oss-audit"
+      },
+      "label": "click link \"GitHub\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "430112bc55c0c20d",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|gitleaks release binary|0",
+        "value": "https://github.com/gitleaks/gitleaks/releases"
+      },
+      "label": "click link \"gitleaks release binary\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/gitleaks/gitleaks/releases",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "430112bc55c0c20d",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|Source on GitHub|0",
+        "value": "https://github.com/mdostal/oss-audit"
+      },
+      "label": "click link \"Source on GitHub\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "430112bc55c0c20d",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|README|0",
+        "value": "https://github.com/mdostal/oss-audit#readme"
+      },
+      "label": "click link \"README\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit#readme",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "430112bc55c0c20d",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|MIT licence|0",
+        "value": "https://github.com/mdostal/oss-audit/blob/dev/LICENSE"
+      },
+      "label": "click link \"MIT licence\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit/blob/dev/LICENSE",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "430112bc55c0c20d",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|tools.mdostal.com|0",
+        "value": "https://tools.mdostal.com/"
+      },
+      "label": "click link \"tools.mdostal.com\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://tools.mdostal.com/",
+      "note": "link leaves the app (https://tools.mdostal.com)"
+    },
+    {
+      "from": "7e9680efbbaa5ab6",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|GitHub|0",
+        "value": "https://github.com/mdostal/oss-audit"
+      },
+      "label": "click link \"GitHub\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "7e9680efbbaa5ab6",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|sample-nogo.json|0",
+        "value": "https://github.com/mdostal/oss-audit/blob/dev/tests/fixtures/sample-nogo.json"
+      },
+      "label": "click link \"sample-nogo.json\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit/blob/dev/tests/fixtures/sample-nogo.json",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "7e9680efbbaa5ab6",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|Source on GitHub|0",
+        "value": "https://github.com/mdostal/oss-audit"
+      },
+      "label": "click link \"Source on GitHub\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "7e9680efbbaa5ab6",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|README|0",
+        "value": "https://github.com/mdostal/oss-audit#readme"
+      },
+      "label": "click link \"README\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit#readme",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "7e9680efbbaa5ab6",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|MIT licence|0",
+        "value": "https://github.com/mdostal/oss-audit/blob/dev/LICENSE"
+      },
+      "label": "click link \"MIT licence\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://github.com/mdostal/oss-audit/blob/dev/LICENSE",
+      "note": "link leaves the app (https://github.com)"
+    },
+    {
+      "from": "7e9680efbbaa5ab6",
+      "to": null,
+      "action": {
+        "type": "click",
+        "controlKey": "link|tools.mdostal.com|0",
+        "value": "https://tools.mdostal.com/"
+      },
+      "label": "click link \"tools.mdostal.com\"",
+      "activated": false,
+      "risk": "outbound",
+      "targetUrl": "https://tools.mdostal.com/",
+      "note": "link leaves the app (https://tools.mdostal.com)"
+    }
+  ]
+}

@@ -1,0 +1,1484 @@
+{
+  "contrastVersion": 2,
+  "snapshotId": "oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "rules": [
+    "color-contrast"
+  ],
+  "startedAt": "2026-12-31T01:59:33.979Z",
+  "finishedAt": "2026-12-31T01:59:47.122Z",
+  "skipped": {
+    "no-entry-url": 0,
+    "off-origin": 0,
+    "excluded-route": 0,
+    "robots": 0,
+    "blocked": 0
+  },
+  "blockedRequests": 0,
+  "states": {
+    "824968b32fd503a2": {
+      "light": {
+        "status": "ok",
+        "skip": null,
+        "match": "exact",
+        "failures": 0,
+        "needsReview": 0,
+        "nodes": [],
+        "error": null,
+        "checkedAt": "2026-12-31T01:59:33.981Z",
+        "uiLaws": {
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "colours": [
+            {
+              "hex": "#f7f6f2",
+              "share": 0.9378,
+              "chroma": 0.005
+            },
+            {
+              "hex": "#0e1514",
+              "share": 0.0149,
+              "chroma": 0.011
+            },
+            {
+              "hex": "#6b6757",
+              "share": 0.0089,
+              "chroma": 0.025
+            },
+            {
+              "hex": "#7a4a00",
+              "share": 0.0078,
+              "chroma": 0.1
+            },
+            {
+              "hex": "#908c7c",
+              "share": 0.007,
+              "chroma": 0.024
+            },
+            {
+              "hex": "#3b4543",
+              "share": 0.0066,
+              "chroma": 0.013
+            },
+            {
+              "hex": "#dadad5",
+              "share": 0.0053,
+              "chroma": 0.007
+            }
+          ],
+          "actions": [
+            {
+              "name": "oss-audit, home",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 12,
+                "width": 147,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.68,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "How it works",
+              "tag": "a",
+              "box": {
+                "x": 780,
+                "y": 12,
+                "width": 109,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.88,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Quickstart",
+              "tag": "a",
+              "box": {
+                "x": 892,
+                "y": 12,
+                "width": 93,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.87,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Report reference",
+              "tag": "a",
+              "box": {
+                "x": 989,
+                "y": 12,
+                "width": 134,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.87,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "GitHub",
+              "tag": "a",
+              "box": {
+                "x": 1127,
+                "y": 12,
+                "width": 69,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.88,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Switch to dark theme",
+              "tag": "button",
+              "box": {
+                "x": 1212,
+                "y": 12,
+                "width": 44,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.91,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Quickstart",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 509,
+                "width": 131,
+                "height": 48
+              },
+              "fill": "#7a4a00",
+              "fillShare": 0.89,
+              "surround": "#f6f5f0",
+              "ratio": 6.85,
+              "apca": 79.6
+            },
+            {
+              "name": "View on GitHub",
+              "tag": "a",
+              "box": {
+                "x": 327,
+                "y": 509,
+                "width": 193,
+                "height": 48
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.88,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Copy command",
+              "tag": "button",
+              "box": {
+                "x": 686,
+                "y": 596,
+                "width": 80,
+                "height": 36
+              },
+              "fill": "#ffffff",
+              "fillShare": 0.88,
+              "surround": "#eceae2",
+              "ratio": 1.2,
+              "apca": -11.7
+            },
+            {
+              "name": "See every finding, and the fix",
+              "tag": "a",
+              "box": {
+                "x": 846,
+                "y": 643,
+                "width": 222,
+                "height": 44
+              },
+              "fill": "#ffffff",
+              "fillShare": 0.81,
+              "surround": "#ffffff",
+              "ratio": 1,
+              "apca": 0
+            }
+          ],
+          "actionsSeen": 10
+        },
+        "uiLawsError": null
+      },
+      "dark": {
+        "status": "ok",
+        "skip": null,
+        "match": "route",
+        "failures": 0,
+        "needsReview": 0,
+        "nodes": [],
+        "error": null,
+        "checkedAt": "2026-12-31T01:59:40.874Z",
+        "uiLaws": {
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "colours": [
+            {
+              "hex": "#0e1514",
+              "share": 0.9369,
+              "chroma": 0.011
+            },
+            {
+              "hex": "#f6f5f0",
+              "share": 0.0152,
+              "chroma": 0.007
+            },
+            {
+              "hex": "#6b847e",
+              "share": 0.0087,
+              "chroma": 0.03
+            },
+            {
+              "hex": "#f5a524",
+              "share": 0.0079,
+              "chroma": 0.158
+            },
+            {
+              "hex": "#bcc7c3",
+              "share": 0.0068,
+              "chroma": 0.013
+            },
+            {
+              "hex": "#53685f",
+              "share": 0.0066,
+              "chroma": 0.029
+            }
+          ],
+          "actions": [
+            {
+              "name": "oss-audit, home",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 12,
+                "width": 147,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.8,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "How it works",
+              "tag": "a",
+              "box": {
+                "x": 780,
+                "y": 12,
+                "width": 109,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.88,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Quickstart",
+              "tag": "a",
+              "box": {
+                "x": 892,
+                "y": 12,
+                "width": 93,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.87,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Report reference",
+              "tag": "a",
+              "box": {
+                "x": 989,
+                "y": 12,
+                "width": 134,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.87,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "GitHub",
+              "tag": "a",
+              "box": {
+                "x": 1127,
+                "y": 12,
+                "width": 69,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.88,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Switch to light theme",
+              "tag": "button",
+              "box": {
+                "x": 1212,
+                "y": 12,
+                "width": 44,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.91,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Quickstart",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 509,
+                "width": 131,
+                "height": 48
+              },
+              "fill": "#f5a524",
+              "fillShare": 0.89,
+              "surround": "#0e1514",
+              "ratio": 9.06,
+              "apca": -62.2
+            },
+            {
+              "name": "View on GitHub",
+              "tag": "a",
+              "box": {
+                "x": 327,
+                "y": 509,
+                "width": 193,
+                "height": 48
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.88,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Copy command",
+              "tag": "button",
+              "box": {
+                "x": 686,
+                "y": 596,
+                "width": 80,
+                "height": 36
+              },
+              "fill": "#151e1d",
+              "fillShare": 0.87,
+              "surround": "#0a100f",
+              "ratio": 1.13,
+              "apca": 0
+            },
+            {
+              "name": "See every finding, and the fix",
+              "tag": "a",
+              "box": {
+                "x": 846,
+                "y": 643,
+                "width": 222,
+                "height": 44
+              },
+              "fill": "#151e1d",
+              "fillShare": 0.8,
+              "surround": "#151e1d",
+              "ratio": 1,
+              "apca": 0
+            }
+          ],
+          "actionsSeen": 10
+        },
+        "uiLawsError": null
+      }
+    },
+    "430112bc55c0c20d": {
+      "light": {
+        "status": "ok",
+        "skip": null,
+        "match": "exact",
+        "failures": 0,
+        "needsReview": 0,
+        "nodes": [],
+        "error": null,
+        "checkedAt": "2026-12-31T01:59:37.266Z",
+        "uiLaws": {
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "colours": [
+            {
+              "hex": "#f7f6f1",
+              "share": 0.9543,
+              "chroma": 0.007
+            },
+            {
+              "hex": "#908c7c",
+              "share": 0.0113,
+              "chroma": 0.024
+            },
+            {
+              "hex": "#0e1514",
+              "share": 0.0106,
+              "chroma": 0.011
+            },
+            {
+              "hex": "#6b6757",
+              "share": 0.0062,
+              "chroma": 0.025
+            }
+          ],
+          "actions": [
+            {
+              "name": "oss-audit, home",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 12,
+                "width": 147,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.68,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "How it works",
+              "tag": "a",
+              "box": {
+                "x": 780,
+                "y": 12,
+                "width": 109,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.88,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Quickstart",
+              "tag": "a",
+              "box": {
+                "x": 892,
+                "y": 12,
+                "width": 93,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.87,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Report reference",
+              "tag": "a",
+              "box": {
+                "x": 989,
+                "y": 12,
+                "width": 134,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.87,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "GitHub",
+              "tag": "a",
+              "box": {
+                "x": 1127,
+                "y": 12,
+                "width": 69,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.88,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Switch to dark theme",
+              "tag": "button",
+              "box": {
+                "x": 1212,
+                "y": 12,
+                "width": 44,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.91,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Dependencies",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 272,
+                "width": 127,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.85,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Try it safely",
+              "tag": "a",
+              "box": {
+                "x": 319,
+                "y": 272,
+                "width": 110,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.87,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Your own repo",
+              "tag": "a",
+              "box": {
+                "x": 437,
+                "y": 272,
+                "width": 127,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.87,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Use it as a gate",
+              "tag": "a",
+              "box": {
+                "x": 572,
+                "y": 272,
+                "width": 134,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.86,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Many repos",
+              "tag": "a",
+              "box": {
+                "x": 714,
+                "y": 272,
+                "width": 110,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.86,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Troubleshooting",
+              "tag": "a",
+              "box": {
+                "x": 832,
+                "y": 272,
+                "width": 140,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.85,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "gitleaks release binary",
+              "tag": "a",
+              "box": {
+                "x": 706,
+                "y": 626,
+                "width": 144,
+                "height": 18
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.54,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Copy command",
+              "tag": "button",
+              "box": {
+                "x": 903,
+                "y": 781,
+                "width": 80,
+                "height": 36
+              },
+              "fill": "#ffffff",
+              "fillShare": 0.88,
+              "surround": "#eceae2",
+              "ratio": 1.2,
+              "apca": -11.7
+            }
+          ],
+          "actionsSeen": 14
+        },
+        "uiLawsError": null
+      },
+      "dark": {
+        "status": "ok",
+        "skip": null,
+        "match": "route",
+        "failures": 0,
+        "needsReview": 0,
+        "nodes": [],
+        "error": null,
+        "checkedAt": "2026-12-31T01:59:43.716Z",
+        "uiLaws": {
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "colours": [
+            {
+              "hex": "#0e1514",
+              "share": 0.9528,
+              "chroma": 0.011
+            },
+            {
+              "hex": "#52695f",
+              "share": 0.0124,
+              "chroma": 0.032
+            },
+            {
+              "hex": "#f6f5f0",
+              "share": 0.0109,
+              "chroma": 0.007
+            },
+            {
+              "hex": "#bcc7c3",
+              "share": 0.0056,
+              "chroma": 0.013
+            }
+          ],
+          "actions": [
+            {
+              "name": "oss-audit, home",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 12,
+                "width": 147,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.8,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "How it works",
+              "tag": "a",
+              "box": {
+                "x": 780,
+                "y": 12,
+                "width": 109,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.88,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Quickstart",
+              "tag": "a",
+              "box": {
+                "x": 892,
+                "y": 12,
+                "width": 93,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.87,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Report reference",
+              "tag": "a",
+              "box": {
+                "x": 989,
+                "y": 12,
+                "width": 134,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.87,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "GitHub",
+              "tag": "a",
+              "box": {
+                "x": 1127,
+                "y": 12,
+                "width": 69,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.88,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Switch to light theme",
+              "tag": "button",
+              "box": {
+                "x": 1212,
+                "y": 12,
+                "width": 44,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.91,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Dependencies",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 272,
+                "width": 127,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.85,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Try it safely",
+              "tag": "a",
+              "box": {
+                "x": 319,
+                "y": 272,
+                "width": 110,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.87,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Your own repo",
+              "tag": "a",
+              "box": {
+                "x": 437,
+                "y": 272,
+                "width": 127,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.88,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Use it as a gate",
+              "tag": "a",
+              "box": {
+                "x": 572,
+                "y": 272,
+                "width": 134,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.86,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Many repos",
+              "tag": "a",
+              "box": {
+                "x": 714,
+                "y": 272,
+                "width": 110,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.86,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Troubleshooting",
+              "tag": "a",
+              "box": {
+                "x": 832,
+                "y": 272,
+                "width": 140,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.85,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "gitleaks release binary",
+              "tag": "a",
+              "box": {
+                "x": 706,
+                "y": 626,
+                "width": 144,
+                "height": 18
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.55,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Copy command",
+              "tag": "button",
+              "box": {
+                "x": 903,
+                "y": 781,
+                "width": 80,
+                "height": 36
+              },
+              "fill": "#151e1d",
+              "fillShare": 0.87,
+              "surround": "#0a100f",
+              "ratio": 1.13,
+              "apca": 0
+            }
+          ],
+          "actionsSeen": 14
+        },
+        "uiLawsError": null
+      }
+    },
+    "7e9680efbbaa5ab6": {
+      "light": {
+        "status": "ok",
+        "skip": null,
+        "match": "exact",
+        "failures": 0,
+        "needsReview": 0,
+        "nodes": [],
+        "error": null,
+        "checkedAt": "2026-12-31T01:59:38.952Z",
+        "uiLaws": {
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "colours": [
+            {
+              "hex": "#f6f5f0",
+              "share": 0.9624,
+              "chroma": 0.007
+            },
+            {
+              "hex": "#0e1514",
+              "share": 0.012,
+              "chroma": 0.011
+            },
+            {
+              "hex": "#6b6757",
+              "share": 0.0053,
+              "chroma": 0.025
+            },
+            {
+              "hex": "#908c7c",
+              "share": 0.0051,
+              "chroma": 0.024
+            }
+          ],
+          "actions": [
+            {
+              "name": "oss-audit, home",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 12,
+                "width": 147,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.68,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "How it works",
+              "tag": "a",
+              "box": {
+                "x": 780,
+                "y": 12,
+                "width": 109,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.88,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Quickstart",
+              "tag": "a",
+              "box": {
+                "x": 892,
+                "y": 12,
+                "width": 93,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.87,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Report reference",
+              "tag": "a",
+              "box": {
+                "x": 989,
+                "y": 12,
+                "width": 134,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.87,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "GitHub",
+              "tag": "a",
+              "box": {
+                "x": 1127,
+                "y": 12,
+                "width": 69,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.88,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Switch to dark theme",
+              "tag": "button",
+              "box": {
+                "x": 1212,
+                "y": 12,
+                "width": 44,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.91,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Report shape",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 304,
+                "width": 122,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.86,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Secrets",
+              "tag": "a",
+              "box": {
+                "x": 314,
+                "y": 304,
+                "width": 85,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.86,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Hardcoded",
+              "tag": "a",
+              "box": {
+                "x": 406,
+                "y": 304,
+                "width": 106,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.86,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Env hygiene",
+              "tag": "a",
+              "box": {
+                "x": 520,
+                "y": 304,
+                "width": 113,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.86,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Readiness",
+              "tag": "a",
+              "box": {
+                "x": 641,
+                "y": 304,
+                "width": 102,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.85,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Configuration",
+              "tag": "a",
+              "box": {
+                "x": 751,
+                "y": 304,
+                "width": 123,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.85,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Limits",
+              "tag": "a",
+              "box": {
+                "x": 881,
+                "y": 304,
+                "width": 74,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.87,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Terms",
+              "tag": "a",
+              "box": {
+                "x": 963,
+                "y": 304,
+                "width": 74,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.88,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Copy command",
+              "tag": "button",
+              "box": {
+                "x": 903,
+                "y": 534,
+                "width": 80,
+                "height": 36
+              },
+              "fill": "#ffffff",
+              "fillShare": 0.88,
+              "surround": "#eceae2",
+              "ratio": 1.2,
+              "apca": -11.7
+            }
+          ],
+          "actionsSeen": 15
+        },
+        "uiLawsError": null
+      },
+      "dark": {
+        "status": "ok",
+        "skip": null,
+        "match": "route",
+        "failures": 0,
+        "needsReview": 0,
+        "nodes": [],
+        "error": null,
+        "checkedAt": "2026-12-31T01:59:45.459Z",
+        "uiLaws": {
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "colours": [
+            {
+              "hex": "#0e1514",
+              "share": 0.9621,
+              "chroma": 0.011
+            },
+            {
+              "hex": "#f6f5f0",
+              "share": 0.0121,
+              "chroma": 0.007
+            },
+            {
+              "hex": "#53685f",
+              "share": 0.0058,
+              "chroma": 0.029
+            }
+          ],
+          "actions": [
+            {
+              "name": "oss-audit, home",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 12,
+                "width": 147,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.8,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "How it works",
+              "tag": "a",
+              "box": {
+                "x": 780,
+                "y": 12,
+                "width": 109,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.88,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Quickstart",
+              "tag": "a",
+              "box": {
+                "x": 892,
+                "y": 12,
+                "width": 93,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.87,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Report reference",
+              "tag": "a",
+              "box": {
+                "x": 989,
+                "y": 12,
+                "width": 134,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.87,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "GitHub",
+              "tag": "a",
+              "box": {
+                "x": 1127,
+                "y": 12,
+                "width": 69,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.88,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Switch to light theme",
+              "tag": "button",
+              "box": {
+                "x": 1212,
+                "y": 12,
+                "width": 44,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.91,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Report shape",
+              "tag": "a",
+              "box": {
+                "x": 184,
+                "y": 304,
+                "width": 122,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.86,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Secrets",
+              "tag": "a",
+              "box": {
+                "x": 314,
+                "y": 304,
+                "width": 85,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.86,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Hardcoded",
+              "tag": "a",
+              "box": {
+                "x": 406,
+                "y": 304,
+                "width": 106,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.86,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Env hygiene",
+              "tag": "a",
+              "box": {
+                "x": 520,
+                "y": 304,
+                "width": 113,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.87,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Readiness",
+              "tag": "a",
+              "box": {
+                "x": 641,
+                "y": 304,
+                "width": 102,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.85,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Configuration",
+              "tag": "a",
+              "box": {
+                "x": 751,
+                "y": 304,
+                "width": 123,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.85,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Limits",
+              "tag": "a",
+              "box": {
+                "x": 881,
+                "y": 304,
+                "width": 74,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.87,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Terms",
+              "tag": "a",
+              "box": {
+                "x": 963,
+                "y": 304,
+                "width": 74,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.88,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Copy command",
+              "tag": "button",
+              "box": {
+                "x": 903,
+                "y": 534,
+                "width": 80,
+                "height": 36
+              },
+              "fill": "#151e1d",
+              "fillShare": 0.87,
+              "surround": "#0a100f",
+              "ratio": 1.13,
+              "apca": 0
+            }
+          ],
+          "actionsSeen": 15
+        },
+        "uiLawsError": null
+      }
+    }
+  },
+  "coverage": {
+    "states": 3,
+    "themes": {
+      "light": {
+        "audited": 3,
+        "failures": 0
+      },
+      "dark": {
+        "audited": 3,
+        "failures": 0
+      }
+    }
+  }
+}

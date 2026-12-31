@@ -1,0 +1,317 @@
+{
+  "contrastVersion": 2,
+  "snapshotId": "oss-audit-page-isolated-local-390x844-20261231T030226Z",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "rules": [
+    "color-contrast"
+  ],
+  "startedAt": "2026-12-31T03:02:38.118Z",
+  "finishedAt": "2026-12-31T03:02:41.469Z",
+  "skipped": {
+    "no-entry-url": 0,
+    "off-origin": 0,
+    "excluded-route": 0,
+    "robots": 0,
+    "blocked": 0
+  },
+  "blockedRequests": 0,
+  "states": {
+    "01b1d88bfdaae8e5": {
+      "light": {
+        "status": "ok",
+        "skip": null,
+        "match": "exact",
+        "failures": 0,
+        "needsReview": 0,
+        "nodes": [],
+        "error": null,
+        "checkedAt": "2026-12-31T03:02:38.118Z",
+        "uiLaws": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "colours": [
+            {
+              "hex": "#f6f5f0",
+              "share": 0.8516,
+              "chroma": 0.007
+            },
+            {
+              "hex": "#7a4a00",
+              "share": 0.0551,
+              "chroma": 0.1
+            },
+            {
+              "hex": "#0e1514",
+              "share": 0.0242,
+              "chroma": 0.011
+            },
+            {
+              "hex": "#3b4643",
+              "share": 0.0154,
+              "chroma": 0.015
+            },
+            {
+              "hex": "#c9cac5",
+              "share": 0.014,
+              "chroma": 0.007
+            },
+            {
+              "hex": "#6b6757",
+              "share": 0.0132,
+              "chroma": 0.025
+            },
+            {
+              "hex": "#a8aaa6",
+              "share": 0.01,
+              "chroma": 0.006
+            },
+            {
+              "hex": "#858a86",
+              "share": 0.0093,
+              "chroma": 0.008
+            }
+          ],
+          "actions": [
+            {
+              "name": "oss-audit, home",
+              "tag": "a",
+              "box": {
+                "x": 16,
+                "y": 12,
+                "width": 147,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.68,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Switch to dark theme",
+              "tag": "button",
+              "box": {
+                "x": 282,
+                "y": 12,
+                "width": 44,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.91,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Menu",
+              "tag": "button",
+              "box": {
+                "x": 330,
+                "y": 12,
+                "width": 44,
+                "height": 44
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.91,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Quickstart",
+              "tag": "a",
+              "box": {
+                "x": 16,
+                "y": 580,
+                "width": 358,
+                "height": 48
+              },
+              "fill": "#7a4a00",
+              "fillShare": 0.96,
+              "surround": "#f6f5f0",
+              "ratio": 6.85,
+              "apca": 79.6
+            },
+            {
+              "name": "View on GitHub",
+              "tag": "a",
+              "box": {
+                "x": 16,
+                "y": 640,
+                "width": 358,
+                "height": 48
+              },
+              "fill": "#f6f5f0",
+              "fillShare": 0.93,
+              "surround": "#f6f5f0",
+              "ratio": 1,
+              "apca": 0
+            }
+          ],
+          "actionsSeen": 5
+        },
+        "uiLawsError": null
+      },
+      "dark": {
+        "status": "ok",
+        "skip": null,
+        "match": "route",
+        "failures": 0,
+        "needsReview": 0,
+        "nodes": [],
+        "error": null,
+        "checkedAt": "2026-12-31T03:02:39.757Z",
+        "uiLaws": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "colours": [
+            {
+              "hex": "#0e1514",
+              "share": 0.8515,
+              "chroma": 0.011
+            },
+            {
+              "hex": "#f5a524",
+              "share": 0.0554,
+              "chroma": 0.158
+            },
+            {
+              "hex": "#f6f5f0",
+              "share": 0.0233,
+              "chroma": 0.007
+            },
+            {
+              "hex": "#bcc8c4",
+              "share": 0.0157,
+              "chroma": 0.014
+            },
+            {
+              "hex": "#6b847e",
+              "share": 0.013,
+              "chroma": 0.03
+            },
+            {
+              "hex": "#545a58",
+              "share": 0.0124,
+              "chroma": 0.008
+            },
+            {
+              "hex": "#242b2a",
+              "share": 0.0081,
+              "chroma": 0.01
+            },
+            {
+              "hex": "#a5aaa6",
+              "share": 0.0077,
+              "chroma": 0.008
+            },
+            {
+              "hex": "#353b3a",
+              "share": 0.0055,
+              "chroma": 0.008
+            }
+          ],
+          "actions": [
+            {
+              "name": "oss-audit, home",
+              "tag": "a",
+              "box": {
+                "x": 16,
+                "y": 12,
+                "width": 147,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.8,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Switch to light theme",
+              "tag": "button",
+              "box": {
+                "x": 282,
+                "y": 12,
+                "width": 44,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.91,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Menu",
+              "tag": "button",
+              "box": {
+                "x": 330,
+                "y": 12,
+                "width": 44,
+                "height": 44
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.91,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            },
+            {
+              "name": "Quickstart",
+              "tag": "a",
+              "box": {
+                "x": 16,
+                "y": 580,
+                "width": 358,
+                "height": 48
+              },
+              "fill": "#f5a524",
+              "fillShare": 0.96,
+              "surround": "#0e1514",
+              "ratio": 9.06,
+              "apca": -62.2
+            },
+            {
+              "name": "View on GitHub",
+              "tag": "a",
+              "box": {
+                "x": 16,
+                "y": 640,
+                "width": 358,
+                "height": 48
+              },
+              "fill": "#0e1514",
+              "fillShare": 0.94,
+              "surround": "#0e1514",
+              "ratio": 1,
+              "apca": 0
+            }
+          ],
+          "actionsSeen": 5
+        },
+        "uiLawsError": null
+      }
+    }
+  },
+  "coverage": {
+    "states": 1,
+    "themes": {
+      "light": {
+        "audited": 1,
+        "failures": 0
+      },
+      "dark": {
+        "audited": 1,
+        "failures": 0
+      }
+    }
+  }
+}

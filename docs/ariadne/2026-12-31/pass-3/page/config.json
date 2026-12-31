@@ -1,0 +1,37 @@
+{
+  "target": "oss-audit-page",
+  "startUrl": "http://127.0.0.1:43905/",
+  "role": {
+    "name": "isolated-local"
+  },
+  "outDir": "docs/ariadne/2026-12-31/pass-3/page/runs",
+  "budget": {
+    "maxStates": 1,
+    "maxDepth": 0,
+    "timeLimitSec": 60
+  },
+  "politeness": {
+    "actionDelayMs": 250,
+    "settleTimeoutMs": 1500
+  },
+  "contrast": {
+    "maxStates": 1,
+    "uiLaws": true,
+    "themes": [
+      {
+        "name": "light",
+        "colorScheme": "light",
+        "localStorage": {
+          "oss-audit-theme": "light"
+        }
+      },
+      {
+        "name": "dark",
+        "colorScheme": "dark",
+        "localStorage": {
+          "oss-audit-theme": "dark"
+        }
+      }
+    ]
+  }
+}

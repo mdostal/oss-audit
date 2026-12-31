@@ -1,0 +1,12 @@
+theme light: 3 states
+robots http://127.0.0.1:43872: robots.txt answered 404: allow all
+  light 824968b32fd503a2 /: ok 0 failing, 0 to review
+  light 430112bc55c0c20d /quickstart.html: ok 0 failing, 0 to review
+  light 7e9680efbbaa5ab6 /report.html: ok 0 failing, 0 to review
+theme dark: 3 states
+robots http://127.0.0.1:43872: robots.txt answered 404: allow all
+  dark 824968b32fd503a2 /: ok 0 failing, 0 to review
+  dark 430112bc55c0c20d /quickstart.html: ok 0 failing, 0 to review
+  dark 7e9680efbbaa5ab6 /report.html: ok 0 failing, 0 to review
+contrast: <workdir>/evidence/oss-audit/runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/contrast.json (complete; states skipped: none; requests blocked: 0)
+contrast: light: 0 failing elements on 3 of 3 states; dark: 0 failing elements on 3 of 3 states

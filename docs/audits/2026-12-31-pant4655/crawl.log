@@ -1,0 +1,61 @@
+crawl set oss-audit-page-pant4655-signed-out-set-20261231T015841Z: desktop 1440x900, mobile 390x844
+snapshot oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z
+robots http://127.0.0.1:43872: robots.txt answered 404: allow all
+  + state 824968b32fd503a2 d0 / (44 controls)
+explore 824968b32fd503a2 d0 / (1 states, 1 queued, 3s, wall 3s, paused 0s)
+  + state 430112bc55c0c20d d1 /quickstart.html (33 controls)
+  + state 7e9680efbbaa5ab6 d1 /report.html (28 controls)
+explore 430112bc55c0c20d d1 /quickstart.html (3 states, 2 queued, 15s, wall 15s, paused 0s)
+  depth cap 1: not expanding
+explore 7e9680efbbaa5ab6 d1 /report.html (3 states, 1 queued, 16s, wall 16s, paused 0s)
+  depth cap 1: not expanding
+  sent: 108 requests let out of the browser, 0 not GET/HEAD/OPTIONS (by method, host and path; ids as :id, no query):
+    GET 127.0.0.1:43872/assets/fonts/:id 18
+    GET 127.0.0.1:43872/assets/mark.svg 9
+    GET 127.0.0.1:43872/assets/motion-kit.css 9
+    GET 127.0.0.1:43872/assets/motion-kit.js 9
+    GET 127.0.0.1:43872/assets/motion.css 9
+    GET 127.0.0.1:43872/assets/motion.js 9
+    GET 127.0.0.1:43872/assets/site.css 9
+    GET 127.0.0.1:43872/assets/site.js 9
+    GET 127.0.0.1:43872/assets/theme-wipe.js 9
+    GET 127.0.0.1:43872/assets/tokens.css 9
+    GET 127.0.0.1:43872/ 5
+    GET 127.0.0.1:43872/quickstart.html 2
+    GET 127.0.0.1:43872/report.html 2
+  refused: 0 this session (requests, sockets, frames; by why, method, host and path):
+suggest: 0 suggestions (0 new this session); suggester 0.4 ms: rules 0.4 ms, betweenness 0 passes 0.0 ms
+  captures: 3 states: 0 without an image, 0 with a viewport-height image only; 0 page timeouts; paused 0 s this session
+done: budget-exhausted (caps hit: 0 new states skipped, 16 actions capped); 3 states, 23 edges -> <workdir>/evidence/oss-audit/runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z
+graph: <workdir>/evidence/oss-audit/runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/graph.json, <workdir>/evidence/oss-audit/runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/graph.sqlite (budget-exhausted)
+snapshot oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z
+robots http://127.0.0.1:43872: robots.txt answered 404: allow all
+  + state 01b1d88bfdaae8e5 d0 / (44 controls)
+explore 01b1d88bfdaae8e5 d0 / (1 states, 1 queued, 6s, wall 6s, paused 0s)
+  + state 1e21215e1d950b8a d1 /quickstart.html (33 controls)
+  ! no screenshot for 2408b51fff593b6d: a masked element or its document changed during the capture
+  + state 2408b51fff593b6d d1 / (44 controls)
+explore 1e21215e1d950b8a d1 /quickstart.html (3 states, 2 queued, 22s, wall 22s, paused 0s)
+  depth cap 1: not expanding
+explore 2408b51fff593b6d d1 / (3 states, 1 queued, 24s, wall 24s, paused 0s)
+  depth cap 1: not expanding
+  sent: 84 requests let out of the browser, 0 not GET/HEAD/OPTIONS (by method, host and path; ids as :id, no query):
+    GET 127.0.0.1:43872/assets/fonts/:id 14
+    GET 127.0.0.1:43872/assets/mark.svg 7
+    GET 127.0.0.1:43872/assets/motion-kit.css 7
+    GET 127.0.0.1:43872/assets/motion-kit.js 7
+    GET 127.0.0.1:43872/assets/motion.css 7
+    GET 127.0.0.1:43872/assets/motion.js 7
+    GET 127.0.0.1:43872/assets/site.css 7
+    GET 127.0.0.1:43872/assets/site.js 7
+    GET 127.0.0.1:43872/assets/theme-wipe.js 7
+    GET 127.0.0.1:43872/assets/tokens.css 7
+    GET 127.0.0.1:43872/ 5
+    GET 127.0.0.1:43872/quickstart.html 2
+  refused: 0 this session (requests, sockets, frames; by why, method, host and path):
+suggest: 0 suggestions (0 new this session); suggester 0.4 ms: rules 0.4 ms, betweenness 0 passes 0.0 ms
+  captures: 3 states: 1 without an image, 0 with a viewport-height image only; 0 page timeouts; paused 0 s this session
+done: budget-exhausted (caps hit: 0 new states skipped, 15 actions capped); 3 states, 21 edges -> <workdir>/evidence/oss-audit/runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z
+graph: <workdir>/evidence/oss-audit/runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/graph.json, <workdir>/evidence/oss-audit/runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/graph.sqlite (budget-exhausted)
+crawl set oss-audit-page-pant4655-signed-out-set-20261231T015841Z: complete (desktop budget-exhausted, mobile budget-exhausted) -> <workdir>/evidence/oss-audit/runs/sets/oss-audit-page-pant4655-signed-out-set-20261231T015841Z/set.json
+set: oss-audit-page-pant4655-signed-out-set-20261231T015841Z (complete)
