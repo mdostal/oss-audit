@@ -1,0 +1,102 @@
+[
+  {
+    "path": "config.json",
+    "sha256": "f8bbd08255c46a4414fd696442fd5a0473ad776e2a985dc178c3847a4644d8e2"
+  },
+  {
+    "path": "crawl.log",
+    "sha256": "03a837c051865b50d24cc6c95aa126fac43cc0d246f5170fec10967db7e7e1eb"
+  },
+  {
+    "path": "oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z-contrast.log",
+    "sha256": "6d0698493095029093ec759566e2e028790a9b4b9b6e8139140a3f6b8a21de59"
+  },
+  {
+    "path": "oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z-measure.log",
+    "sha256": "a4693e96e85ce54278fbc9fc6cfc0d17e0b27dcfa27b607fb95dcf334f6c476f"
+  },
+  {
+    "path": "oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z-contrast.log",
+    "sha256": "378e331300ea465edcbb74856f543877c407903cecf617b900dd09513fdefdb5"
+  },
+  {
+    "path": "oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z-measure.log",
+    "sha256": "c7ce54cafcf271ed658d41551c93ce81c01502e886ced598ecf081835cf2ea22"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/contrast.json",
+    "sha256": "bdd8b77fc508dd50cadea2fec17d094b30b9cc4ac603d3f0f0163e79da7b00b6"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/features.json",
+    "sha256": "1e283da81987c57b81c0b41bd560c6906abc83360ed98e83b0dae3b4098a4fd3"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/graph.json",
+    "sha256": "b98d9f82024b24383d6de03acfcb0023877a577c814ade4af62fa30a071c3f32"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/quality-facts.json",
+    "sha256": "96b1917ee9b62f7bdf813fae14ad8b28838bd992f4a2073ef778a4c4b8261b85"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/robots.json",
+    "sha256": "c1b54d384223a41d50e1600c725dbe8b50ef17775d7cb60e90949e7131d8d3d2"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/scores.json",
+    "sha256": "42835476e2924d3da434b9f71e85ddd59adab9be2969088686f1eb2e3976000e"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/screens/430112bc55c0c20d.webp",
+    "sha256": "714a7dbde9095e6dc9bf43a6b2bea32a60a832432975c3c3b824bd0300731196"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/screens/7e9680efbbaa5ab6.webp",
+    "sha256": "f3f4f2165449c2f8ce6c0e83498522e2148df6ec2cf70050a9a34238e394dc89"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/screens/824968b32fd503a2.webp",
+    "sha256": "d095148fda18baaeaf2baa7dd90771a3e715f60b939b09d8f06bbaa6ebd8df10"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-desktop-20261231T015841Z/suggestions.json",
+    "sha256": "01fab78c33de200c2c83bfd7763db9d17aea03b22af3945aa3ab0c42fb6f2b44"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/contrast.json",
+    "sha256": "992ed54552dd43e0b589db279f486a483aa03ce72fc7c70a1f4671773430dca4"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/features.json",
+    "sha256": "b0d1da93a3c6bf239010eeb25d4a26355a38ecec80ca09f2b9f73e93ce4cdc0c"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/graph.json",
+    "sha256": "be2e1ad3b356bea4ecf8e4ddf3f9167aa535ef827d14fa356e9105fafd637d6a"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/quality-facts.json",
+    "sha256": "b10179fb50e1a91a213430deef819a0c908a131dc862e9ed9cb7dc558c92d271"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/robots.json",
+    "sha256": "d20890864afef81fc54007ddfc09e310d13cd8de4385e954a2a86a7ad8c54f2e"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/scores.json",
+    "sha256": "f78ad9f592e6581d6bb9589e873c37c5e63982721d173003a8ec02b224334651"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/screens/01b1d88bfdaae8e5.webp",
+    "sha256": "a021b36e4ee3c8f8b4fb6c0cf302b5d25dcf2adafb15f2ac41be15246816922b"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/screens/1e21215e1d950b8a.webp",
+    "sha256": "c5a56862c1a866ef1c5cf89237c24dd4e1373936bcdf28612b3efb83c82539c7"
+  },
+  {
+    "path": "runs/oss-audit-page-pant4655-signed-out-mobile-20261231T015907Z/suggestions.json",
+    "sha256": "2a4c416485f7e8404ad8ae2d86c7c0bae629853ac1d3254dfbae86e31d9ba56a"
+  }
+]
