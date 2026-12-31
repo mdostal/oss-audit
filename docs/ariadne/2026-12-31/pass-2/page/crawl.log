@@ -19,8 +19,8 @@ explore 01b1d88bfdaae8e5 d0 / (1 states, 1 queued, 2s, wall 2s, paused 0s)
   refused: 0 this session (requests, sockets, frames; by why, method, host and path):
 suggest: 0 suggestions (0 new this session); suggester 0.2 ms: rules 0.2 ms, betweenness 0 passes 0.0 ms
   captures: 1 state: 0 without an image, 0 with a viewport-height image only; 0 page timeouts; paused 0 s this session
-done: complete; 1 states, 7 edges -> /Users/dostal/multica_workspaces_dragon/pantheon-5b09125b12b4/pant-4655-e61b980de446/workdir/oss-audit/docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-390x844-20261231T030226Z
-graph: /Users/dostal/multica_workspaces_dragon/pantheon-5b09125b12b4/pant-4655-e61b980de446/workdir/oss-audit/docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-390x844-20261231T030226Z/graph.json, /Users/dostal/multica_workspaces_dragon/pantheon-5b09125b12b4/pant-4655-e61b980de446/workdir/oss-audit/docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-390x844-20261231T030226Z/graph.sqlite (complete)
+done: complete; 1 states, 7 edges -> docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-390x844-20261231T030226Z
+graph: docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-390x844-20261231T030226Z/graph.json, docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-390x844-20261231T030226Z/graph.sqlite (complete)
 snapshot oss-audit-page-isolated-local-1280x900-20261231T030229Z
 robots http://127.0.0.1:43905: robots.txt answered 404: allow all
   + state 824968b32fd503a2 d0 / (44 controls)
@@ -41,7 +41,7 @@ explore 824968b32fd503a2 d0 / (1 states, 1 queued, 2s, wall 2s, paused 0s)
   refused: 0 this session (requests, sockets, frames; by why, method, host and path):
 suggest: 0 suggestions (0 new this session); suggester 0.1 ms: rules 0.1 ms, betweenness 0 passes 0.0 ms
   captures: 1 state: 0 without an image, 0 with a viewport-height image only; 0 page timeouts; paused 0 s this session
-done: complete; 1 states, 8 edges -> /Users/dostal/multica_workspaces_dragon/pantheon-5b09125b12b4/pant-4655-e61b980de446/workdir/oss-audit/docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-1280x900-20261231T030229Z
-graph: /Users/dostal/multica_workspaces_dragon/pantheon-5b09125b12b4/pant-4655-e61b980de446/workdir/oss-audit/docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-1280x900-20261231T030229Z/graph.json, /Users/dostal/multica_workspaces_dragon/pantheon-5b09125b12b4/pant-4655-e61b980de446/workdir/oss-audit/docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-1280x900-20261231T030229Z/graph.sqlite (complete)
-crawl set oss-audit-page-isolated-local-set-20261231T030226Z: complete (390x844 complete, 1280x900 complete) -> /Users/dostal/multica_workspaces_dragon/pantheon-5b09125b12b4/pant-4655-e61b980de446/workdir/oss-audit/docs/ariadne/2026-12-31/pass-2/page/runs/sets/oss-audit-page-isolated-local-set-20261231T030226Z/set.json
+done: complete; 1 states, 8 edges -> docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-1280x900-20261231T030229Z
+graph: docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-1280x900-20261231T030229Z/graph.json, docs/ariadne/2026-12-31/pass-2/page/runs/oss-audit-page-isolated-local-1280x900-20261231T030229Z/graph.sqlite (complete)
+crawl set oss-audit-page-isolated-local-set-20261231T030226Z: complete (390x844 complete, 1280x900 complete) -> docs/ariadne/2026-12-31/pass-2/page/runs/sets/oss-audit-page-isolated-local-set-20261231T030226Z/set.json
 set: oss-audit-page-isolated-local-set-20261231T030226Z (complete)

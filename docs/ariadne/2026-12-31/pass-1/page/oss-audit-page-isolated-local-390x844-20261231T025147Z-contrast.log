@@ -4,5 +4,5 @@ robots http://127.0.0.1:43905: robots.txt answered 404: allow all
 theme dark: 1 states
 robots http://127.0.0.1:43905: robots.txt answered 404: allow all
   dark 01b1d88bfdaae8e5 /: ok 0 failing, 0 to review
-contrast: /Users/dostal/multica_workspaces_dragon/pantheon-5b09125b12b4/pant-4655-e61b980de446/workdir/oss-audit/docs/ariadne/2026-12-31/pass-1/page/runs/oss-audit-page-isolated-local-390x844-20261231T025147Z/contrast.json (complete; states skipped: none; requests blocked: 0)
+contrast: docs/ariadne/2026-12-31/pass-1/page/runs/oss-audit-page-isolated-local-390x844-20261231T025147Z/contrast.json (complete; states skipped: none; requests blocked: 0)
 contrast: light: 0 failing elements on 1 of 1 states; dark: 0 failing elements on 1 of 1 states

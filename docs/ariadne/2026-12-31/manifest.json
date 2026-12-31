@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "path": "README.md",
-      "sha256": "b3aeac8fb3a9082192b09ae3110aaa85fe7f1b1e74423d99e49dd1bc8b692f39"
+      "sha256": "6ae90c41b1e8a04b59dabb13157128f8a634b2085144d327ed8f04fada23ab6d"
     },
     {
       "path": "interactions/page/1280-dark.png",
@@ -66,19 +66,19 @@
     },
     {
       "path": "pass-1/page/config.json",
-      "sha256": "e5c0747e0cec3719dc0a582f57b98fa3047b0180da87e2e988bfab4b75b3142f"
+      "sha256": "65e30a86973ad3e45f48b4153d8a6ee6962e26cef4e2ffc3ed4982f44bdf396f"
     },
     {
       "path": "pass-1/page/crawl.log",
-      "sha256": "c5040dbf2c6f8ba30ec020204371a3346000c2baf0848a256539c2003196e04d"
+      "sha256": "7e2380f8695040fa9aac2d65d256bd961f8e72bbe847fa0e9f68368a5617a2aa"
     },
     {
       "path": "pass-1/page/oss-audit-page-isolated-local-1280x900-20261231T025150Z-check.log",
-      "sha256": "f3bdca5b3a02fea08557c0bf750f8e69910186d8428bfa925f98575805c570a3"
+      "sha256": "9cac7b1c75c539837cc6f349a2b5588d9cbf1892bea9af72e4602f6a8f048de4"
     },
     {
       "path": "pass-1/page/oss-audit-page-isolated-local-1280x900-20261231T025150Z-contrast.log",
-      "sha256": "183c01bc98d0704d3b71afa5f41aa2c17a848e65e4bb5f3d758ba996ffeb0b8c"
+      "sha256": "50a79c093e620cfa73dd1973127910812537612918acf19135580992e780487c"
     },
     {
       "path": "pass-1/page/oss-audit-page-isolated-local-1280x900-20261231T025150Z-digest.log",
@@ -86,11 +86,11 @@
     },
     {
       "path": "pass-1/page/oss-audit-page-isolated-local-390x844-20261231T025147Z-check.log",
-      "sha256": "60d1311e9c483c0664141a30a5d74c7db6b06e72aba14ff80cd966a55c7f27e4"
+      "sha256": "868ef33f235a8dd2b97acbe571fd71c7925ac70f98744398f259d60336e9fb02"
     },
     {
       "path": "pass-1/page/oss-audit-page-isolated-local-390x844-20261231T025147Z-contrast.log",
-      "sha256": "cdbdbab0d8c8a3c48d4ab5c576b28b7b5c2762f724fa7ecf44a432ffba7c47b3"
+      "sha256": "23d10b1d864c662bba6ac618e4c0606456ff7b30cace58a07ab7a1a4e270c6bf"
     },
     {
       "path": "pass-1/page/oss-audit-page-isolated-local-390x844-20261231T025147Z-digest.log",
@@ -170,7 +170,7 @@
     },
     {
       "path": "pass-1/page/runs/sets/oss-audit-page-isolated-local-set-20261231T025147Z/set.json",
-      "sha256": "3b9fe9b4c80cf3ecd883ab870dc8065184ee6bf77d44c8d891a1abc724d7db55"
+      "sha256": "dc3e27884ad3f97553d8609c111f40232be08ba2c819d421e770b7ed25a9c867"
     },
     {
       "path": "pass-2/page/1280-dark-viewport.png",
@@ -214,19 +214,19 @@
     },
     {
       "path": "pass-2/page/config.json",
-      "sha256": "7b0df1e194a859ddf0efa2d1743cd92022872db0d006acaf70ac83e64f8f008c"
+      "sha256": "20eb2ad97028f706d37a2b1dd1de49a6035035535c9131578c2e66fb269a0dfe"
     },
     {
       "path": "pass-2/page/crawl.log",
-      "sha256": "fb31104d9fbe76125573614e1010754275a16bcbabfc97faa8696ecc37f36a8e"
+      "sha256": "4de2fd6226cc3c8134beee00060d3658338d71b23e9aeafe9e871bb0a66243b5"
     },
     {
       "path": "pass-2/page/oss-audit-page-isolated-local-1280x900-20261231T030229Z-check.log",
-      "sha256": "c383e120b8e50170eb1224d5cc1db59388ff8b5120442c37dfbd768bd8c46bcf"
+      "sha256": "ce30bf175e6c09a316154d7a1379dffb8483151fe13981f6c6440df425a7135f"
     },
     {
       "path": "pass-2/page/oss-audit-page-isolated-local-1280x900-20261231T030229Z-contrast.log",
-      "sha256": "27f92b9cc251d7e47ac3833a4369870505c86cd7ade56c4dea73a500e7c0f06a"
+      "sha256": "902d24ba92276f8c23258bd49f731de47498526075735303fccbea709957b129"
     },
     {
       "path": "pass-2/page/oss-audit-page-isolated-local-1280x900-20261231T030229Z-digest.log",
@@ -234,11 +234,11 @@
     },
     {
       "path": "pass-2/page/oss-audit-page-isolated-local-390x844-20261231T030226Z-check.log",
-      "sha256": "f2da93616d3f911d0b97f4d5104c9e77c7926f111bdcd82cd9b17265aee82009"
+      "sha256": "6b6d5a3fe18e12341f88cd3cf8871f168015c44c9457e3e50001bc33493ca0be"
     },
     {
       "path": "pass-2/page/oss-audit-page-isolated-local-390x844-20261231T030226Z-contrast.log",
-      "sha256": "fd49f6e96b8a546fae676cfaa4e26ff33dcaacb7ee5db5e83dbe3f7a8578c43f"
+      "sha256": "b02d0ca1c0fdd1e4c194b37efc4647c3590480844efda73c4786711a3f5fdbcc"
     },
     {
       "path": "pass-2/page/oss-audit-page-isolated-local-390x844-20261231T030226Z-digest.log",
@@ -318,7 +318,7 @@
     },
     {
       "path": "pass-2/page/runs/sets/oss-audit-page-isolated-local-set-20261231T030226Z/set.json",
-      "sha256": "0af280135ee322d0db4f9ad4a584e498a69089425a7af7259e54c4969114bef7"
+      "sha256": "f9090108bf196b63dcf9ee6dbe9289d271aa7efe25dfe682e653ade059462598"
     },
     {
       "path": "pass-3/page/1280-dark-viewport.png",
@@ -362,19 +362,19 @@
     },
     {
       "path": "pass-3/page/config.json",
-      "sha256": "9ac1726b47ac16ef27e0cffd595a2994097240098f7d87d8149a086b69377378"
+      "sha256": "27c87a974f3e8cf7e03dd776e8fd3ff5242319a9107baf7ae82b91c566a2d340"
     },
     {
       "path": "pass-3/page/crawl.log",
-      "sha256": "b4d42aea727cd1cd5e80a0e40ea76b7e730cbd8121127ee03d732afc6d4ca570"
+      "sha256": "6ad1987a76078a1f2e90901c167b4165d0a9e1f611b8520db5ea3e83cd07a6d4"
     },
     {
       "path": "pass-3/page/oss-audit-page-isolated-local-1280x900-20261231T031027Z-check.log",
-      "sha256": "705677780701a2a0494d4b0138e6bb29117abaf02dcfd3cb8029802366ea7c67"
+      "sha256": "4d81cd32c1fae5556d7f5d4d7a3bf84885895ad6cf2ab4dee4c7c45ebbdace9c"
     },
     {
       "path": "pass-3/page/oss-audit-page-isolated-local-1280x900-20261231T031027Z-contrast.log",
-      "sha256": "49691de35fa9ce1df12fa4cb83dcc9b7d390003109227bed699d0a9609ec4af0"
+      "sha256": "33fcf7b30078395f6ac00d4de709f75258ddef92d6be687f69ecbd7d52b48f91"
     },
     {
       "path": "pass-3/page/oss-audit-page-isolated-local-1280x900-20261231T031027Z-digest.log",
@@ -382,11 +382,11 @@
     },
     {
       "path": "pass-3/page/oss-audit-page-isolated-local-390x844-20261231T031023Z-check.log",
-      "sha256": "69e69f2539d64eb62ce7d150d29f5468097d89f905c901fbd794a33822b2b107"
+      "sha256": "63ee925cde9f472be7b540bbb2a557e4d151a23c2865fe8aa12475409c4ec5f0"
     },
     {
       "path": "pass-3/page/oss-audit-page-isolated-local-390x844-20261231T031023Z-contrast.log",
-      "sha256": "5fc2b5cdded6d5992ca84a2571cb9dc1e87d73c186fe9bcfef6e63f8e95478fd"
+      "sha256": "d5394febeddd43b3058311002ab2ba759822318262abf96626ecab4230efe0ff"
     },
     {
       "path": "pass-3/page/oss-audit-page-isolated-local-390x844-20261231T031023Z-digest.log",
@@ -466,7 +466,7 @@
     },
     {
       "path": "pass-3/page/runs/sets/oss-audit-page-isolated-local-set-20261231T031023Z/set.json",
-      "sha256": "12ed594d3c3a9885a4556628672d31b0af8a129824e9a83e33350cf602a71ea3"
+      "sha256": "152e08c4016adc244c4854d40b6ad4031ec1cf4111788a4c923cda675e2751df"
     },
     {
       "path": "polish-review.md",

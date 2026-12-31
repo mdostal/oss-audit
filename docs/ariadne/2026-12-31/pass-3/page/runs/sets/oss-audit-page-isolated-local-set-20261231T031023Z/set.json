@@ -4,7 +4,7 @@
   "target": "oss-audit-page",
   "role": "isolated-local",
   "mode": "bounded",
-  "configPath": "/Users/dostal/multica_workspaces_dragon/pantheon-5b09125b12b4/pant-4655-e61b980de446/workdir/oss-audit/docs/ariadne/2026-12-31/pass-3/page/config.json",
+  "configPath": "docs/ariadne/2026-12-31/pass-3/page/config.json",
   "configHash": "0d3043131142eec84167a074bffaeee6229d2484d5cd2da39c82347e214f1c92",
   "createdAt": "2026-12-31T03:10:23.577Z",
   "viewports": [
@@ -27,13 +27,13 @@
     {
       "viewportName": "390x844",
       "snapshotId": "oss-audit-page-isolated-local-390x844-20261231T031023Z",
-      "runDir": "/Users/dostal/multica_workspaces_dragon/pantheon-5b09125b12b4/pant-4655-e61b980de446/workdir/oss-audit/docs/ariadne/2026-12-31/pass-3/page/runs/oss-audit-page-isolated-local-390x844-20261231T031023Z",
+      "runDir": "docs/ariadne/2026-12-31/pass-3/page/runs/oss-audit-page-isolated-local-390x844-20261231T031023Z",
       "status": "complete"
     },
     {
       "viewportName": "1280x900",
       "snapshotId": "oss-audit-page-isolated-local-1280x900-20261231T031027Z",
-      "runDir": "/Users/dostal/multica_workspaces_dragon/pantheon-5b09125b12b4/pant-4655-e61b980de446/workdir/oss-audit/docs/ariadne/2026-12-31/pass-3/page/runs/oss-audit-page-isolated-local-1280x900-20261231T031027Z",
+      "runDir": "docs/ariadne/2026-12-31/pass-3/page/runs/oss-audit-page-isolated-local-1280x900-20261231T031027Z",
       "status": "complete"
     }
   ],
