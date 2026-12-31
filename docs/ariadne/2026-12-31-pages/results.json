@@ -1,0 +1,1988 @@
+{
+ "kind": "ariadne-pages",
+ "version": 1,
+ "repo": "oss-audit",
+ "measuredAt": "2026-12-31T19:04:58.269Z",
+ "commit": "216c3491a53e318fe6c8a7d31abed1264e72584d",
+ "dirty": false,
+ "ok": true,
+ "partial": null,
+ "widths": [
+  390,
+  1280
+ ],
+ "schemes": [
+  "light",
+  "dark"
+ ],
+ "pages": [
+  "site/",
+  "site/404.html",
+  "site/quickstart.html",
+  "site/report.html"
+ ],
+ "leftOut": [],
+ "contrast": {
+  "checked": 2458,
+  "failures": 0,
+  "undecided": 2,
+  "undecidedPass": 2,
+  "undecidedFail": 0,
+  "undecidedOpen": 0
+ },
+ "motion": {
+  "onLoad": 9,
+  "onScroll": 23,
+  "onClick": 0,
+  "longestTransitionMs": 420,
+  "longestAnimationMs": 1390,
+  "endlessLoops": 0,
+  "reducedMoving": 0,
+  "reducedEndless": 0
+ },
+ "oneTheme": [],
+ "findings": [],
+ "rows": [
+  {
+   "site": "site",
+   "page": "/",
+   "path": "",
+   "width": 390,
+   "scheme": "light",
+   "motionPreference": "no-preference",
+   "overflow": 0,
+   "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [
+     {
+      "phase": "load",
+      "kind": "animation",
+      "name": "flow-in",
+      "duration": 420,
+      "delay": 0,
+      "end": 1260,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform",
+       "opacity"
+      ],
+      "on": "div.flow-col",
+      "count": 7
+     },
+     {
+      "phase": "load",
+      "kind": "animation",
+      "name": "stamp",
+      "duration": 420,
+      "delay": 970,
+      "end": 1390,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform",
+       "opacity"
+      ],
+      "on": "span.verdict.nogo",
+      "count": 1
+     },
+     {
+      "phase": "load",
+      "kind": "animation",
+      "name": "ln-in",
+      "duration": 220,
+      "delay": 0,
+      "end": 985,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform",
+       "opacity"
+      ],
+      "on": "span.ln",
+      "count": 10
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "opacity",
+      "duration": 420,
+      "delay": 0,
+      "end": 770,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "opacity"
+      ],
+      "on": "div.section-head",
+      "count": 17
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "transform",
+      "duration": 420,
+      "delay": 0,
+      "end": 770,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform"
+      ],
+      "on": "div.section-head",
+      "count": 17
+     },
+     {
+      "phase": "scroll",
+      "kind": "animation",
+      "name": "stamp",
+      "duration": 420,
+      "delay": 970,
+      "end": 1390,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform",
+       "opacity"
+      ],
+      "on": "span.verdict.nogo",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "animation",
+      "name": "ln-in",
+      "duration": 220,
+      "delay": 0,
+      "end": 985,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform",
+       "opacity"
+      ],
+      "on": "span.ln",
+      "count": 10
+     },
+     {
+      "phase": "scroll",
+      "kind": "animation",
+      "name": "draw",
+      "duration": 420,
+      "delay": 300,
+      "end": 1280,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "stroke-dashoffset"
+      ],
+      "on": "path",
+      "count": 3
+     }
+    ],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": {
+      "ms": 420,
+      "property": "opacity",
+      "on": "div.section-head"
+     },
+     "moving": {
+      "ms": 420,
+      "property": "transform",
+      "on": "div.section-head"
+     },
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": null
+  },
+  {
+   "site": "site",
+   "page": "/",
+   "path": "",
+   "width": 390,
+   "scheme": "light",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0.001,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 1,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 190
+   }
+  },
+  {
+   "site": "site",
+   "page": "/",
+   "path": "",
+   "width": 390,
+   "scheme": "dark",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0.001,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(14, 21, 20) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 1,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 190
+   }
+  },
+  {
+   "site": "site",
+   "page": "/",
+   "path": "",
+   "width": 1280,
+   "scheme": "light",
+   "motionPreference": "no-preference",
+   "overflow": 0,
+   "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [
+     {
+      "phase": "load",
+      "kind": "animation",
+      "name": "flow-in",
+      "duration": 420,
+      "delay": 0,
+      "end": 420,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform",
+       "opacity"
+      ],
+      "on": "div.flow-col",
+      "count": 7
+     },
+     {
+      "phase": "load",
+      "kind": "transition",
+      "name": "opacity",
+      "duration": 420,
+      "delay": 0,
+      "end": 770,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "opacity"
+      ],
+      "on": "div.section-head.pre",
+      "count": 17
+     },
+     {
+      "phase": "load",
+      "kind": "transition",
+      "name": "transform",
+      "duration": 420,
+      "delay": 0,
+      "end": 770,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform"
+      ],
+      "on": "div.section-head.pre",
+      "count": 17
+     },
+     {
+      "phase": "load",
+      "kind": "animation",
+      "name": "stamp",
+      "duration": 420,
+      "delay": 970,
+      "end": 1390,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform",
+       "opacity"
+      ],
+      "on": "span.verdict.nogo",
+      "count": 1
+     },
+     {
+      "phase": "load",
+      "kind": "animation",
+      "name": "ln-in",
+      "duration": 220,
+      "delay": 0,
+      "end": 985,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform",
+       "opacity"
+      ],
+      "on": "span.ln",
+      "count": 10
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "opacity",
+      "duration": 420,
+      "delay": 0,
+      "end": 770,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "opacity"
+      ],
+      "on": "div.section-head",
+      "count": 17
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "transform",
+      "duration": 420,
+      "delay": 0,
+      "end": 770,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform"
+      ],
+      "on": "div.section-head",
+      "count": 17
+     },
+     {
+      "phase": "scroll",
+      "kind": "animation",
+      "name": "stamp",
+      "duration": 420,
+      "delay": 970,
+      "end": 1390,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform",
+       "opacity"
+      ],
+      "on": "span.verdict.nogo",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "animation",
+      "name": "ln-in",
+      "duration": 220,
+      "delay": 0,
+      "end": 985,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform",
+       "opacity"
+      ],
+      "on": "span.ln",
+      "count": 10
+     },
+     {
+      "phase": "scroll",
+      "kind": "animation",
+      "name": "draw",
+      "duration": 420,
+      "delay": 300,
+      "end": 1280,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "stroke-dashoffset"
+      ],
+      "on": "path",
+      "count": 3
+     }
+    ],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0.001,
+    "declared": {
+     "longest": {
+      "ms": 420,
+      "property": "opacity",
+      "on": "div.section-head"
+     },
+     "moving": {
+      "ms": 420,
+      "property": "transform",
+      "on": "div.section-head"
+     },
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": null
+  },
+  {
+   "site": "site",
+   "page": "/",
+   "path": "",
+   "width": 1280,
+   "scheme": "light",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0.001,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 200
+   }
+  },
+  {
+   "site": "site",
+   "page": "/",
+   "path": "",
+   "width": 1280,
+   "scheme": "dark",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "oss-audit: a GO / NO-GO audit for any repo, before you make it public",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0.001,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(14, 21, 20) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 200
+   }
+  },
+  {
+   "site": "site",
+   "page": "404.html",
+   "path": "404.html",
+   "width": 390,
+   "scheme": "light",
+   "motionPreference": "no-preference",
+   "overflow": 0,
+   "title": "Page not found · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [
+     {
+      "phase": "load",
+      "kind": "transition",
+      "name": "opacity",
+      "duration": 420,
+      "delay": 140,
+      "end": 630,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "opacity"
+      ],
+      "on": "div.pre",
+      "count": 2
+     },
+     {
+      "phase": "load",
+      "kind": "transition",
+      "name": "transform",
+      "duration": 420,
+      "delay": 140,
+      "end": 630,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform"
+      ],
+      "on": "div.pre",
+      "count": 2
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "opacity",
+      "duration": 420,
+      "delay": 140,
+      "end": 630,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "opacity"
+      ],
+      "on": "div",
+      "count": 2
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "transform",
+      "duration": 420,
+      "delay": 140,
+      "end": 630,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform"
+      ],
+      "on": "div",
+      "count": 2
+     }
+    ],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": {
+      "ms": 420,
+      "property": "opacity",
+      "on": "div.section-head"
+     },
+     "moving": {
+      "ms": 420,
+      "property": "transform",
+      "on": "div.section-head"
+     },
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": null
+  },
+  {
+   "site": "site",
+   "page": "404.html",
+   "path": "404.html",
+   "width": 390,
+   "scheme": "light",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Page not found · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 20
+   }
+  },
+  {
+   "site": "site",
+   "page": "404.html",
+   "path": "404.html",
+   "width": 390,
+   "scheme": "dark",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Page not found · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(14, 21, 20) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 20
+   }
+  },
+  {
+   "site": "site",
+   "page": "404.html",
+   "path": "404.html",
+   "width": 1280,
+   "scheme": "light",
+   "motionPreference": "no-preference",
+   "overflow": 0,
+   "title": "Page not found · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0.001,
+    "declared": {
+     "longest": {
+      "ms": 420,
+      "property": "opacity",
+      "on": "div.section-head"
+     },
+     "moving": {
+      "ms": 420,
+      "property": "transform",
+      "on": "div.section-head"
+     },
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": null
+  },
+  {
+   "site": "site",
+   "page": "404.html",
+   "path": "404.html",
+   "width": 1280,
+   "scheme": "light",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Page not found · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0.001,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 24
+   }
+  },
+  {
+   "site": "site",
+   "page": "404.html",
+   "path": "404.html",
+   "width": 1280,
+   "scheme": "dark",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Page not found · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0.001,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(14, 21, 20) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 24
+   }
+  },
+  {
+   "site": "site",
+   "page": "quickstart.html",
+   "path": "quickstart.html",
+   "width": 390,
+   "scheme": "light",
+   "motionPreference": "no-preference",
+   "overflow": 0,
+   "title": "Quickstart · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "opacity",
+      "duration": 420,
+      "delay": 350,
+      "end": 770,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "opacity"
+      ],
+      "on": "div.callout",
+      "count": 5
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "transform",
+      "duration": 420,
+      "delay": 350,
+      "end": 770,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform"
+      ],
+      "on": "div.callout",
+      "count": 5
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "background-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "background-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-bottom-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-bottom-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-left-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-left-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-right-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-right-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-top-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-top-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "color"
+      ],
+      "on": "a",
+      "count": 1
+     }
+    ],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": {
+      "ms": 420,
+      "property": "opacity",
+      "on": "div.callout"
+     },
+     "moving": {
+      "ms": 420,
+      "property": "transform",
+      "on": "div.callout"
+     },
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": null
+  },
+  {
+   "site": "site",
+   "page": "quickstart.html",
+   "path": "quickstart.html",
+   "width": 390,
+   "scheme": "light",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Quickstart · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 119
+   }
+  },
+  {
+   "site": "site",
+   "page": "quickstart.html",
+   "path": "quickstart.html",
+   "width": 390,
+   "scheme": "dark",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Quickstart · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(14, 21, 20) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 119
+   }
+  },
+  {
+   "site": "site",
+   "page": "quickstart.html",
+   "path": "quickstart.html",
+   "width": 1280,
+   "scheme": "light",
+   "motionPreference": "no-preference",
+   "overflow": 0,
+   "title": "Quickstart · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "background-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "background-color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-bottom-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-bottom-color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-left-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-left-color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-right-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-right-color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-top-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-top-color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "background-color",
+      "duration": 118,
+      "delay": 0,
+      "end": 118,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "background-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-bottom-color",
+      "duration": 118,
+      "delay": 0,
+      "end": 118,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-bottom-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-left-color",
+      "duration": 118,
+      "delay": 0,
+      "end": 118,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-left-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-right-color",
+      "duration": 118,
+      "delay": 0,
+      "end": 118,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-right-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-top-color",
+      "duration": 118,
+      "delay": 0,
+      "end": 118,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-top-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "color",
+      "duration": 118,
+      "delay": 0,
+      "end": 118,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "opacity",
+      "duration": 420,
+      "delay": 350,
+      "end": 770,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "opacity"
+      ],
+      "on": "div.callout",
+      "count": 5
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "transform",
+      "duration": 420,
+      "delay": 350,
+      "end": 770,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform"
+      ],
+      "on": "div.callout",
+      "count": 5
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "background-color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "background-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-bottom-color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-bottom-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-left-color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-left-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-right-color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-right-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-top-color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-top-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "color"
+      ],
+      "on": "a",
+      "count": 1
+     }
+    ],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": {
+      "ms": 420,
+      "property": "opacity",
+      "on": "div.callout"
+     },
+     "moving": {
+      "ms": 420,
+      "property": "transform",
+      "on": "div.callout"
+     },
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": null
+  },
+  {
+   "site": "site",
+   "page": "quickstart.html",
+   "path": "quickstart.html",
+   "width": 1280,
+   "scheme": "light",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Quickstart · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 127
+   }
+  },
+  {
+   "site": "site",
+   "page": "quickstart.html",
+   "path": "quickstart.html",
+   "width": 1280,
+   "scheme": "dark",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Quickstart · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(14, 21, 20) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 127
+   }
+  },
+  {
+   "site": "site",
+   "page": "report.html",
+   "path": "report.html",
+   "width": 390,
+   "scheme": "light",
+   "motionPreference": "no-preference",
+   "overflow": 0,
+   "title": "Report reference · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [
+     {
+      "phase": "load",
+      "kind": "transition",
+      "name": "opacity",
+      "duration": 420,
+      "delay": 0,
+      "end": 630,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "opacity"
+      ],
+      "on": "div.foot-brand.pre",
+      "count": 4
+     },
+     {
+      "phase": "load",
+      "kind": "transition",
+      "name": "transform",
+      "duration": 420,
+      "delay": 0,
+      "end": 630,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform"
+      ],
+      "on": "div.foot-brand.pre",
+      "count": 4
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "background-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "background-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-bottom-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-bottom-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-left-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-left-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-right-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-right-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-top-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-top-color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "color"
+      ],
+      "on": "a",
+      "count": 1
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "opacity",
+      "duration": 420,
+      "delay": 0,
+      "end": 630,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "opacity"
+      ],
+      "on": "div.foot-brand",
+      "count": 4
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "transform",
+      "duration": 420,
+      "delay": 0,
+      "end": 630,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform"
+      ],
+      "on": "div.foot-brand",
+      "count": 4
+     }
+    ],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": {
+      "ms": 420,
+      "property": "opacity",
+      "on": "div.foot-brand"
+     },
+     "moving": {
+      "ms": 420,
+      "property": "transform",
+      "on": "div.foot-brand"
+     },
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": null
+  },
+  {
+   "site": "site",
+   "page": "report.html",
+   "path": "report.html",
+   "width": 390,
+   "scheme": "light",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Report reference · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 268
+   }
+  },
+  {
+   "site": "site",
+   "page": "report.html",
+   "path": "report.html",
+   "width": 390,
+   "scheme": "dark",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Report reference · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(14, 21, 20) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 268
+   }
+  },
+  {
+   "site": "site",
+   "page": "report.html",
+   "path": "report.html",
+   "width": 1280,
+   "scheme": "light",
+   "motionPreference": "no-preference",
+   "overflow": 0,
+   "title": "Report reference · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [
+     {
+      "phase": "load",
+      "kind": "transition",
+      "name": "opacity",
+      "duration": 420,
+      "delay": 0,
+      "end": 630,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "opacity"
+      ],
+      "on": "div.foot-brand.pre",
+      "count": 4
+     },
+     {
+      "phase": "load",
+      "kind": "transition",
+      "name": "transform",
+      "duration": 420,
+      "delay": 0,
+      "end": 630,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform"
+      ],
+      "on": "div.foot-brand.pre",
+      "count": 4
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "background-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "background-color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-bottom-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-bottom-color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-left-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-left-color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-right-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-right-color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-top-color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-top-color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "color",
+      "duration": 120,
+      "delay": 0,
+      "end": 120,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "color"
+      ],
+      "on": "a",
+      "count": 3
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "background-color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "background-color"
+      ],
+      "on": "a",
+      "count": 2
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-bottom-color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-bottom-color"
+      ],
+      "on": "a",
+      "count": 2
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-left-color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-left-color"
+      ],
+      "on": "a",
+      "count": 2
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-right-color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-right-color"
+      ],
+      "on": "a",
+      "count": 2
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "border-top-color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "border-top-color"
+      ],
+      "on": "a",
+      "count": 2
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "color",
+      "duration": 115,
+      "delay": 0,
+      "end": 115,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "color"
+      ],
+      "on": "a",
+      "count": 2
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "opacity",
+      "duration": 420,
+      "delay": 0,
+      "end": 630,
+      "endless": false,
+      "moves": false,
+      "props": [
+       "opacity"
+      ],
+      "on": "div.foot-brand",
+      "count": 4
+     },
+     {
+      "phase": "scroll",
+      "kind": "transition",
+      "name": "transform",
+      "duration": 420,
+      "delay": 0,
+      "end": 630,
+      "endless": false,
+      "moves": true,
+      "props": [
+       "transform"
+      ],
+      "on": "div.foot-brand",
+      "count": 4
+     }
+    ],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": {
+      "ms": 420,
+      "property": "opacity",
+      "on": "div.foot-brand"
+     },
+     "moving": {
+      "ms": 420,
+      "property": "transform",
+      "on": "div.foot-brand"
+     },
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": null
+  },
+  {
+   "site": "site",
+   "page": "report.html",
+   "path": "report.html",
+   "width": 1280,
+   "scheme": "light",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Report reference · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(246, 245, 240) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 281
+   }
+  },
+  {
+   "site": "site",
+   "page": "report.html",
+   "path": "report.html",
+   "width": 1280,
+   "scheme": "dark",
+   "motionPreference": "reduce",
+   "overflow": 0,
+   "title": "Report reference · oss-audit",
+   "errors": [],
+   "loadError": null,
+   "motion": {
+    "seen": [],
+    "frames": 0,
+    "styleWrites": 0,
+    "canvas": false,
+    "layoutShift": 0.001,
+    "declared": {
+     "longest": null,
+     "moving": null,
+     "smoothScroll": false,
+     "background": "rgb(14, 21, 20) / rgba(0, 0, 0, 0)"
+    }
+   },
+   "contrast": {
+    "failures": [],
+    "undecidedPass": 0,
+    "undecidedFail": [],
+    "undecidedOpen": [],
+    "checked": 281
+   }
+  }
+ ]
+}
