@@ -36,8 +36,8 @@ build_report() {
       readiness: $readiness[0],
       go_no_go: (
         if (any([$secrets[0], $hardcoded[0], $env[0], $readiness[0]][];
-          type != "object" or (.blocker | type) != "boolean")
-          or $secrets[0].tool_available != true or $secrets[0].error != null)
+          type != "object" or (.blocker | type) != "boolean" or .error != null)
+          or $secrets[0].tool_available != true)
         then "INCOMPLETE"
         elif ($secrets[0].blocker or $hardcoded[0].blocker or $env[0].blocker or $readiness[0].blocker)
         then "NO-GO"
@@ -58,7 +58,7 @@ print_summary() {
     "Scanned: \(.scanned_at)",
     "",
     "Secrets:     \(if .secrets.tool_available and (.secrets.error == null) then "\(.secrets.real_count) real, \(.secrets.filtered_count) filtered" else "SKIPPED (\(.secrets.error // "gitleaks unavailable"))" end)",
-    "Hardcoded:   \(.hardcoded.count) finding(s), \(.hardcoded.warning_count) warning(s)",
+    "Hardcoded:   \(if .hardcoded.error == null then "\(.hardcoded.count) finding(s), \(.hardcoded.warning_count) warning(s)" else "FAILED (\(.hardcoded.error))" end)",
     "Env hygiene: \(.env_hygiene.committed_secret_files | length) committed secret file(s), .env.example present=\(.env_hygiene.has_env_example)",
     "Readiness:   LICENSE=\(.readiness.license_present) README=\(.readiness.readme_present) (non-empty=\(.readiness.readme_non_empty)) proprietary_refs=\(.readiness.proprietary_refs | length)",
     "",

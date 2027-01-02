@@ -51,6 +51,37 @@ printf '%s\n' 'not JSON' > "$WORK/invalid.json"
 status=0
 PATH="$WORK/tools" "$BIN" "$WORK/clean" --baseline "$WORK/invalid.json" --quiet > "$WORK/invalid-output" 2>/dev/null || status=$?
 [[ $status == 2 && ! -s "$WORK/invalid-output" ]]
+# Non-UTF-8 matching lines must still block, alongside valid UTF-8 findings elsewhere.
+"$ROOT/tests/demo-repo.sh" clean "$WORK/enc"
+mkdir -p "$WORK/enc/src"
+printf 'path = "/Users/alice/caf\xe9/secret"\n' > "$WORK/enc/src/conf.py"
+printf '%s\n' 'x="/Users/bob/private/key"' > "$WORK/enc/src/other.py"
+PATH="$WORK/tools" check NO-GO "$WORK/enc"
+jq -e '.hardcoded.count == 2 and .hardcoded.error == null' "$WORK/report.json" >/dev/null
+rm "$WORK/enc/src/conf.py" "$WORK/enc/src/other.py"
+printf '# se\xf1or host 192.168.7.7\n' > "$WORK/enc/src/net.py"
+PATH="$WORK/tools" check NO-GO "$WORK/enc"
+jq -e '.hardcoded.count == 1' "$WORK/report.json" >/dev/null
+rm "$WORK/enc/src/net.py"
+# Build/config files named *.txt or *.html are not documentation.
+printf '%s\n' 'set(SDK /Users/alice/sdk)' > "$WORK/enc/CMakeLists.txt"
+PATH="$WORK/tools" check NO-GO "$WORK/enc"
+printf '%s\n' '-e /home/alice/src/pkg' > "$WORK/enc/requirements.txt"
+printf '%s\n' '<script src="/Users/alice/app.js"></script>' > "$WORK/enc/src/index.html"
+PATH="$WORK/tools" check NO-GO "$WORK/enc"
+jq -e '.hardcoded.count == 3' "$WORK/report.json" >/dev/null
+rm "$WORK/enc/CMakeLists.txt" "$WORK/enc/requirements.txt" "$WORK/enc/src/index.html"
+PATH="$WORK/tools" check GO "$WORK/enc"
+# A failed or unparseable hardcoded scan is incomplete, never GO.
+mv "$WORK/tools/rg" "$WORK/tools/rg.real"
+for body in 'exit 2' 'echo "{not json"; exit 0'; do
+  printf '#!/usr/bin/env bash\n%s\n' "$body" > "$WORK/tools/rg"
+  chmod +x "$WORK/tools/rg"
+  PATH="$WORK/tools" check INCOMPLETE "$WORK/enc"
+  jq -e '.hardcoded.error != null' "$WORK/report.json" >/dev/null
+done
+rm "$WORK/tools/rg"
+mv "$WORK/tools/rg.real" "$WORK/tools/rg"
 # Runtime failure and malformed/absent scanner output are incomplete too.
 # shellcheck disable=SC2016 # These are scripts executed by the stub, not this shell.
 for body in 'exit 2' 'exit 0' 'while [[ $# -gt 0 ]]; do if [[ "$1" == --report-path ]]; then echo invalid > "$2"; exit 0; fi; shift; done'; do
