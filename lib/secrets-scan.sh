@@ -45,8 +45,11 @@ run_secrets_scan() {
     return 0
   fi
 
-  if [[ ! -s "$raw_report" ]]; then
-    jq -n '{tool_available: true, findings: [], real_count: 0, filtered_count: 0, blocker: false}'
+  if ! jq -e 'type == "array" and all(.[];
+      (.File | type == "string") and (.StartLine | type == "number") and
+      (.RuleID | type == "string") and (.Secret | type == "string"))' "$raw_report" >/dev/null 2>&1; then
+    jq -n '{tool_available: true, findings: [], real_count: 0, filtered_count: 0,
+      blocker: false, error: "gitleaks did not produce a valid report"}'
     return 0
   fi
 

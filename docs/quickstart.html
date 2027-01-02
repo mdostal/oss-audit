@@ -109,7 +109,7 @@
     </div>
 
     <h2 id="ci">4. Use it as a gate</h2>
-    <p>The exit code is the contract: <code>0</code> means GO, <code>1</code> means NO-GO, and <code>2</code> means you called it wrong (missing path, not a git repo). Any CI system that can run bash, with the four tools above installed, can gate on it.</p>
+    <p>The exit code is the contract: <code>0</code> means GO, <code>1</code> means NO-GO or INCOMPLETE, and <code>2</code> means you called it wrong (missing path, not a git repo). Any CI system that can run bash, with the four tools above installed, can gate on it.</p>
     <div class="code"><pre><span class="p">$</span> bin/oss-audit . --quiet --json-out audit.json || { echo "NO-GO: see audit.json"; exit 1; }</pre></div>
     <div class="callout">
       <p><strong>Fetch the full history in CI.</strong> The secrets check reads every commit. A shallow clone hides old commits from gitleaks, so a key committed last year can pass unseen.</p>
@@ -149,7 +149,7 @@ NO-GO   ~/code/paperlane</span></pre></div>
 
     <h2 id="trouble">Troubleshooting</h2>
     <ul>
-      <li><strong>The Secrets line says SKIPPED.</strong> gitleaks was not found on <code>PATH</code>. The other three checks still ran, and a skipped secrets check does not block, so a GO without gitleaks is not a full GO. Install it and re-run.</li>
+      <li><strong>The Secrets line says SKIPPED.</strong> gitleaks was not found on <code>PATH</code>. The other three checks still ran, and the verdict is INCOMPLETE (exit 1). Scanner failures also return INCOMPLETE. Install it and re-run.</li>
       <li><strong>"is not a git repository (no .git dir)".</strong> oss-audit looks for a <code>.git</code> directory. A linked worktree or submodule has a <code>.git</code> file instead; audit the main clone.</li>
       <li><strong>A finding in documentation you wrote on purpose.</strong> Add <code>oss-audit:ignore</code> in a comment on that line. It drops hardcoded-path and proprietary-reference findings for that line. See the <a href="report.html#config">configuration section</a>.</li>
       <li><strong>A real key was filtered as a test fixture.</strong> Fixtures are matched by path and by words like <code>TEST_</code> and <code>EXAMPLE</code>. Read the <code>test-fixture</code> findings in the JSON before you trust a GO.</li>

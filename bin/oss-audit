@@ -2,7 +2,7 @@
 # oss-audit - unified OSS pre-publish audit scanner.
 #
 # Usage:
-#   oss-audit <repo-path> [--json-out <path>] [--quiet]
+#   oss-audit <repo-path> [--json-out <path>] [--quiet] [--baseline <path>]
 #
 # Runs four sub-scanners (secrets, hardcoded paths/IPs, env hygiene, OSS readiness)
 # against the given repo and prints a structured JSON report plus a human summary.
@@ -22,9 +22,9 @@ source "$OSS_AUDIT_ROOT/lib/report-json.sh"
 
 usage() {
   cat <<'EOF'
-Usage: oss-audit <repo-path> [--json-out <path>] [--quiet]
+Usage: oss-audit <repo-path> [--json-out <path>] [--quiet] [--baseline <path>]
 
-Scans <repo-path> across four dimensions and reports GO/NO-GO for OSS publication:
+Scans <repo-path> across four dimensions and reports GO/NO-GO/INCOMPLETE for OSS publication:
   1. secrets       - gitleaks over full git history, test-fixtures filtered out
   2. hardcoded     - local paths / internal hostnames / internal IPs
   3. env_hygiene   - committed .env/.credentials/.pem vs .env.example present
@@ -32,18 +32,27 @@ Scans <repo-path> across four dimensions and reports GO/NO-GO for OSS publicatio
 
 Options:
   --json-out <path>   Write the JSON report to <path> (default: stdout, after the summary)
+  --baseline <path>  Reviewed hardcoded findings (default: <repo>/.oss-audit-baseline.json)
   --quiet             Suppress the human-readable summary; only emit JSON
   -h, --help          Show this help
 EOF
 }
 
 main() {
-  local repo_path="" json_out="" quiet="false"
+  local repo_path="" json_out="" quiet="false" baseline_path=""
 
   while [[ $# -gt 0 ]]; do
     case "$1" in
       --json-out)
         json_out="${2:?--json-out requires a path}"
+        shift 2
+        ;;
+      --baseline)
+        if [[ $# -lt 2 || -z "$2" ]]; then
+          echo "error: --baseline requires a path" >&2
+          exit 2
+        fi
+        baseline_path="$2"
         shift 2
         ;;
       --quiet)
@@ -81,6 +90,24 @@ main() {
   fi
 
   repo_path="$(cd -- "$repo_path" && pwd)"
+  export OSS_AUDIT_BASELINE='{"version":1,"hardcoded":[]}'
+  if [[ -z "$baseline_path" && -e "$repo_path/.oss-audit-baseline.json" ]]; then
+    baseline_path="$repo_path/.oss-audit-baseline.json"
+  fi
+  if [[ -n "$baseline_path" ]]; then
+    if ! OSS_AUDIT_BASELINE="$(jq -sce '
+      select(length == 1) | .[0] |
+      select(.version == 1 and (.hardcoded | type == "array")) |
+      select(all(.hardcoded[];
+        (.file | type == "string" and length > 0) and
+        (.category | type == "string" and length > 0) and
+        (.match | type == "string" and length > 0) and
+        (.reason | type == "string" and test("\\S"))))
+    ' "$baseline_path")"; then
+      echo "error: invalid baseline: $baseline_path" >&2
+      exit 2
+    fi
+  fi
   local scanned_at
   scanned_at="$(TZ=UTC date "+%Y-%m-%dT%H:%M:%SZ")"
 

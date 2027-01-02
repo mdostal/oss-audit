@@ -98,7 +98,11 @@ echo "$clean_report" | jq .
 
 echo
 echo "=== assertions ==="
-assert_eq "dirty repo go_no_go" "NO-GO" "$(echo "$dirty_report" | jq -r '.go_no_go')"
+expected_dirty="NO-GO"; expected_clean="GO"
+if ! command -v gitleaks >/dev/null 2>&1; then
+  expected_dirty="INCOMPLETE"; expected_clean="INCOMPLETE"
+fi
+assert_eq "dirty repo go_no_go" "$expected_dirty" "$(echo "$dirty_report" | jq -r '.go_no_go')"
 assert_eq "dirty repo hardcoded findings >= 3" "true" "$(echo "$dirty_report" | jq '.hardcoded.count >= 3')"
 assert_eq "dirty repo has committed .env" "true" "$(echo "$dirty_report" | jq '.env_hygiene.has_committed_env')"
 assert_eq "dirty repo readiness blocker (no LICENSE/README)" "true" "$(echo "$dirty_report" | jq '.readiness.blocker')"
@@ -112,7 +116,7 @@ else
   echo "  skip - secrets assertions (gitleaks not available in this environment)"
 fi
 
-assert_eq "clean repo go_no_go" "GO" "$(echo "$clean_report" | jq -r '.go_no_go')"
+assert_eq "clean repo go_no_go" "$expected_clean" "$(echo "$clean_report" | jq -r '.go_no_go')"
 assert_eq "clean repo hardcoded findings" "0" "$(echo "$clean_report" | jq '.hardcoded.count')"
 assert_eq "clean repo has env.example" "true" "$(echo "$clean_report" | jq '.env_hygiene.has_env_example')"
 assert_eq "clean repo readiness ok" "false" "$(echo "$clean_report" | jq '.readiness.blocker')"

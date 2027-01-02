@@ -1,6 +1,6 @@
 # oss-audit
 
-**A GO / NO-GO audit for any git repo, before you make it public.** One command reads the full history and working tree for leaked secrets, hardcoded paths and hosts, committed env files and OSS-readiness gaps, then exits `0` (GO) or `1` (NO-GO) so CI can gate on it.
+**A GO / NO-GO audit for any git repo, before you make it public.** One command reads the full history and working tree for leaked secrets, hardcoded paths and hosts, committed env files and OSS-readiness gaps, then exits `0` (GO) or `1` (NO-GO or INCOMPLETE) so CI can gate on it.
 
 ![oss-audit scanning a fictional repo called paperlane: three real secrets, three hardcoded findings, a committed .env, verdict NO-GO](docs/assets/screenshot-nogo.png)
 
@@ -47,20 +47,20 @@ Requires `bash`, `jq`, `ripgrep` (`rg`), and `git`. Secrets scanning additionall
 requires [`gitleaks`](https://github.com/gitleaks/gitleaks) on `PATH` — install it
 however you prefer (e.g. `mise use -g gitleaks`, `brew install gitleaks`, or download
 a release binary). If `gitleaks` isn't found, the secrets dimension is skipped with
-`tool_available: false` and does not block the other three checks, so a GO without
-gitleaks is not a full GO.
+`tool_available: false` and does not block the other three checks, and the verdict is `INCOMPLETE` (exit `1`). Scanner failures and invalid
+gitleaks reports also produce `INCOMPLETE`, even when other checks find blockers.
 
 No build step — `bin/oss-audit` sources the `lib/*.sh` scanners directly.
 
 ## Usage
 
 ```sh
-bin/oss-audit <repo-path> [--json-out <path>] [--quiet]
+bin/oss-audit <repo-path> [--json-out <path>] [--quiet] [--baseline <path>]
 ```
 
 - Prints a human-readable summary to stderr (suppress with `--quiet`).
 - Prints the full JSON report to stdout, or writes it to `--json-out <path>`.
-- Exits `0` when the verdict is `GO`, `1` when it's `NO-GO`, and `2` on a usage error — safe to use as a CI gate.
+- Exits `0` when the verdict is `GO`, `1` when it's `NO-GO` or `INCOMPLETE`, and `2` on a usage error — safe to use as a CI gate.
 - `<repo-path>` must be a git repository with a `.git` directory (a linked worktree has a `.git` file instead).
 - In CI, fetch the full history (no shallow clone), or gitleaks cannot see old commits.
 
@@ -69,6 +69,31 @@ Example:
 ```sh
 bin/oss-audit ~/code/some-repo --json-out audit.json
 ```
+
+## Warnings and reviewed baselines
+
+Local home paths in `doc/`, `docs/`, `documentation/`, or Markdown, reStructuredText
+and AsciiDoc files are warnings. Text and HTML files outside those directories (for
+example `CMakeLists.txt`, `requirements.txt` or HTML templates) still block. Placeholder usernames (`user`, `username`,
+`name`, `yourname`, `your-user`, `example`) are also warnings; a real username on the
+same line still blocks outside documentation. Private hosts/IPs and secrets retain
+their existing checks. Findings stay visible with `warning_reason`; `hardcoded.count`
+counts blockers and `hardcoded.warning_count` counts warnings.
+
+For other reviewed hardcoded findings, add `.oss-audit-baseline.json` at the audited
+repo root, or pass `--baseline path/to/baseline.json`. Start with an empty baseline:
+
+```json
+{"version": 1, "hardcoded": []}
+```
+
+Each accepted entry must contain `file` (repo-relative), `category`, `match` (the exact
+full source line from the report), and a non-empty `reason`. Matches are literal,
+without globs; moving the line preserves approval, changing its content does not.
+Matching findings remain visible with `warning_reason: "baseline"` and
+`baseline_reason`. Review baseline changes like code changes. Baselines apply only to
+hardcoded findings, never secrets, env hygiene, readiness or missing scanners.
+Invalid or missing explicitly requested baselines exit `2` without a GO report.
 
 ## Report shape
 
@@ -102,7 +127,8 @@ bin/oss-audit ~/code/some-repo --json-out audit.json
 }
 ```
 
-`go_no_go` is `"NO-GO"` if any dimension's `blocker` is `true`, otherwise `"GO"`.
+`go_no_go` is `"INCOMPLETE"` when the secrets scan could not finish. Otherwise it is
+`"NO-GO"` if any dimension's `blocker` is `true`, or `"GO"` when none block.
 
 Secret values are never emitted verbatim — `secret_masked` keeps only the first/last
 4 characters. The raw gitleaks report is written to a temp file that's deleted before
@@ -117,6 +143,7 @@ Real, complete reports for the fictional demo repo are in
 ```sh
 tests/run-tests.sh
 tests/check-docs.sh
+tests/regression-verdicts.sh /path/to/click /path/to/slugify
 ```
 
 `run-tests.sh` builds a synthetic "dirty" repo (hardcoded paths, a committed `.env`, a real-looking

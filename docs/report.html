@@ -67,7 +67,7 @@
 
   <div class="prose">
     <h2 id="shape">Report shape</h2>
-    <p><code>go_no_go</code> is <code>"NO-GO"</code> when any dimension has <code>"blocker": true</code>, otherwise <code>"GO"</code>. This is the report for the clean <code>paperlane</code> sample (fictional):</p>
+    <p><code>go_no_go</code> is <code>"INCOMPLETE"</code> when the secrets scan is missing or fails, or when any dimension reports an <code>error</code>. Otherwise it is <code>"NO-GO"</code> when any dimension has <code>"blocker": true</code>, otherwise <code>"GO"</code>. This is the report for the clean <code>paperlane</code> sample (fictional):</p>
     <div class="code"><pre>{
   "repo": "~/code/paperlane",
   "scanned_at": "2026-12-18T15:50:27Z",
@@ -81,7 +81,8 @@
   "hardcoded": {
     "findings": [],
     "count": 0,
-    "blocker": false
+    "blocker": false,
+    "error": null
   },
   "env_hygiene": {
     "committed_secret_files": [],
@@ -108,16 +109,17 @@
           <tr><th scope="row"><code>secrets.findings[]</code></th><td>One gitleaks hit: <code>file</code>, <code>line</code>, <code>rule</code>, <code>commit</code>, <code>secret_masked</code>, <code>category</code></td><td>Its category is <code>real</code></td></tr>
           <tr><th scope="row"><code>secrets.real_count</code></th><td>How many findings are classed real</td><td>Greater than 0</td></tr>
           <tr><th scope="row"><code>secrets.filtered_count</code></th><td>How many are classed <code>test-fixture</code></td><td>Never</td></tr>
-          <tr><th scope="row"><code>secrets.tool_available</code></th><td><code>false</code> when gitleaks is not on <code>PATH</code>; the check is skipped</td><td>Never</td></tr>
-          <tr><th scope="row"><code>hardcoded.findings[]</code></th><td><code>file</code>, <code>line</code>, <code>category</code>, <code>match</code> (200 characters at most), <code>is_fixture_path</code></td><td>It is not under a fixture directory</td></tr>
+          <tr><th scope="row"><code>secrets.tool_available</code></th><td><code>false</code> when gitleaks is not on <code>PATH</code>; the check is skipped</td><td>Forces INCOMPLETE</td></tr>
+          <tr><th scope="row"><code>hardcoded.findings[]</code></th><td><code>file</code>, <code>line</code>, <code>category</code>, <code>match</code> (full source line), <code>is_fixture_path</code>, optional <code>warning_reason</code></td><td>It has no warning reason</td></tr>
           <tr><th scope="row"><code>hardcoded.count</code></th><td>Blocking findings only</td><td>Greater than 0</td></tr>
+          <tr><th scope="row"><code>hardcoded.error</code></th><td><code>null</code>, or why the scan could not finish (ripgrep failed or its output could not be parsed)</td><td>Forces INCOMPLETE</td></tr>
           <tr><th scope="row"><code>env_hygiene.committed_secret_files</code></th><td>Tracked files that match the env blocklist</td><td>Any are listed</td></tr>
           <tr><th scope="row"><code>env_hygiene.has_committed_env</code></th><td>A plain <code>.env</code> is tracked</td><td>It is <code>true</code></td></tr>
           <tr><th scope="row"><code>env_hygiene.has_env_example</code></th><td>An <code>.env.example</code>, <code>.sample</code> or <code>.template</code> is tracked</td><td>Never</td></tr>
           <tr><th scope="row"><code>readiness.license_present</code></th><td>A <code>LICENSE*</code> file in the root</td><td>It is <code>false</code></td></tr>
           <tr><th scope="row"><code>readiness.readme_non_empty</code></th><td>The README has real content, not just a title</td><td>It is <code>false</code></td></tr>
           <!-- oss-audit:ignore --> <tr><th scope="row"><code>readiness.proprietary_refs[]</code></th><td><code>file</code>, <code>line</code>, <code>match</code>, <code>is_fixture_path</code></td><td>It is not under a fixture directory</td></tr>
-          <tr><th scope="row"><code>go_no_go</code></th><td><code>"GO"</code> or <code>"NO-GO"</code></td><td>NO-GO when any dimension blocks</td></tr>
+          <tr><th scope="row"><code>go_no_go</code></th><td><code>"GO"</code>, <code>"NO-GO"</code> or <code>"INCOMPLETE"</code></td><td>NO-GO when any dimension blocks</td></tr>
         </tbody>
       </table>
     </div>
@@ -127,7 +129,7 @@
     <ul>
       <li><strong>real</strong> findings block: <code>real_count &gt; 0</code> sets <code>blocker</code>.</li>
       <li><strong>test-fixture</strong> findings are listed but do not block. See the fixture rules below.</li>
-      <li>If gitleaks is missing, <code>tool_available</code> is <code>false</code>, an <code>error</code> explains why, and the check <strong>does not block</strong>.</li>
+      <li>If gitleaks is missing, <code>tool_available</code> is <code>false</code>, an <code>error</code> explains why, and the verdict is <strong>INCOMPLETE</strong> (exit 1). Failed scans and invalid gitleaks reports also return INCOMPLETE.</li>
     </ul>
 
     <h3 id="fixtures">Fixture rules</h3>
@@ -154,7 +156,8 @@
         </tbody>
       </table>
     </div>
-    <p><code>count</code> and <code>blocker</code> ignore findings under fixture directories (see <a href="#fixtures">fixture rules</a>) and lines marked <code>oss-audit:ignore</code>. Fixture-path findings still appear in <code>findings</code> with <code>is_fixture_path: true</code>.</p>
+    <p><code>count</code> counts blocking findings; <code>warning_count</code> counts warnings. Fixture findings, local paths in documentation (doc/docs/documentation directories or md/rst/adoc files; txt and html files elsewhere, such as CMakeLists.txt, still block), and placeholder usernames (user, username, name, yourname, your-user, example) remain visible with <code>warning_reason</code>. Internal hosts/IPs keep their existing checks. Lines marked <code>oss-audit:ignore</code> are dropped.</p>
+    <p>Use <code>--baseline path.json</code> or the repo-root <code>.oss-audit-baseline.json</code> for reviewed hardcoded findings. The JSON object has <code>version: 1</code> and a <code>hardcoded</code> array. Each entry needs exact <code>file</code>, <code>category</code>, full-line <code>match</code>, and a non-empty <code>reason</code>. Accepted findings become warnings with <code>baseline_reason</code>; changed lines still block. This never suppresses secrets, env hygiene, readiness or missing scanners. Invalid baselines exit 2.</p>
 
     <h2 id="env">Env hygiene</h2>
     <p>Looks only at <strong>tracked files</strong> (<code>git ls-files</code>). It blocks on any tracked file named <code>.env</code> or <code>.env.*</code>, <code>.credentials</code>, <code>*.pem</code>, <code>*.p12</code>, <code>*_rsa</code>, <code>*_dsa</code> or <code>*_ed25519</code>, except <code>.env.example</code>, <code>.env.sample</code> and <code>.env.template</code>. <code>has_env_example</code> is informational and never blocks on its own.</p>
@@ -199,7 +202,7 @@
       <!-- oss-audit:ignore --> <dt>ripgrep (<code>rg</code>)</dt><dd>A fast text search tool. oss-audit uses it for the paths, hosts and proprietary-reference checks.</dd>
       <dt>blocker</dt><dd>A result that forces NO-GO. Each of the four checks has its own <code>blocker</code> flag.</dd>
       <dt>fixture</dt><dd>Sample or test data that looks like a secret but is not meant to be one. It is reported, not blocking.</dd>
-      <dt>exit code</dt><dd>The number a command hands back to whatever ran it: <code>0</code> for GO, <code>1</code> for NO-GO, <code>2</code> for a usage error.</dd>
+      <dt>exit code</dt><dd>The number a command hands back to whatever ran it: <code>0</code> for GO, <code>1</code> for NO-GO or INCOMPLETE, <code>2</code> for a usage error.</dd>
       <dt>stderr, stdout</dt><dd>The two output streams. The readable summary goes to stderr. The JSON report goes to stdout, or to the file you name with <code>--json-out</code>.</dd>
       <dt>fresh-history copy</dt><dd>A new repo with the same files and none of the old commits. It is how you publish when a secret was committed in the past. Rotate the leaked key as well.</dd>
     </dl>

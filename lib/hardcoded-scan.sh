@@ -23,9 +23,9 @@ if [[ -n "${OSS_AUDIT_EXTRA_HARDCODED_PATTERNS:-}" ]]; then
 fi
 
 # run_hardcoded_scan <repo_path>
-# Emits: {findings: [{file, line, category, match, is_fixture_path}], count, blocker}
-# `count`/`blocker` only reflect non-fixture-path, non-ignore-marked findings;
-# fixture-path findings still appear in `findings` for transparency.
+# Emits findings, blocking count, warning_count, blocker and error (null on success).
+# Fixtures, documentation paths, placeholder users and reviewed baseline entries
+# remain visible as warnings; ignored lines are dropped entirely.
 run_hardcoded_scan() {
   local repo_path="$1"
   local tmp_dir findings_file rg_out_file new_findings_file merged_file filtered_file
@@ -40,40 +40,76 @@ run_hardcoded_scan() {
   filtered_file="$tmp_dir/filtered.json"
   printf '[]\n' > "$findings_file"
 
-  local entry pattern category
+  local entry pattern category rg_status
   for entry in "${OSS_AUDIT_HARDCODED_PATTERNS[@]}"; do
     category="${entry%%:*}"
     pattern="${entry#*:}"
 
-    rg -n --no-heading -g '!.git' -g '!*.lock' -g '!node_modules' \
-      --pcre2 "$pattern" "$repo_path" > "$rg_out_file" 2>/dev/null || true
+    # rg exits 0 (matches), 1 (none) or 2 (error). An error means part of the
+    # tree went unscanned, so the dimension is incomplete rather than clean.
+    rg_status=0
+    rg --json -g '!.git' -g '!*.lock' -g '!node_modules' \
+      --pcre2 "$pattern" "$repo_path" > "$rg_out_file" 2>/dev/null || rg_status=$?
+    if [[ $rg_status -gt 1 ]]; then
+      oss_audit_hardcoded_error "ripgrep failed for $category (exit $rg_status)"
+      return
+    fi
 
     [[ ! -s "$rg_out_file" ]] && continue
 
-    jq -Rn --arg category "$category" --arg repo_path "$repo_path" '
-        [ inputs | select(length > 0) |
-          split(":") as $parts
-          | {
-              file: ($parts[0] | ltrimstr($repo_path) | ltrimstr("/")),
-              line: ($parts[1] | tonumber),
-              category: $category,
-              match: ($parts[2:] | join(":") | .[0:200])
-            }
+    # ripgrep reports non-UTF-8 paths and lines as base64 `bytes` instead of `text`.
+    if ! jq -s --arg category "$category" --arg repo_path "$repo_path" '
+        def str: .text // (.bytes | @base64d);
+        [ .[] | select(.type == "match") | .data |
+          {
+            file: (.path | str | ltrimstr($repo_path + "/")),
+            line: .line_number,
+            category: $category,
+            match: (.lines | str | rtrimstr("\n")),
+            placeholder: ($category == "local-path" and
+              all(.submatches[]; .match | str |
+                test("^/(Users|home)/(user|username|name|yourname|your-user|example)(/|$)"; "i")))
+          }
         ]
-      ' "$rg_out_file" > "$new_findings_file"
-
-    jq -s '.[0] + .[1]' "$findings_file" "$new_findings_file" > "$merged_file"
+      ' "$rg_out_file" > "$new_findings_file" 2>/dev/null \
+      || ! jq -s '.[0] + .[1]' "$findings_file" "$new_findings_file" > "$merged_file" 2>/dev/null; then
+      oss_audit_hardcoded_error "could not parse ripgrep output for $category"
+      return
+    fi
     mv "$merged_file" "$findings_file"
   done
 
-  oss_audit_drop_ignored < "$findings_file" | oss_audit_tag_fixture_paths > "$filtered_file"
+  if ! oss_audit_drop_ignored < "$findings_file" | oss_audit_tag_fixture_paths > "$filtered_file"; then
+    oss_audit_hardcoded_error "could not filter hardcoded findings"
+    return
+  fi
 
-  jq -n --slurpfile findings "$filtered_file" '
-    ($findings[0] | map(select(.is_fixture_path | not)) | length) as $blocking_count |
+  jq -n --slurpfile findings "$filtered_file" --argjson baseline "${OSS_AUDIT_BASELINE:-null}" '
+    ($findings[0] | map(
+      . as $finding |
+      ([$baseline.hardcoded[]? | select(.file == $finding.file and
+        .category == $finding.category and .match == $finding.match)] | first) as $accepted |
+      if .is_fixture_path then . + {warning_reason: "test-fixture"}
+      elif .category == "local-path" and (.file | test("(^|/)(docs?|documentation)/|\\.(md|rst|adoc)$"; "i"))
+        then . + {warning_reason: "documentation-path"}
+      elif .placeholder then . + {warning_reason: "placeholder-user"}
+      elif $accepted != null then . + {warning_reason: "baseline", baseline_reason: $accepted.reason}
+      else . end | del(.placeholder)
+    )) as $classified |
+    ($classified | map(select(has("warning_reason") | not)) | length) as $blocking_count |
     {
-      findings: $findings[0],
+      findings: $classified,
+      warning_count: (($classified | length) - $blocking_count),
       count: $blocking_count,
-      blocker: ($blocking_count > 0)
+      blocker: ($blocking_count > 0),
+      error: null
     }
-  '
+  ' || oss_audit_hardcoded_error "could not classify hardcoded findings"
+}
+
+# oss_audit_hardcoded_error <message>
+# Emits a failed-scan result; the report treats any dimension error as INCOMPLETE.
+oss_audit_hardcoded_error() {
+  jq -n --arg err "$1" \
+    '{findings: [], warning_count: 0, count: 0, blocker: false, error: $err}'
 }
