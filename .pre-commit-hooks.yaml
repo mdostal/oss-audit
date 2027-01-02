@@ -1,0 +1,8 @@
+- id: oss-audit
+  name: oss-audit repository publication gate
+  description: Scan full committed history and working-tree readiness; requires Docker.
+  language: docker
+  entry: /opt/oss-audit/integrations/entrypoint.sh .
+  pass_filenames: false
+  always_run: true
+  require_serial: true

@@ -52,6 +52,14 @@ gitleaks reports also produce `INCOMPLETE`, even when other checks find blockers
 
 No build step — `bin/oss-audit` sources the `lib/*.sh` scanners directly.
 
+## GitHub Action and pre-commit hook
+
+Use the [Docker Action and pre-commit examples](docs/integrations/README.md) to gate
+publication from a full-history checkout. Both build the same dependency image
+locally; neither needs a published package. The pre-commit hook audits committed
+history for secrets, not newly staged secrets. The
+[listing draft](docs/integrations/listing-draft.md) awaits owner approval.
+
 ## Usage
 
 ```sh

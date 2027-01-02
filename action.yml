@@ -1,0 +1,15 @@
+name: oss-audit
+description: Audit full Git history and repository readiness before making a project public.
+branding:
+  icon: shield
+  color: blue
+inputs:
+  path:
+    description: Repository directory relative to the checked-out workspace (full history required).
+    required: false
+    default: '.'
+runs:
+  using: docker
+  image: Dockerfile
+  args:
+    - ${{ inputs.path }}
