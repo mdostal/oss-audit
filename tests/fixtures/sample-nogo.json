@@ -66,7 +66,8 @@
       }
     ],
     "count": 3,
-    "blocker": true
+    "blocker": true,
+    "warning_count": 0
   },
   "env_hygiene": {
     "committed_secret_files": [

@@ -84,7 +84,7 @@
 <span class="k">Scanned: 2026-12-18T15:50:27Z</span>
 
 Secrets:     <span class="bad">3 real</span>, 1 filtered
-Hardcoded:   <span class="bad">3 finding(s)</span>
+Hardcoded:   <span class="bad">3 finding(s)</span>, 0 warning(s)
 Env hygiene: <span class="bad">1 committed secret file(s)</span>, .env.example present=false
 Readiness:   LICENSE=false README=true (non-empty=false) proprietary_refs=1 <!-- oss-audit:ignore -->
 
@@ -102,7 +102,7 @@ Verdict: <span class="bad">NO-GO</span>   <span class="k">(exit code 1)</span></
       <p>Both runs below are the actual output of oss-audit on <code>paperlane</code>, an invoicing repo invented for this demo. Every key, path and host in it is made up.</p>
     </div>
 
-    <p class="hint"><strong>How to read it.</strong> NO-GO means at least one blocker, and every blocker names the file and line to fix. GO means none of the four checks found a blocker. It does not mean the repo is safe in ways oss-audit does not look.</p>
+    <p class="hint"><strong>How to read it.</strong> NO-GO means at least one blocker, and every blocker names the file and line to fix. GO means all four checks completed without a blocker. INCOMPLETE means the secrets scan is missing or failed (exit 1). It does not mean the repo is safe in ways oss-audit does not look.</p>
     <div class="preview" id="preview">
       <article class="sample" id="sample-nogo" aria-labelledby="s-nogo-title" data-short="As found" data-verdict="NO-GO">
         <div class="sample-head">
@@ -114,7 +114,7 @@ Verdict: <span class="bad">NO-GO</span>   <span class="k">(exit code 1)</span></
 <span class="k">Scanned: 2026-12-18T15:50:27Z</span>
 
 Secrets:     <span class="bad">3 real</span>, 1 filtered
-Hardcoded:   <span class="bad">3 finding(s)</span>
+Hardcoded:   <span class="bad">3 finding(s)</span>, 0 warning(s)
 Env hygiene: <span class="bad">1 committed secret file(s)</span>, .env.example present=false
 Readiness:   LICENSE=false README=true (non-empty=false) proprietary_refs=1 <!-- oss-audit:ignore -->
 
@@ -163,7 +163,7 @@ Verdict: <span class="bad">NO-GO</span>   <span class="k">(exit code 1)</span></
 <span class="k">Scanned: 2026-12-18T15:50:27Z</span>
 
 Secrets:     <span class="ok">0 real</span>, 0 filtered
-Hardcoded:   <span class="ok">0 finding(s)</span>
+Hardcoded:   <span class="ok">0 finding(s)</span>, 0 warning(s)
 Env hygiene: <span class="ok">0 committed secret file(s)</span>, .env.example present=true
 Readiness:   LICENSE=true README=true (non-empty=true) proprietary_refs=0 <!-- oss-audit:ignore -->
 

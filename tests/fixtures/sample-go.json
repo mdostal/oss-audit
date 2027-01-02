@@ -11,7 +11,8 @@
   "hardcoded": {
     "findings": [],
     "count": 0,
-    "blocker": false
+    "blocker": false,
+    "warning_count": 0
   },
   "env_hygiene": {
     "committed_secret_files": [],
