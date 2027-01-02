@@ -18,7 +18,10 @@ INCOMPLETE with exit 1. Controlled scanner failures, missing reports and malform
 reports return INCOMPLETE. Placeholder users and documentation paths warn; a real
 user sharing a line with a placeholder blocks. Exact baseline entries warn,
 changed content blocks, an explicit empty baseline overrides the default, and
-invalid baseline JSON exits 2 without emitting a report.
+invalid baseline JSON exits 2 without emitting a report. Non-UTF-8 (Latin-1) matching
+lines still block alongside valid UTF-8 findings, `*.txt`/`*.html` build and config
+files outside documentation directories still block, and a failed or unparseable
+ripgrep run returns INCOMPLETE.
 
 Other checks passed:
 
@@ -27,6 +30,5 @@ Other checks passed:
 - `tests/check-docs.sh`: 12 passed, including current demo-report comparisons
 - `git diff --check`
 
-The full `tests/run-tests.sh` suite is deferred to dragon under the hive runtime
-restriction on full test suites. There is no build or typecheck target: this is
+There is no build or typecheck target: this is
 an interpreted Bash tool and static HTML site. No Actions or publishing added.

@@ -72,8 +72,9 @@ bin/oss-audit ~/code/some-repo --json-out audit.json
 
 ## Warnings and reviewed baselines
 
-Local home paths in `doc/`, `docs/`, `documentation/`, or Markdown, reStructuredText,
-text, AsciiDoc and HTML files are warnings. Placeholder usernames (`user`, `username`,
+Local home paths in `doc/`, `docs/`, `documentation/`, or Markdown, reStructuredText
+and AsciiDoc files are warnings. Text and HTML files outside those directories (for
+example `CMakeLists.txt`, `requirements.txt` or HTML templates) still block. Placeholder usernames (`user`, `username`,
 `name`, `yourname`, `your-user`, `example`) are also warnings; a real username on the
 same line still blocks outside documentation. Private hosts/IPs and secrets retain
 their existing checks. Findings stay visible with `warning_reason`; `hardcoded.count`

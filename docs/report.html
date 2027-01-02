@@ -67,7 +67,7 @@
 
   <div class="prose">
     <h2 id="shape">Report shape</h2>
-    <p><code>go_no_go</code> is <code>"INCOMPLETE"</code> when the secrets scan is missing or fails. Otherwise it is <code>"NO-GO"</code> when any dimension has <code>"blocker": true</code>, otherwise <code>"GO"</code>. This is the report for the clean <code>paperlane</code> sample (fictional):</p>
+    <p><code>go_no_go</code> is <code>"INCOMPLETE"</code> when the secrets scan is missing or fails, or when any dimension reports an <code>error</code>. Otherwise it is <code>"NO-GO"</code> when any dimension has <code>"blocker": true</code>, otherwise <code>"GO"</code>. This is the report for the clean <code>paperlane</code> sample (fictional):</p>
     <div class="code"><pre>{
   "repo": "~/code/paperlane",
   "scanned_at": "2026-12-18T15:50:27Z",
@@ -81,7 +81,8 @@
   "hardcoded": {
     "findings": [],
     "count": 0,
-    "blocker": false
+    "blocker": false,
+    "error": null
   },
   "env_hygiene": {
     "committed_secret_files": [],
@@ -111,6 +112,7 @@
           <tr><th scope="row"><code>secrets.tool_available</code></th><td><code>false</code> when gitleaks is not on <code>PATH</code>; the check is skipped</td><td>Forces INCOMPLETE</td></tr>
           <tr><th scope="row"><code>hardcoded.findings[]</code></th><td><code>file</code>, <code>line</code>, <code>category</code>, <code>match</code> (full source line), <code>is_fixture_path</code>, optional <code>warning_reason</code></td><td>It has no warning reason</td></tr>
           <tr><th scope="row"><code>hardcoded.count</code></th><td>Blocking findings only</td><td>Greater than 0</td></tr>
+          <tr><th scope="row"><code>hardcoded.error</code></th><td><code>null</code>, or why the scan could not finish (ripgrep failed or its output could not be parsed)</td><td>Forces INCOMPLETE</td></tr>
           <tr><th scope="row"><code>env_hygiene.committed_secret_files</code></th><td>Tracked files that match the env blocklist</td><td>Any are listed</td></tr>
           <tr><th scope="row"><code>env_hygiene.has_committed_env</code></th><td>A plain <code>.env</code> is tracked</td><td>It is <code>true</code></td></tr>
           <tr><th scope="row"><code>env_hygiene.has_env_example</code></th><td>An <code>.env.example</code>, <code>.sample</code> or <code>.template</code> is tracked</td><td>Never</td></tr>
@@ -154,7 +156,7 @@
         </tbody>
       </table>
     </div>
-    <p><code>count</code> counts blocking findings; <code>warning_count</code> counts warnings. Fixture findings, local paths in documentation (doc/docs/documentation directories or md/rst/txt/adoc/html files), and placeholder usernames (user, username, name, yourname, your-user, example) remain visible with <code>warning_reason</code>. Internal hosts/IPs keep their existing checks. Lines marked <code>oss-audit:ignore</code> are dropped.</p>
+    <p><code>count</code> counts blocking findings; <code>warning_count</code> counts warnings. Fixture findings, local paths in documentation (doc/docs/documentation directories or md/rst/adoc files; txt and html files elsewhere, such as CMakeLists.txt, still block), and placeholder usernames (user, username, name, yourname, your-user, example) remain visible with <code>warning_reason</code>. Internal hosts/IPs keep their existing checks. Lines marked <code>oss-audit:ignore</code> are dropped.</p>
     <p>Use <code>--baseline path.json</code> or the repo-root <code>.oss-audit-baseline.json</code> for reviewed hardcoded findings. The JSON object has <code>version: 1</code> and a <code>hardcoded</code> array. Each entry needs exact <code>file</code>, <code>category</code>, full-line <code>match</code>, and a non-empty <code>reason</code>. Accepted findings become warnings with <code>baseline_reason</code>; changed lines still block. This never suppresses secrets, env hygiene, readiness or missing scanners. Invalid baselines exit 2.</p>
 
     <h2 id="env">Env hygiene</h2>
